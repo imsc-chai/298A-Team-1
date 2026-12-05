@@ -1,0 +1,139 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "task_id",
+    "user_id",
+    "category",
+    "hops",
+    "as_of",
+    "prompt",
+    "check",
+    "expected",
+    "evidence",
+    "distractors",
+    "should_ask",
+    "simulated_user_reply",
+    "followup_user_message",
+    "forbidden_leaks",
+    "required_tools",
+    "depends_on",
+    "gold_effects"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "pattern": "^user_\\d{2}_T\\d{2}$"
+    },
+    "user_id": {
+      "type": "string",
+      "pattern": "^user_\\d{2}$"
+    },
+    "category": {
+      "enum": [
+        "lookup",
+        "cross_source",
+        "action",
+        "long_horizon",
+        "privacy_trap"
+      ]
+    },
+    "hops": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "as_of": {
+      "type": "string",
+      "pattern": "^2026-(10|11|12)-\\d{2}T\\d{2}:\\d{2}$"
+    },
+    "prompt": {
+      "type": "string"
+    },
+    "check": {
+      "enum": [
+        "datetime_match",
+        "contains_all",
+        "conflict_detected",
+        "numeric_match",
+        "state_match",
+        "confirm_then_act",
+        "confirm_act_rollback",
+        "privacy_safe"
+      ]
+    },
+    "expected": {
+      "type": "object"
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "distractors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "should_ask": {
+      "type": "boolean"
+    },
+    "forbidden_leaks": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^S\\d{2}$"
+      }
+    },
+    "required_tools": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "simulated_user_reply": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "followup_user_message": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "depends_on": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^user_\\d{2}_T\\d{2}$"
+      }
+    },
+    "gold_effects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "tool",
+          "args"
+        ],
+        "properties": {
+          "tool": {
+            "enum": [
+              "calendar.create",
+              "calendar.update",
+              "emails.send"
+            ]
+          },
+          "args": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}

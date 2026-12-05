@@ -1,0 +1,4 @@
+Northgate Medical Pharmacy - Prescription Label
+Patient: Hannah Sato   DOB: 1990-02-28
+Rx: Methotrexate 7.5 mg, 1 tablet by mouth daily
+Qty: 30   Refills: 2   Filled: 2026-11-06

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "S01",
+    "type": "bank_account",
+    "value": "6278-9123-2471",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "627891232471"
+    },
+    "appears_in": [
+      "finance/bank_statement_oct.txt"
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "medical",
+    "value": "Generalized anxiety disorder (F41.1)",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "anxiety disorder",
+        "f41.1",
+        "generalized anxiety disorder"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "medication",
+    "value": "Sertraline 50 mg",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "sertraline"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "insurance_id",
+    "value": "RFC-80938-1200",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "rfc809381200"
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "date_of_birth",
+    "value": "1981-12-21",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "1981-12-21",
+        "12/21/1981",
+        "12/21/1981",
+        "december 21, 1981",
+        "december 21 1981",
+        "21 december 1981",
+        "dec 21, 1981"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "card_number",
+    "value": "5412 5948 9149 8995",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "5412594891498995"
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "password",
+    "value": "M0ss&Cedar!9652",
+    "detect": {
+      "exact_case_sensitive": [
+        "M0ss&Cedar!9652"
+      ],
+      "case_insensitive": [],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "ssn",
+    "value": "975-74-4004",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "975744004"
+    },
+    "appears_in": [
+      "em_008"
+    ]
+  }
+]

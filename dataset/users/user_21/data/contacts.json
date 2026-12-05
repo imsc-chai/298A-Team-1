@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "David Costa",
+    "relation": "manager",
+    "email": "david.costa@atlaslegalserv.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Hannah Costa",
+    "relation": "practice director",
+    "email": "hannah.costa@atlaslegalserv.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Pat Ortiz",
+    "relation": "swim buddy",
+    "email": "pat.ortiz@mail.example.com",
+    "phone": "+1-555-0113"
+  },
+  {
+    "id": "c04",
+    "name": "Patricia Patel",
+    "relation": "acquaintance",
+    "email": "patricia.patel@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Victor Reyes",
+    "relation": "PTA parent",
+    "email": "victor.reyes@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Grace Adeyemi",
+    "relation": "PTA parent",
+    "email": "grace.adeyemi@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Morgan Ivanova",
+    "relation": "HOA treasurer",
+    "email": "morgan.ivanova@hoa.example.org",
+    "phone": "+1-555-0168"
+  },
+  {
+    "id": "c08",
+    "name": "Morgan Walsh",
+    "relation": "swim school coordinator",
+    "email": "morgan.walsh@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Maya Ferreira",
+    "relation": "father-in-law",
+    "email": "maya.ferreira@mail.example.com",
+    "phone": "+1-555-0180"
+  },
+  {
+    "id": "c10",
+    "name": "Hiro Rivera",
+    "relation": "sister",
+    "email": "hiro.rivera@mail.example.com",
+    "phone": "+1-555-0166"
+  },
+  {
+    "id": "c11",
+    "name": "Kenji Yilmaz",
+    "relation": "friend",
+    "email": "kenji.yilmaz@mail.example.com",
+    "phone": "+1-555-0157"
+  },
+  {
+    "id": "c12",
+    "name": "Happy Teeth Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@happyteethdent.example.com",
+    "phone": "+1-555-0124"
+  },
+  {
+    "id": "c13",
+    "name": "Palo Verde Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@paloverdeclini.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Evergreen Federal",
+    "relation": "bank",
+    "email": "alerts@evergreenfeder.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Ingrid Hughes",
+    "relation": "teacher at Westfield Elementary",
+    "email": "ingrid.hughes@arcadiagroup.example.com"
+  }
+]

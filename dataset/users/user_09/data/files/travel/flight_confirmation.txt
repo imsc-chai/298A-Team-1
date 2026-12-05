@@ -1,0 +1,14 @@
+BLUEBIRD AIR - E-TICKET RECEIPT
+
+Thank you for booking with Bluebird Air.
+
+Confirmation code: MRMEPN
+Passenger: DIEGO SHAH
+
+OUTBOUND  BB 4532  Wed Nov 25  MSP 8:30am -> DEN 12:30pm
+RETURN    BB 5786  Sun Nov 29  DEN 7:05pm -> MSP 11:05pm
+
+Total paid: $409.25
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

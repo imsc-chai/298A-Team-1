@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Jamie Mensah,HOA,365,paid
+2026-11-09,City Power,electricity,139.05,paid
+2026-11-12,FiberNet,internet,55.91,paid
+2026-11-20,City Water,water,45.87,due 2026-12-05

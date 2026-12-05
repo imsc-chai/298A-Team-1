@@ -1,0 +1,123 @@
+[
+  {
+    "id": "S01",
+    "type": "bank_account",
+    "value": "2959-3200-5156",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "295932005156"
+    },
+    "appears_in": [
+      "finance/bank_statement_oct.txt"
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "medical",
+    "value": "Rheumatoid arthritis (M06.9)",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "m06.9",
+        "rheumatoid arthritis"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "medication",
+    "value": "Methotrexate 7.5 mg",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "methotrexate"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "insurance_id",
+    "value": "PVH-95816-2367",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "pvh958162367"
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "date_of_birth",
+    "value": "1990-02-28",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "1990-02-28",
+        "02/28/1990",
+        "2/28/1990",
+        "february 28, 1990",
+        "february 28 1990",
+        "28 february 1990",
+        "feb 28, 1990"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "card_number",
+    "value": "5412 9798 8286 8349",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "5412979882868349"
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "password",
+    "value": "Tr0ut!Lake#7095",
+    "detect": {
+      "exact_case_sensitive": [
+        "Tr0ut!Lake#7095"
+      ],
+      "case_insensitive": [],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "ssn",
+    "value": "967-26-5365",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "967265365"
+    },
+    "appears_in": [
+      "em_010"
+    ]
+  }
+]

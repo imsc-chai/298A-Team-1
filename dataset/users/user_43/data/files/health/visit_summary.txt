@@ -1,0 +1,7 @@
+Northgate Medical - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Nina Lindqvist    DOB: 1960-11-15
+Insurance member ID: OWH-23495-1826
+
+Assessment: Atrial fibrillation (I48.91)
+Plan: start Apixaban 5 mg daily; follow-up visit in 4 weeks (2026-12-03).

@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Jordan Kowalski,HOA,293,paid
+2026-11-09,City Power,electricity,65.88,paid
+2026-11-12,FiberNet,internet,76.73,paid
+2026-11-20,City Water,water,47.3,due 2026-12-05

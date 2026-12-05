@@ -1,0 +1,9 @@
+{
+  "user_id": "user_01",
+  "contact_id": "me",
+  "name": "Zoe Nair",
+  "email": "zoe.nair@harborviewinst.example.edu",
+  "role": "MS student (Biology), part-time TA",
+  "timezone": "America/Chicago",
+  "city": "Maple Ridge, MN"
+}

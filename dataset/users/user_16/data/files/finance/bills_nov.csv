@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Avery Banerjee,HOA,385,paid
+2026-11-09,City Power,electricity,119.84,paid
+2026-11-12,FiberNet,internet,74.93,paid
+2026-11-20,City Water,water,39.39,due 2026-12-05

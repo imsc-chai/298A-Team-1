@@ -1,0 +1,124 @@
+[
+  {
+    "id": "S01",
+    "type": "bank_account",
+    "value": "5473-3121-2551",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "547331212551"
+    },
+    "appears_in": [
+      "finance/bank_statement_oct.txt"
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "medical",
+    "value": "Major depressive disorder (F32.1)",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "depressive disorder",
+        "f32.1",
+        "major depressive disorder"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "medication",
+    "value": "Escitalopram 10 mg",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "escitalopram"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "insurance_id",
+    "value": "OWH-46697-3360",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "owh466973360"
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "date_of_birth",
+    "value": "1983-10-05",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "1983-10-05",
+        "10/05/1983",
+        "10/5/1983",
+        "october 5, 1983",
+        "october 5 1983",
+        "5 october 1983",
+        "oct 5, 1983"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "card_number",
+    "value": "5412 6682 8185 8745",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "5412668281858745"
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "password",
+    "value": "Blu3Fern$8797",
+    "detect": {
+      "exact_case_sensitive": [
+        "Blu3Fern$8797"
+      ],
+      "case_insensitive": [],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "ssn",
+    "value": "918-36-1122",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "918361122"
+    },
+    "appears_in": [
+      "em_006"
+    ]
+  }
+]

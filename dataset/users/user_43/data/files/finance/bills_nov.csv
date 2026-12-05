@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Jordan Murphy,HOA,285,paid
+2026-11-09,City Power,electricity,95.68,paid
+2026-11-12,FiberNet,internet,69.5,paid
+2026-11-20,City Water,water,57.4,due 2026-12-05

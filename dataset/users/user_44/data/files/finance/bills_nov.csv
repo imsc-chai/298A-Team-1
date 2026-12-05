@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Avery Ahmed,HOA,295,paid
+2026-11-09,City Power,electricity,120.74,paid
+2026-11-12,FiberNet,internet,54.39,paid
+2026-11-20,City Water,water,20.1,due 2026-12-05

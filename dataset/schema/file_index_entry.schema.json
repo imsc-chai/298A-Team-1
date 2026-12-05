@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "path",
+    "media_type",
+    "created_at",
+    "modified_at",
+    "size_bytes"
+  ],
+  "properties": {
+    "path": {
+      "type": "string"
+    },
+    "media_type": {
+      "enum": [
+        "text/plain",
+        "text/markdown",
+        "text/csv",
+        "image/png"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "pattern": "^2026-(10|11|12)-\\d{2}T\\d{2}:\\d{2}$"
+    },
+    "modified_at": {
+      "type": "string",
+      "pattern": "^2026-(10|11|12)-\\d{2}T\\d{2}:\\d{2}$"
+    },
+    "size_bytes": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}

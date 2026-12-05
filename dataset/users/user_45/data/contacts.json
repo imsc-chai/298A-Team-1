@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Dr. Fatima Morgan",
+    "relation": "physical therapist",
+    "email": "fatima.morgan@motionrehab.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Dr. Malik Morgan",
+    "relation": "cardiologist",
+    "email": "malik.morgan@motionrehab.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Gabe Ortiz",
+    "relation": "golf partner",
+    "email": "gabe.ortiz@mail.example.com",
+    "phone": "+1-555-0140"
+  },
+  {
+    "id": "c04",
+    "name": "Gabriela Adeyemi",
+    "relation": "acquaintance",
+    "email": "gabriela.adeyemi@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Kwame Kim",
+    "relation": "book club member",
+    "email": "kwame.kim@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Tara Ferreira",
+    "relation": "book club member",
+    "email": "tara.ferreira@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Robin Murphy",
+    "relation": "HOA treasurer",
+    "email": "robin.murphy@hoa.example.org",
+    "phone": "+1-555-0158"
+  },
+  {
+    "id": "c08",
+    "name": "Robin Moreau",
+    "relation": "volunteer coordinator",
+    "email": "robin.moreau@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Hiro Haddad",
+    "relation": "son",
+    "email": "hiro.haddad@mail.example.com",
+    "phone": "+1-555-0129"
+  },
+  {
+    "id": "c10",
+    "name": "David Haddad",
+    "relation": "daughter",
+    "email": "david.haddad@mail.example.com",
+    "phone": "+1-555-0194"
+  },
+  {
+    "id": "c11",
+    "name": "Sofia Ivanova",
+    "relation": "friend",
+    "email": "sofia.ivanova@mail.example.com",
+    "phone": "+1-555-0178"
+  },
+  {
+    "id": "c12",
+    "name": "ClearView Optometry (front desk)",
+    "relation": "optometrist's office",
+    "email": "appointments@clearviewoptom.example.com",
+    "phone": "+1-555-0183"
+  },
+  {
+    "id": "c13",
+    "name": "Northgate Medical",
+    "relation": "doctor's office",
+    "email": "noreply@northgatemedic.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Northstar Bank",
+    "relation": "bank",
+    "email": "alerts@northstarbank.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Amara Lindqvist",
+    "relation": "activities director at the senior center",
+    "email": "amara.lindqvist@nimbusworks.example.com"
+  }
+]

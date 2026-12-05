@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "COMMUNITY HEALTH FAIR\nThursday, November 19\n4:00 PM - 7:00 PM\nCommunity center gym\nFree blood pressure checks\nFlu shots | Healthy cooking demo",
+    "facts": {
+      "event": "Community Health Fair",
+      "start": "2026-11-19T16:00",
+      "end": "2026-11-19T19:00",
+      "location": "Community center gym"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "HILLTOP GROCERY\n2242 Pine St, San Diego\n11/28/2026   1:58 PM\nReceipt #6183-23   Cashier Sam\n1 x Cranberries  2.70\n1 x Spinach  3.02\nStuffing mix  2.90\nRolls 12ct  4.18\nCelery  1.93\nOat milk  4.10\n1 x Pumpkin puree  3.56\nOnions 3lb  3.34\n1 x Dark chocolate  2.97\nCoffee beans  10.80\nSUBTOTAL  39.50\nTOTAL  39.50\nVISA ****3492  39.50\nYou saved today  5.61\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Hilltop Grocery",
+      "category": "groceries",
+      "total": 39.5
+    }
+  }
+}

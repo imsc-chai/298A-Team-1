@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "School Science Fair\nThursday, November 19\n4:00 PM - 7:00 PM\nWestfield cafeteria\nProjects by grades 3-5\nVolunteers sign in at the front desk",
+    "facts": {
+      "event": "School Science Fair",
+      "start": "2026-11-19T16:00",
+      "end": "2026-11-19T19:00",
+      "location": "Westfield cafeteria"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "RIVERBEND CO-OP\n223 Colfax Ave, Phoenix\nTel 555-0147\nSAT 11-28-26  2:20PM\nReceipt #4828-41   Cashier Lu\n1 x Fresh sage  2.42\nEggs dozen  4.66\nApples 2lb  3.09\nCrackers  3.20\nButter 1lb  4.61\nBananas  1.74\nSweet potatoes 3lb  5.31\nOrange juice  5.45\nSUBTOTAL  30.48\nTOTAL  30.48\nVISA ****8223  30.48\nYou saved today  5.37\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Riverbend Co-op",
+      "category": "groceries",
+      "total": 30.48
+    }
+  }
+}

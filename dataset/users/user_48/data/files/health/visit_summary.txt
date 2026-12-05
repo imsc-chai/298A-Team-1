@@ -1,0 +1,7 @@
+Northgate Medical - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Omar Blake    DOB: 1951-08-15
+Insurance member ID: NGM-12291-4003
+
+Assessment: Generalized anxiety disorder (F41.1)
+Plan: start Sertraline 50 mg daily; follow-up visit in 4 weeks (2026-12-03).

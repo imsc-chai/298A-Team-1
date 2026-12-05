@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "David Larsen",
+    "relation": "manager",
+    "email": "david.larsen@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Mateo Larsen",
+    "relation": "director (other team)",
+    "email": "mateo.larsen@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Theo Ortiz",
+    "relation": "running partner",
+    "email": "theo.ortiz@mail.example.com",
+    "phone": "+1-555-0147"
+  },
+  {
+    "id": "c04",
+    "name": "Theodora Costa",
+    "relation": "acquaintance",
+    "email": "theodora.costa@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Rosa Lee",
+    "relation": "teammate",
+    "email": "rosa.lee@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Iris Haddad",
+    "relation": "teammate",
+    "email": "iris.haddad@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Quinn Ferreira",
+    "relation": "landlord",
+    "email": "quinn.ferreira@rentals.example.com",
+    "phone": "+1-555-0188"
+  },
+  {
+    "id": "c08",
+    "name": "Quinn Schmidt",
+    "relation": "scrum lead",
+    "email": "quinn.schmidt@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Jonah Ivanova",
+    "relation": "parent",
+    "email": "jonah.ivanova@mail.example.com",
+    "phone": "+1-555-0145"
+  },
+  {
+    "id": "c10",
+    "name": "Ravi Ivanova",
+    "relation": "sister",
+    "email": "ravi.ivanova@mail.example.com",
+    "phone": "+1-555-0173"
+  },
+  {
+    "id": "c11",
+    "name": "Amara Fischer",
+    "relation": "friend",
+    "email": "amara.fischer@mail.example.com",
+    "phone": "+1-555-0129"
+  },
+  {
+    "id": "c12",
+    "name": "Bright Smile Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@brightsmileden.example.com",
+    "phone": "+1-555-0126"
+  },
+  {
+    "id": "c13",
+    "name": "Oakwood Health",
+    "relation": "doctor's office",
+    "email": "noreply@oakwoodhealth.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Northstar Bank",
+    "relation": "bank",
+    "email": "alerts@northstarbank.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Sofia Ortiz",
+    "relation": "community lead at Nimbus Works",
+    "email": "sofia.ortiz@nimbusworks.example.com"
+  }
+]

@@ -1,0 +1,14 @@
+CASCADIA AIR - E-TICKET RECEIPT
+
+Thank you for booking with Cascadia Air.
+
+Confirmation code: PGYCTE
+Passenger: ISAAC FERREIRA
+
+OUTBOUND  CA 1503  Wed Nov 25  PDX 7:45am -> PHX 11:45am
+RETURN    CA 8962  Sun Nov 29  PHX 6:10pm -> PDX 10:10pm
+
+Total paid: $303.74
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

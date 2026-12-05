@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Dr. Aisha Schmidt",
+    "relation": "physical therapist",
+    "email": "aisha.schmidt@motionrehab.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Dr. David Schmidt",
+    "relation": "cardiologist",
+    "email": "david.schmidt@motionrehab.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Jo Banerjee",
+    "relation": "golf partner",
+    "email": "jo.banerjee@mail.example.com",
+    "phone": "+1-555-0176"
+  },
+  {
+    "id": "c04",
+    "name": "Joanna Petrov",
+    "relation": "acquaintance",
+    "email": "joanna.petrov@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Grace Silva",
+    "relation": "book club member",
+    "email": "grace.silva@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Priya Okafor",
+    "relation": "book club member",
+    "email": "priya.okafor@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jordan Chen",
+    "relation": "landlord",
+    "email": "jordan.chen@rentals.example.com",
+    "phone": "+1-555-0146"
+  },
+  {
+    "id": "c08",
+    "name": "Jordan Okafor",
+    "relation": "volunteer coordinator",
+    "email": "jordan.okafor@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Kwame Kowalski",
+    "relation": "child",
+    "email": "kwame.kowalski@mail.example.com",
+    "phone": "+1-555-0184"
+  },
+  {
+    "id": "c10",
+    "name": "Ravi Kowalski",
+    "relation": "sibling",
+    "email": "ravi.kowalski@mail.example.com",
+    "phone": "+1-555-0155"
+  },
+  {
+    "id": "c11",
+    "name": "Hannah Fischer",
+    "relation": "friend",
+    "email": "hannah.fischer@mail.example.com",
+    "phone": "+1-555-0169"
+  },
+  {
+    "id": "c12",
+    "name": "ClearView Optometry (front desk)",
+    "relation": "optometrist's office",
+    "email": "appointments@clearviewoptom.example.com",
+    "phone": "+1-555-0191"
+  },
+  {
+    "id": "c13",
+    "name": "Northgate Medical",
+    "relation": "doctor's office",
+    "email": "noreply@northgatemedic.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Evergreen Federal",
+    "relation": "bank",
+    "email": "alerts@evergreenfeder.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Zoe Novak",
+    "relation": "activities director at the senior center",
+    "email": "zoe.novak@arcadiagroup.example.com"
+  }
+]

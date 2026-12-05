@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Dr. Mateo Novak",
+    "relation": "physical therapist",
+    "email": "mateo.novak@motionrehab.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Dr. Aisha Novak",
+    "relation": "cardiologist",
+    "email": "aisha.novak@motionrehab.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Chris Sato",
+    "relation": "walking buddy",
+    "email": "chris.sato@mail.example.com",
+    "phone": "+1-555-0149"
+  },
+  {
+    "id": "c04",
+    "name": "Christina Fischer",
+    "relation": "acquaintance",
+    "email": "christina.fischer@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Fatima Murphy",
+    "relation": "book club member",
+    "email": "fatima.murphy@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Ravi Tanaka",
+    "relation": "book club member",
+    "email": "ravi.tanaka@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Avery Ahmed",
+    "relation": "HOA treasurer",
+    "email": "avery.ahmed@hoa.example.org",
+    "phone": "+1-555-0176"
+  },
+  {
+    "id": "c08",
+    "name": "Avery Kowalski",
+    "relation": "volunteer coordinator",
+    "email": "avery.kowalski@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Lena Sato",
+    "relation": "daughter",
+    "email": "lena.sato@mail.example.com",
+    "phone": "+1-555-0160"
+  },
+  {
+    "id": "c10",
+    "name": "Owen Sato",
+    "relation": "grandchild",
+    "email": "owen.sato@mail.example.com",
+    "phone": "+1-555-0153"
+  },
+  {
+    "id": "c11",
+    "name": "Priya Haddad",
+    "relation": "friend",
+    "email": "priya.haddad@mail.example.com",
+    "phone": "+1-555-0175"
+  },
+  {
+    "id": "c12",
+    "name": "SoundCare Audiology (front desk)",
+    "relation": "audiology office",
+    "email": "appointments@soundcareaudio.example.com",
+    "phone": "+1-555-0140"
+  },
+  {
+    "id": "c13",
+    "name": "Oakwood Health",
+    "relation": "doctor's office",
+    "email": "noreply@oakwoodhealth.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Lakeside Savings",
+    "relation": "bank",
+    "email": "alerts@lakesidesaving.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Ben Ferreira",
+    "relation": "activities director at the senior center",
+    "email": "ben.ferreira@nimbusworks.example.com"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "DATA & PRODUCT MEETUP\nTuesday, November 17\n4:00 PM - 7:00 PM\nFoundry Hall, 2nd floor\nLightning talks | Networking\nSnacks provided\nNimbus Works: booth 33",
+    "facts": {
+      "event": "Data & Product Meetup",
+      "start": "2026-11-17T16:00",
+      "end": "2026-11-17T19:00",
+      "location": "Foundry Hall, 2nd floor"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "RIVERBEND CO-OP\n278 Main St, Chicago\nSAT 11-28-26  1:13PM\nReceipt #9411-82   Cashier Kai\n1 x Bananas  1.96\n1 x Pie crust 2pk  4.90\n1 x Whipped cream  3.68\nStuffing mix  3.96\nButter 1lb  5.31\nSUBTOTAL  19.81\nTOTAL  19.81\nVISA ****8199  19.81\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Riverbend Co-op",
+      "category": "groceries",
+      "total": 19.81
+    }
+  }
+}

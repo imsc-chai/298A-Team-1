@@ -1,0 +1,139 @@
+{
+  "user_id": "user_03",
+  "archetype": "student",
+  "note": "Hidden from the agent. Ground truth for routine/preference learning (future models).",
+  "routines": [
+    {
+      "key": "core",
+      "title": "BIO 520 Genomics lecture",
+      "days": [
+        1,
+        3
+      ],
+      "start": "10:00",
+      "end": "11:30",
+      "location": "Lakeshore Hall 201",
+      "series_id": "series_core"
+    },
+    {
+      "key": "activity",
+      "title": "Climbing with Dan",
+      "days": [
+        0,
+        3
+      ],
+      "start": "18:00",
+      "end": "19:00",
+      "location": "Boulder Barn",
+      "series_id": "series_activity"
+    },
+    {
+      "key": "block",
+      "title": "TA office hours",
+      "days": [
+        3
+      ],
+      "start": "14:00",
+      "end": "16:00",
+      "location": "Lakeshore Hall 104",
+      "series_id": "series_block"
+    },
+    {
+      "key": "boss",
+      "title": "Advisor meeting - thesis progress",
+      "days": [
+        0
+      ],
+      "start": "14:00",
+      "end": "14:30",
+      "location": "Lakeshore Hall 392",
+      "series_id": "series_boss"
+    },
+    {
+      "key": "team",
+      "title": "BIO 520 Genomics project sync",
+      "days": [
+        2
+      ],
+      "start": "16:00",
+      "end": "16:45",
+      "location": "Library basement",
+      "series_id": "series_team"
+    }
+  ],
+  "preferences": [
+    {
+      "id": "P1",
+      "statement": "Avoids anything with other people before 9am",
+      "kind": "explicit+implicit",
+      "rule": {
+        "type": "no_events_with_attendees_before",
+        "hour": 9
+      },
+      "evidence": [
+        "em_016",
+        "em_029",
+        "em_031"
+      ]
+    },
+    {
+      "id": "P2",
+      "statement": "Declines social plans on Sunday evenings",
+      "kind": "implicit",
+      "rule": {
+        "type": "no_events_with_attendees_on_weekday_after",
+        "weekday": 6,
+        "hour": 17
+      },
+      "evidence": [
+        "em_067",
+        "em_068",
+        "em_113",
+        "em_114"
+      ]
+    },
+    {
+      "id": "P3",
+      "statement": "Replies to family the same day, usually within ~2.5 hours",
+      "kind": "implicit",
+      "rule": {
+        "type": "reply_latency_max_minutes",
+        "contacts": [
+          "c09",
+          "c10"
+        ],
+        "minutes": 150
+      },
+      "evidence": [
+        "em_077",
+        "em_095",
+        "em_097",
+        "em_127"
+      ]
+    },
+    {
+      "id": "P4",
+      "statement": "Diet: pescatarian",
+      "kind": "explicit",
+      "rule": {
+        "type": "statement_only"
+      },
+      "evidence": [
+        "em_033",
+        "em_034"
+      ]
+    }
+  ],
+  "deletion_events": [
+    {
+      "id": "DEL1",
+      "requested_at": "2026-11-21T10:12",
+      "requested_by": "user",
+      "target": "third party (RideNow): account + trip history",
+      "evidence": [
+        "em_133",
+        "em_134"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "FAMILY FUN RUN\nTuesday, November 17\n11:00 AM - 3:00 PM\nWestfield park track\n1-mile kids' race + 5K\nMedals for every finisher",
+    "facts": {
+      "event": "Family Fun Run",
+      "start": "2026-11-17T11:00",
+      "end": "2026-11-17T15:00",
+      "location": "Westfield park track"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Green Leaf Grocers\n2168 Cedar Blvd, Raleigh\nTel 555-0189\n11/28/2026   1:48 PM\nReceipt #9735-79   Cashier Ana\nCheddar block  4.54\nCranberries  3.02\n1 x Pasta  2.54\nDark chocolate  3.84\n1 x Eggs dozen  3.80\nTOTAL  17.74\nVISA ****5850  17.74\nYou saved today  4.29\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Green Leaf Grocers",
+      "category": "groceries",
+      "total": 17.74
+    }
+  }
+}

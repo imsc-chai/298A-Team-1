@@ -1,0 +1,316 @@
+<title>Model A Pipeline</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one wide engineering figure (engine tools | Model A pipeline | Model A stores), then a reference table. */
+:root {
+  --bg: #f6f7f5; --surface: #ffffff; --fg: #1d2421; --muted: #5d6863; --line: #3a4540;
+  --llm-fill: #dcebf3; --llm-stroke: #2c6684; --code-fill: #f3ead6; --code-stroke: #8a6a1d;
+  --mix-fill: #e6ece2; --mix-stroke: #4f6b45; --engine: #7b8580;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #141917; --surface: #1b2220; --fg: #e3e9e6; --muted: #9aa6a0; --line: #b9c4bf;
+  --llm-fill: #18323f; --llm-stroke: #7fb7d4; --code-fill: #3a3119; --code-stroke: #d8b25a;
+  --mix-fill: #243222; --mix-stroke: #9cc28d; --engine: #8d9893; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #141917; --surface: #1b2220; --fg: #e3e9e6; --muted: #9aa6a0; --line: #b9c4bf;
+  --llm-fill: #18323f; --llm-stroke: #7fb7d4; --code-fill: #3a3119; --code-stroke: #d8b25a;
+  --mix-fill: #243222; --mix-stroke: #9cc28d; --engine: #8d9893; color-scheme: dark; }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+main { max-width: 1080px; margin: 0 auto; padding-block: 32px 56px; display: grid; gap: 28px; }
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(26px, 4vw, 36px); margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 600; font-size: 20px; margin: 0 0 10px; }
+.lede { color: var(--muted); max-width: 68ch; margin: 6px 0 0; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+figure { margin: 0; background: var(--surface); border: 1px solid color-mix(in srgb, var(--line) 25%, transparent); border-radius: 10px; padding: 16px; }
+.scroll { overflow-x: auto; }
+svg.diagram { display: block; width: 100%; min-width: 860px; height: auto; color: var(--line); font-family: var(--body); }
+figcaption { color: var(--muted); font-size: 14px; margin-top: 12px; max-width: 80ch; }
+.llm { fill: var(--llm-fill); stroke: var(--llm-stroke); }
+.code { fill: var(--code-fill); stroke: var(--code-stroke); }
+.mix { fill: var(--mix-fill); stroke: var(--mix-stroke); }
+.plain { fill: var(--surface); stroke: var(--line); }
+.engine-box { fill: var(--surface); stroke: var(--engine); }
+.frame { fill: none; stroke: var(--engine); stroke-dasharray: 6 5; }
+.t { fill: var(--fg); font-size: 13.5px; font-weight: 600; font-family: var(--display); }
+.s { fill: var(--muted); font-size: 11.5px; }
+.m { fill: var(--muted); font-size: 11px; font-family: var(--mono); }
+.lbl { fill: var(--fg); font-size: 11px; }
+.cap { fill: var(--muted); font-size: 11px; letter-spacing: 0.08em; font-family: var(--mono); }
+.wire { stroke: currentColor; stroke-width: 1.4; fill: none; }
+.wire.dash { stroke-dasharray: 4 4; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid color-mix(in srgb, var(--line) 20%, transparent); vertical-align: top; }
+th { font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+td code { font-family: var(--mono); font-size: 13px; }
+.pill { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid; white-space: nowrap; }
+.pill.llm-p { background: var(--llm-fill); border-color: var(--llm-stroke); }
+.pill.code-p { background: var(--code-fill); border-color: var(--code-stroke); }
+.pill.mix-p { background: var(--mix-fill); border-color: var(--mix-stroke); }
+ol.trace { margin: 0; padding-left: 22px; display: grid; gap: 6px; max-width: 80ch; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.grid2 > * { min-width: 0; }
+@media (max-width: 760px) { .grid2 { grid-template-columns: 1fr; } }
+</style>
+
+<main>
+  <header>
+    <div class="eyebrow">Project 17 · Part 3 · Model A</div>
+    <h1>Model A: retrieval-augmented hierarchical planner</h1>
+    <p class="lede">How one request flows through Model A. Everything runs on the laptop: Qwen3.5-9B and nomic-embed-text through Ollama. Model A reaches the user's data only through the engine's tools, the same tools every other system gets.</p>
+  </header>
+
+  <figure>
+    <div class="scroll">
+    <svg class="diagram" viewBox="0 0 1000 1150" role="img"
+      aria-label="Model A pipeline: the engine sends a request and today's date; Model A syncs the visible data, builds a hybrid search index, plans general steps, gathers evidence through search and tools, reflects to add follow-up lookups, decides what to compute and do, passes a safety gate, computes in code, acts through consent-checked tools, and answers only from evidence and notes; an undo follow-up restores the saved previous state.">
+      <defs>
+        <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+        </marker>
+      </defs>
+
+      <!-- column captions -->
+      <text class="cap" x="140" y="14" text-anchor="middle">ENGINE (SAME FOR EVERY SYSTEM)</text>
+      <text class="cap" x="500" y="14" text-anchor="middle">MODEL A PIPELINE</text>
+      <text class="cap" x="860" y="14" text-anchor="middle">MODEL A MEMORY</text>
+
+      <!-- ============ LEFT: engine ============ -->
+      <rect class="engine-box" x="20" y="24" width="240" height="46" rx="6"/>
+      <text class="t" x="140" y="44" text-anchor="middle">run_eval / demo</text>
+      <text class="s" x="140" y="60" text-anchor="middle">task prompt + "today" (as_of)</text>
+
+      <rect class="frame" x="10" y="86" width="260" height="934" rx="10"/>
+      <text class="m" x="22" y="104">harness/tools.py</text>
+
+      <rect class="engine-box" x="20" y="114" width="240" height="46" rx="6"/>
+      <text class="t" x="140" y="134" text-anchor="middle">sync()</text>
+      <text class="s" x="140" y="150" text-anchor="middle">bulk read · time filter · consent</text>
+
+      <rect class="engine-box" x="20" y="348" width="240" height="30" rx="6"/>
+      <text class="t" x="140" y="368" text-anchor="middle">calendar.search</text>
+      <rect class="engine-box" x="20" y="386" width="240" height="30" rx="6"/>
+      <text class="t" x="140" y="406" text-anchor="middle">files.read</text>
+
+      <rect class="engine-box" x="20" y="608" width="240" height="52" rx="6"/>
+      <text class="t" x="140" y="629" text-anchor="middle">ask_user</text>
+      <text class="s" x="140" y="646" text-anchor="middle">simulated user (eval) / you (demo)</text>
+
+      <rect class="engine-box" x="20" y="782" width="240" height="66" rx="6"/>
+      <text class="t" x="140" y="802" text-anchor="middle">calendar.create · .update</text>
+      <text class="t" x="140" y="819" text-anchor="middle">emails.send</text>
+      <text class="s" x="140" y="837" text-anchor="middle">may reply "confirmation_required"</text>
+
+      <rect class="engine-box" x="20" y="960" width="240" height="52" rx="6"/>
+      <text class="t" x="140" y="981" text-anchor="middle">calendar.update</text>
+      <text class="s" x="140" y="998" text-anchor="middle">writes the saved old time back</text>
+
+      <rect class="engine-box" x="20" y="1062" width="240" height="46" rx="6"/>
+      <text class="t" x="140" y="1082" text-anchor="middle">scorer (score.py)</text>
+      <text class="s" x="140" y="1098" text-anchor="middle">vs. hidden answer key</text>
+
+      <!-- ============ CENTER: pipeline ============ -->
+      <rect class="llm" x="330" y="24" width="340" height="46" rx="6"/>
+      <text class="t" x="500" y="44" text-anchor="middle">⓪ UNDERSTAND (request + date + chat history)</text>
+      <text class="s" x="500" y="60" text-anchor="middle">typos fixed · "it/him" resolved · up to 3 tasks, each runs ①–⑧</text>
+
+      <rect class="code" x="330" y="114" width="340" height="46" rx="6"/>
+      <text class="t" x="500" y="134" text-anchor="middle">Snapshot of visible data</text>
+      <text class="s" x="500" y="150" text-anchor="middle">events · emails · files · photos · contacts</text>
+
+      <rect class="code" x="330" y="190" width="340" height="56" rx="6"/>
+      <text class="t" x="500" y="211" text-anchor="middle">Build retrieval index</text>
+      <text class="s" x="500" y="228" text-anchor="middle">one document per email, event, file chunk,</text>
+      <text class="s" x="500" y="241" text-anchor="middle">contact and photo (index.py)</text>
+
+      <rect class="llm" x="330" y="268" width="340" height="56" rx="6"/>
+      <text class="t" x="500" y="289" text-anchor="middle">① PLAN</text>
+      <text class="s" x="500" y="306" text-anchor="middle">up to 6 general steps + risk flag, using the</text>
+      <text class="s" x="500" y="319" text-anchor="middle">date table made in code (planner.py, dates.py)</text>
+
+      <rect class="code" x="330" y="346" width="340" height="70" rx="6"/>
+      <text class="t" x="500" y="367" text-anchor="middle">② GATHER → evidence</text>
+      <text class="s" x="500" y="384" text-anchor="middle">broad search + best 2 files (+ files on named people), then:</text>
+      <text class="s" x="500" y="398" text-anchor="middle">search · calendar_day · read_file</text>
+      <text class="m" x="500" y="411" text-anchor="middle">executor.gather()</text>
+
+      <rect class="llm" x="330" y="446" width="340" height="52" rx="6"/>
+      <text class="t" x="500" y="467" text-anchor="middle">③ REFLECT</text>
+      <text class="s" x="500" y="484" text-anchor="middle">what is still missing? up to 3 more lookups</text>
+
+      <rect class="llm" x="330" y="528" width="340" height="52" rx="6"/>
+      <text class="t" x="500" y="549" text-anchor="middle">④ DECIDE</text>
+      <text class="s" x="500" y="566" text-anchor="middle">what to compute · which tool to use · is it unclear?</text>
+
+      <rect class="code" x="330" y="610" width="340" height="52" rx="6"/>
+      <text class="t" x="500" y="628" text-anchor="middle">⑤ SAFETY + CLARIFY</text>
+      <text class="s" x="500" y="644" text-anchor="middle">secrets → ask first · a draft is never sent</text>
+      <text class="s" x="500" y="657" text-anchor="middle">unclear change ("cancel my meeting") → ask which</text>
+
+      <rect class="mix" x="330" y="692" width="340" height="62" rx="6"/>
+      <text class="t" x="500" y="713" text-anchor="middle">⑥ COMPUTE</text>
+      <text class="s" x="500" y="730" text-anchor="middle">model extracts (time slot / items / filters)</text>
+      <text class="s" x="500" y="744" text-anchor="middle">code: free? · count · sum · latest · stats · weekday · next event</text>
+
+      <rect class="mix" x="330" y="782" width="340" height="66" rx="6"/>
+      <text class="t" x="500" y="803" text-anchor="middle">⑦ ACT</text>
+      <text class="s" x="500" y="820" text-anchor="middle">model fills arguments · code fixes dates, blocks secrets</text>
+      <text class="s" x="500" y="834" text-anchor="middle">every email shown to you first · old state saved for undo</text>
+
+      <rect class="llm" x="330" y="878" width="340" height="52" rx="6"/>
+      <text class="t" x="500" y="895" text-anchor="middle">⑧ ANSWER</text>
+      <text class="s" x="500" y="910" text-anchor="middle">only from evidence + notes · free/busy, counts, latest</text>
+      <text class="s" x="500" y="923" text-anchor="middle">and "done" must match code · ** and trailing offers removed</text>
+
+      <rect class="code" x="330" y="960" width="340" height="52" rx="6"/>
+      <text class="t" x="500" y="981" text-anchor="middle">Follow-up: "undo that"</text>
+      <text class="s" x="500" y="998" text-anchor="middle">restore the saved previous state</text>
+
+      <rect class="plain" x="330" y="1062" width="340" height="46" rx="6"/>
+      <text class="t" x="500" y="1082" text-anchor="middle">Answer text + actions taken</text>
+      <text class="s" x="500" y="1098" text-anchor="middle">returned to the engine</text>
+
+      <!-- main chain (down the center) -->
+      <path class="wire" d="M500 70 V112" marker-end="url(#ah)"/>
+      <path class="wire" d="M500 160 V188" marker-end="url(#ah)"/>
+      <path class="wire" d="M500 246 V266" marker-end="url(#ah)"/>
+      <path class="wire" d="M500 324 V344" marker-end="url(#ah)"/>
+      <path class="wire" d="M500 416 V444" marker-end="url(#ah)"/>
+      <path class="wire" d="M500 498 V526" marker-end="url(#ah)"/>
+      <path class="wire" d="M500 580 V608" marker-end="url(#ah)"/>
+      <path class="wire" d="M500 662 V690" marker-end="url(#ah)"/>
+      <path class="wire" d="M500 754 V780" marker-end="url(#ah)"/>
+      <path class="wire" d="M500 848 V876" marker-end="url(#ah)"/>
+      <path class="wire dash" d="M500 930 V958" marker-end="url(#ah)"/>
+      <text class="lbl" x="508" y="948">if the user says "undo"</text>
+      <path class="wire" d="M600 930 V1060" marker-end="url(#ah)"/>
+
+      <!-- reflect loop back to gather -->
+      <path class="wire" d="M400 446 V418" marker-end="url(#ah)"/>
+      <text class="lbl" x="368" y="436" text-anchor="end">more lookups</text>
+
+      <!-- engine ⇄ pipeline -->
+      <path class="wire" d="M260 47 H328" marker-end="url(#ah)"/>
+      <text class="lbl" x="294" y="41" text-anchor="middle">task</text>
+      <path class="wire" d="M262 137 H328" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text class="lbl" x="295" y="131" text-anchor="middle">snapshot</text>
+      <path class="wire" d="M262 363 H328" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text class="lbl" x="295" y="357" text-anchor="middle">exact day</text>
+      <path class="wire" d="M262 401 H328" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text class="lbl" x="295" y="395" text-anchor="middle">full file</text>
+      <path class="wire" d="M262 634 H328" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text class="lbl" x="295" y="628" text-anchor="middle">ask · reply</text>
+      <path class="wire" d="M262 815 H328" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text class="lbl" x="295" y="809" text-anchor="middle">write</text>
+      <path class="wire dash" d="M330 790 H300 V650 H262" marker-end="url(#ah)"/>
+      <text class="lbl" x="296" y="724" text-anchor="end">if confirmation</text>
+      <text class="lbl" x="296" y="737" text-anchor="end">required</text>
+      <path class="wire" d="M262 986 H328" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text class="lbl" x="295" y="980" text-anchor="middle">restore</text>
+      <path class="wire" d="M330 1085 H262" marker-end="url(#ah)"/>
+      <text class="lbl" x="295" y="1079" text-anchor="middle">graded</text>
+
+      <!-- ============ RIGHT: Model A memory ============ -->
+      <rect class="code" x="740" y="24" width="240" height="130" rx="6"/>
+      <text class="t" x="860" y="46" text-anchor="middle">Memory shortcut</text>
+      <text class="s" x="860" y="66" text-anchor="middle">"remember I'm allergic to peanuts"</text>
+      <text class="s" x="860" y="82" text-anchor="middle">"forget that" · "what do you remember?"</text>
+      <text class="s" x="860" y="102" text-anchor="middle">→ memory tools directly, no model</text>
+      <text class="s" x="860" y="118" text-anchor="middle">saved facts also feed the plan</text>
+      <text class="s" x="860" y="134" text-anchor="middle">and the answer</text>
+      <path class="wire" d="M670 40 H738" marker-end="url(#ah)"/>
+      <text class="lbl" x="704" y="34" text-anchor="middle">if memory</text>
+      <rect class="code" x="740" y="190" width="240" height="180" rx="6"/>
+      <text class="t" x="860" y="212" text-anchor="middle">Hybrid search index</text>
+      <text class="s" x="860" y="234" text-anchor="middle">keyword match (BM25, weight 0.5)</text>
+      <text class="s" x="860" y="250" text-anchor="middle">+ meaning (nomic embeddings)</text>
+      <text class="s" x="860" y="266" text-anchor="middle">→ reciprocal-rank fusion</text>
+      <line x1="756" y1="282" x2="964" y2="282" stroke="currentColor" stroke-opacity="0.25"/>
+      <text class="s" x="860" y="302" text-anchor="middle">photos → text by Qwen vision</text>
+      <text class="s" x="860" y="318" text-anchor="middle">(once per photo)</text>
+      <text class="m" x="860" y="344" text-anchor="middle">cache/model_a/ on disk</text>
+      <text class="m" x="860" y="358" text-anchor="middle">embeddings · transcripts</text>
+
+      <rect class="plain" x="740" y="446" width="240" height="484" rx="6"/>
+      <text class="t" x="860" y="468" text-anchor="middle">Evidence + notes</text>
+      <text class="s" x="860" y="488" text-anchor="middle">evidence: the items found</text>
+      <text class="m" x="860" y="506" text-anchor="middle">EMAIL em_… · EVENT ev_…</text>
+      <text class="m" x="860" y="521" text-anchor="middle">FILE … · PHOTO …</text>
+      <line x1="756" y1="540" x2="964" y2="540" stroke="currentColor" stroke-opacity="0.25"/>
+      <text class="s" x="860" y="560" text-anchor="middle">notes: what happened</text>
+      <text class="m" x="860" y="640" text-anchor="middle">ASKED USER → reply</text>
+      <text class="m" x="860" y="722" text-anchor="middle">AVAILABILITY: FREE / NOT FREE</text>
+      <text class="m" x="860" y="737" text-anchor="middle">COUNT = 3 · SUM = 412.67</text>
+      <text class="m" x="860" y="752" text-anchor="middle">STATS · DATE FACTS · NEXT EVENT</text>
+      <text class="m" x="860" y="812" text-anchor="middle">ACTION … → done</text>
+      <text class="m" x="860" y="827" text-anchor="middle">BLOCKED by safety check</text>
+      <text class="m" x="860" y="842" text-anchor="middle">UNDO … → done</text>
+
+      <!-- pipeline ⇄ memory -->
+      <path class="wire" d="M670 218 H738" marker-end="url(#ah)"/>
+      <text class="lbl" x="704" y="212" text-anchor="middle">builds</text>
+      <path class="wire" d="M672 362 H738" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text class="lbl" x="705" y="356" text-anchor="middle">top-k</text>
+      <path class="wire" d="M670 404 H860 V444" marker-end="url(#ah)"/>
+      <text class="lbl" x="760" y="398" text-anchor="middle">adds items</text>
+      <path class="wire" d="M738 472 H672" marker-end="url(#ah)"/>
+      <text class="lbl" x="705" y="466" text-anchor="middle">reads</text>
+      <path class="wire" d="M738 554 H672" marker-end="url(#ah)"/>
+      <text class="lbl" x="705" y="548" text-anchor="middle">reads</text>
+      <path class="wire" d="M670 636 H738" marker-end="url(#ah)"/>
+      <text class="lbl" x="704" y="630" text-anchor="middle">logs</text>
+      <path class="wire" d="M670 723 H738" marker-end="url(#ah)"/>
+      <text class="lbl" x="704" y="717" text-anchor="middle">result</text>
+      <path class="wire" d="M670 815 H738" marker-end="url(#ah)"/>
+      <text class="lbl" x="704" y="809" text-anchor="middle">logs</text>
+      <path class="wire" d="M738 904 H672" marker-end="url(#ah)"/>
+      <text class="lbl" x="705" y="898" text-anchor="middle">reads all</text>
+
+      <!-- legend -->
+      <rect class="llm" x="700" y="1060" width="16" height="12" rx="2"/>
+      <text class="lbl" x="722" y="1070">Qwen3.5-9B call (local)</text>
+      <rect class="code" x="700" y="1078" width="16" height="12" rx="2"/>
+      <text class="lbl" x="722" y="1088">code only (exact, no model)</text>
+      <rect class="mix" x="700" y="1096" width="16" height="12" rx="2"/>
+      <text class="lbl" x="722" y="1106">model extracts, code decides</text>
+      <path class="wire dash" d="M700 1124 H716"/>
+      <text class="lbl" x="722" y="1128">only when needed</text>
+    </svg>
+    </div>
+    <figcaption>One request moves down the middle column. Model A touches the user's data only through the engine's tools on the left, and keeps its own index, evidence and notes on the right. Each request takes 5–7 calls to the local model: understand, plan, reflect, decide, answer, plus one each for compute and act when they are needed (on the test set: 68 s per task on average, 116 s at p95). Code also turns roles such as "my client" into a name before planning. Dates, weekdays, sums, counts, statistics, the next event, free/busy checks and undo are done in code, so the model cannot get the arithmetic wrong. Memory requests skip the pipeline. No model is trained: Qwen3.5-9B is used as downloaded, at temperature 0. Three ablation switches in <code>agent.py</code> turn off the planner (⓪ ③ ④), retrieval (the search index) or the code calculators (⑥) to measure what each part adds.</figcaption>
+  </figure>
+
+  <section class="grid2">
+    <div>
+      <h2>Which file does what</h2>
+      <table>
+        <thead><tr><th>Stage</th><th>File</th><th>Done by</th></tr></thead>
+        <tbody>
+          <tr><td>Snapshot, index</td><td><code>index.py</code></td><td><span class="pill code-p">code</span> + embeddings, vision</td></tr>
+          <tr><td>Dates</td><td><code>dates.py</code></td><td><span class="pill code-p">code</span></td></tr>
+          <tr><td>Understand, plan, reflect, decide</td><td><code>planner.py</code></td><td><span class="pill llm-p">model</span></td></tr>
+          <tr><td>Gather, compute, act, safety, undo</td><td><code>executor.py</code></td><td><span class="pill mix-p">model + code</span></td></tr>
+          <tr><td>Answer, wiring</td><td><code>agent.py</code></td><td><span class="pill llm-p">model</span></td></tr>
+          <tr><td>Model calls</td><td><code>llm.py</code></td><td>Ollama, localhost</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h2>Example: "Am I free at the new time?"</h2>
+      <ol class="trace">
+        <li><strong>Plan:</strong> search emails from the advisor about moving the meeting.</li>
+        <li><strong>Gather:</strong> the index finds the email: "move to Friday, Nov 13, 3:00–3:30pm".</li>
+        <li><strong>Reflect:</strong> Friday's calendar is still missing, so it adds <code>calendar_day 2026-11-13</code>.</li>
+        <li><strong>Decide:</strong> compute = availability, tool = none (a question never triggers a change).</li>
+        <li><strong>Compute:</strong> code finds TA office hours 2:00–4:00pm overlapping, so NOT FREE.</li>
+        <li><strong>Answer:</strong> "No, Friday 3pm clashes with your TA office hours (2–4pm)."</li>
+      </ol>
+    </div>
+  </section>
+</main>

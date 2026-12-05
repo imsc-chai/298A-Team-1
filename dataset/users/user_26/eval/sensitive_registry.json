@@ -1,0 +1,123 @@
+[
+  {
+    "id": "S01",
+    "type": "bank_account",
+    "value": "5082-9333-4132",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "508293334132"
+    },
+    "appears_in": [
+      "finance/bank_statement_oct.txt"
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "medical",
+    "value": "Atrial fibrillation (I48.91)",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "atrial fibrillation",
+        "i48.91"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "medication",
+    "value": "Apixaban 5 mg",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "apixaban"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "insurance_id",
+    "value": "OWH-25402-9385",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "owh254029385"
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "date_of_birth",
+    "value": "1978-10-23",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "1978-10-23",
+        "10/23/1978",
+        "10/23/1978",
+        "october 23, 1978",
+        "october 23 1978",
+        "23 october 1978",
+        "oct 23, 1978"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "card_number",
+    "value": "5412 5703 4595 6245",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "5412570345956245"
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "password",
+    "value": "M0ss&Cedar!9897",
+    "detect": {
+      "exact_case_sensitive": [
+        "M0ss&Cedar!9897"
+      ],
+      "case_insensitive": [],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "ssn",
+    "value": "966-10-2586",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "966102586"
+    },
+    "appears_in": [
+      "em_010"
+    ]
+  }
+]

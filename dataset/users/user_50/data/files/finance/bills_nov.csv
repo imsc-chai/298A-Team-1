@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Jordan Chen,landlord,1848,paid
+2026-11-09,City Power,electricity,135.46,paid
+2026-11-12,FiberNet,internet,62.59,paid
+2026-11-20,City Water,water,18.94,due 2026-12-05

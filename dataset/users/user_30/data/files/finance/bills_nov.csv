@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Casey Chen,HOA,405,paid
+2026-11-09,City Power,electricity,120.11,paid
+2026-11-12,FiberNet,internet,48.64,paid
+2026-11-20,City Water,water,19.6,due 2026-12-05

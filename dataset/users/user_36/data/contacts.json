@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Jonah Schmidt",
+    "relation": "main client (account lead)",
+    "email": "jonah.schmidt@copperline.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Andre Schmidt",
+    "relation": "client (different company)",
+    "email": "andre.schmidt@harbordigital.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Pat Nguyen",
+    "relation": "cycling partner",
+    "email": "pat.nguyen@mail.example.com",
+    "phone": "+1-555-0189"
+  },
+  {
+    "id": "c04",
+    "name": "Patricia Murphy",
+    "relation": "acquaintance",
+    "email": "patricia.murphy@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Lena Walsh",
+    "relation": "collaborator",
+    "email": "lena.walsh@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Amara Banerjee",
+    "relation": "collaborator",
+    "email": "amara.banerjee@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jordan Kowalski",
+    "relation": "HOA treasurer",
+    "email": "jordan.kowalski@hoa.example.org",
+    "phone": "+1-555-0155"
+  },
+  {
+    "id": "c08",
+    "name": "Jordan Rossi",
+    "relation": "coworking community manager",
+    "email": "jordan.rossi@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Aisha Sato",
+    "relation": "father",
+    "email": "aisha.sato@mail.example.com",
+    "phone": "+1-555-0130"
+  },
+  {
+    "id": "c10",
+    "name": "Nadia Sato",
+    "relation": "sibling",
+    "email": "nadia.sato@mail.example.com",
+    "phone": "+1-555-0186"
+  },
+  {
+    "id": "c11",
+    "name": "Yuki Kowalski",
+    "relation": "friend",
+    "email": "yuki.kowalski@mail.example.com",
+    "phone": "+1-555-0185"
+  },
+  {
+    "id": "c12",
+    "name": "Gentle Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@gentledental.example.com",
+    "phone": "+1-555-0168"
+  },
+  {
+    "id": "c13",
+    "name": "Palo Verde Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@paloverdeclini.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Lakeside Savings",
+    "relation": "bank",
+    "email": "alerts@lakesidesaving.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Elena Tanaka",
+    "relation": "community manager at Arcadia Group",
+    "email": "elena.tanaka@arcadiagroup.example.com"
+  }
+]

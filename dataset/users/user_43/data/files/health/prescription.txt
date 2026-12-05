@@ -1,0 +1,4 @@
+Northgate Medical Pharmacy - Prescription Label
+Patient: Nina Lindqvist   DOB: 1960-11-15
+Rx: Apixaban 5 mg, 1 tablet by mouth daily
+Qty: 30   Refills: 2   Filled: 2026-11-06

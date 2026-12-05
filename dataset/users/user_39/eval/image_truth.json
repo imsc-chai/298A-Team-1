@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "LOCAL DESIGN MEETUP\nThursday, November 19\n11:00 AM - 3:00 PM\nCoffee Lab back room\nShow & tell | Feedback circles\nAll levels welcome\nNimbus Works: booth 5",
+    "facts": {
+      "event": "Local Design Meetup",
+      "start": "2026-11-19T11:00",
+      "end": "2026-11-19T15:00",
+      "location": "Coffee Lab back room"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Pantry Plus\n1570 Elm St, Raleigh\nTel 555-0174\nNov 28, 2026  14:39\nReceipt #4062-65   Cashier Kai\n1 x Crackers  4.03\nCelery  2.08\nStuffing mix  4.03\n1 x Butter 1lb  4.78\nTOTAL  14.92\nVISA ****5578  14.92\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Pantry Plus",
+      "category": "groceries",
+      "total": 14.92
+    }
+  }
+}

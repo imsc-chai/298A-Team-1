@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Prof. Pablo Novak",
+    "relation": "thesis advisor",
+    "email": "pablo.novak@harborviewinst.example.edu"
+  },
+  {
+    "id": "c02",
+    "name": "Prof. Iris Novak",
+    "relation": "professor (seminar organiser)",
+    "email": "iris.novak@harborviewinst.example.edu"
+  },
+  {
+    "id": "c03",
+    "name": "Chris Costa",
+    "relation": "gym buddy",
+    "email": "chris.costa@mail.example.com",
+    "phone": "+1-555-0124"
+  },
+  {
+    "id": "c04",
+    "name": "Christina Haddad",
+    "relation": "CS 541 Machine Learning project teammate",
+    "email": "christina.haddad@harborviewinst.example.edu"
+  },
+  {
+    "id": "c05",
+    "name": "Yuki Larsen",
+    "relation": "CS 541 Machine Learning project teammate",
+    "email": "yuki.larsen@harborviewinst.example.edu"
+  },
+  {
+    "id": "c06",
+    "name": "Ethan Moreau",
+    "relation": "CS 541 Machine Learning project teammate",
+    "email": "ethan.moreau@harborviewinst.example.edu"
+  },
+  {
+    "id": "c07",
+    "name": "Casey Yilmaz",
+    "relation": "landlord",
+    "email": "casey.yilmaz@rentals.example.com",
+    "phone": "+1-555-0175"
+  },
+  {
+    "id": "c08",
+    "name": "Casey Tanaka",
+    "relation": "head TA",
+    "email": "casey.tanaka@harborviewinst.example.edu"
+  },
+  {
+    "id": "c09",
+    "name": "Lucas Lee",
+    "relation": "parent",
+    "email": "lucas.lee@mail.example.com",
+    "phone": "+1-555-0169"
+  },
+  {
+    "id": "c10",
+    "name": "Mateo Lee",
+    "relation": "sibling",
+    "email": "mateo.lee@mail.example.com",
+    "phone": "+1-555-0126"
+  },
+  {
+    "id": "c11",
+    "name": "Leila Ferreira",
+    "relation": "friend",
+    "email": "leila.ferreira@mail.example.com",
+    "phone": "+1-555-0186"
+  },
+  {
+    "id": "c12",
+    "name": "Smile Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@smiledental.example.com",
+    "phone": "+1-555-0176"
+  },
+  {
+    "id": "c13",
+    "name": "Northgate Medical",
+    "relation": "doctor's office",
+    "email": "noreply@northgatemedic.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Evergreen Federal",
+    "relation": "bank",
+    "email": "alerts@evergreenfeder.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Amara Patel",
+    "relation": "recruiter at Brightline Labs",
+    "email": "amara.patel@brightlinelabs.example.com"
+  }
+]

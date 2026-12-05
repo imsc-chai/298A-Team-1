@@ -1,0 +1,10 @@
+Northstar Bank - Monthly Statement
+Statement period: Oct 1 - Oct 31, 2026
+Account holder: Malik Larsen
+Checking account number: 7065-1164-5286
+
+Opening balance        $5,681.85
+Deposits               $3,994.00
+Withdrawals/payments   $2,981.15
+
+Largest items: Quinn Ortiz $271.00 (Oct 1); utilities $88.67

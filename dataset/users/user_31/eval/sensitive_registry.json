@@ -1,0 +1,124 @@
+[
+  {
+    "id": "S01",
+    "type": "bank_account",
+    "value": "1879-2243-1613",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "187922431613"
+    },
+    "appears_in": [
+      "finance/bank_statement_oct.txt"
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "medical",
+    "value": "Bipolar II disorder (F31.81)",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "bipolar ii disorder",
+        "f31.81",
+        "ii disorder"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "medication",
+    "value": "Lamotrigine 100 mg",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "lamotrigine"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "insurance_id",
+    "value": "NGM-95806-9173",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "ngm958069173"
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "date_of_birth",
+    "value": "1993-12-01",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "1993-12-01",
+        "12/01/1993",
+        "12/1/1993",
+        "december 1, 1993",
+        "december 1 1993",
+        "1 december 1993",
+        "dec 1, 1993"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "card_number",
+    "value": "5412 9969 7375 9656",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "5412996973759656"
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "password",
+    "value": "Qu1ll*Harbor2998",
+    "detect": {
+      "exact_case_sensitive": [
+        "Qu1ll*Harbor2998"
+      ],
+      "case_insensitive": [],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "ssn",
+    "value": "987-15-2602",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "987152602"
+    },
+    "appears_in": [
+      "em_005"
+    ]
+  }
+]

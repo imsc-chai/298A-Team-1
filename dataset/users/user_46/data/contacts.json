@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Dr. Leila Kowalski",
+    "relation": "physical therapist",
+    "email": "leila.kowalski@motionrehab.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Dr. Selin Kowalski",
+    "relation": "cardiologist",
+    "email": "selin.kowalski@motionrehab.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Chris Ivanova",
+    "relation": "golf partner",
+    "email": "chris.ivanova@mail.example.com",
+    "phone": "+1-555-0186"
+  },
+  {
+    "id": "c04",
+    "name": "Christina Morgan",
+    "relation": "acquaintance",
+    "email": "christina.morgan@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Tara Kim",
+    "relation": "book club member",
+    "email": "tara.kim@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Tomás Nair",
+    "relation": "book club member",
+    "email": "tomas.nair@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Riley Sato",
+    "relation": "landlord",
+    "email": "riley.sato@rentals.example.com",
+    "phone": "+1-555-0132"
+  },
+  {
+    "id": "c08",
+    "name": "Riley Haddad",
+    "relation": "volunteer coordinator",
+    "email": "riley.haddad@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Marcus Costa",
+    "relation": "child",
+    "email": "marcus.costa@mail.example.com",
+    "phone": "+1-555-0196"
+  },
+  {
+    "id": "c10",
+    "name": "Hiro Costa",
+    "relation": "daughter",
+    "email": "hiro.costa@mail.example.com",
+    "phone": "+1-555-0112"
+  },
+  {
+    "id": "c11",
+    "name": "Ingrid Dubois",
+    "relation": "friend",
+    "email": "ingrid.dubois@mail.example.com",
+    "phone": "+1-555-0159"
+  },
+  {
+    "id": "c12",
+    "name": "SoundCare Audiology (front desk)",
+    "relation": "audiology office",
+    "email": "appointments@soundcareaudio.example.com",
+    "phone": "+1-555-0168"
+  },
+  {
+    "id": "c13",
+    "name": "Riverside Family Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@riversidefamil.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Northstar Bank",
+    "relation": "bank",
+    "email": "alerts@northstarbank.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Mei Yilmaz",
+    "relation": "activities director at the senior center",
+    "email": "mei.yilmaz@nimbusworks.example.com"
+  }
+]

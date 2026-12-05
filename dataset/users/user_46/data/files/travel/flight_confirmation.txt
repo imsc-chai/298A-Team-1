@@ -1,0 +1,14 @@
+BLUEBIRD AIR - E-TICKET RECEIPT
+
+Thank you for booking with Bluebird Air.
+
+Confirmation code: JHQRP3
+Passenger: FELIX COSTA
+
+OUTBOUND  BB 1178  Wed Nov 25  SJC 8:30am -> SAN 10:45am
+RETURN    BB 6861  Sun Nov 29  SAN 7:05pm -> SJC 9:20pm
+
+Total paid: $474.35
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

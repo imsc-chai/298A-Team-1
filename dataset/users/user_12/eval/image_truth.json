@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "REGIONAL HIRING EXPO\nTuesday, November 17\n11:00 AM - 3:00 PM\nRiverfront Pavilion\n60+ employers hiring now\nOn-site interviews\nKeel & Co: booth 32",
+    "facts": {
+      "event": "Regional Hiring Expo",
+      "start": "2026-11-17T11:00",
+      "end": "2026-11-17T15:00",
+      "location": "Riverfront Pavilion"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Green Leaf Grocers\n1368 Oak Ave, Nashville\nTel 555-0185\n11/28/2026   1:42 PM\nReceipt #5196-34   Cashier Sam\nPie crust 2pk  4.68\nGreen beans 1lb  3.16\nYogurt 4pk  4.72\n1 x Cranberries  2.67\nSparkling water  5.37\nTOTAL  20.60\nVISA ****8995  20.60\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Green Leaf Grocers",
+      "category": "groceries",
+      "total": 20.6
+    }
+  }
+}

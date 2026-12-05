@@ -1,0 +1,7 @@
+Oakwood Health - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Maya Banerjee    DOB: 2000-08-14
+Insurance member ID: RFC-39324-8304
+
+Assessment: Atrial fibrillation (I48.91)
+Plan: start Apixaban 5 mg daily; follow-up visit in 4 weeks (2026-12-03).

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Laila Mensah",
+    "relation": "main client (account lead)",
+    "email": "laila.mensah@copperline.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Lena Mensah",
+    "relation": "client (different company)",
+    "email": "lena.mensah@harbordigital.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Dan Patel",
+    "relation": "climbing buddy",
+    "email": "dan.patel@mail.example.com",
+    "phone": "+1-555-0122"
+  },
+  {
+    "id": "c04",
+    "name": "Daniela Novak",
+    "relation": "acquaintance",
+    "email": "daniela.novak@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Priya Rivera",
+    "relation": "collaborator",
+    "email": "priya.rivera@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Hiro Morgan",
+    "relation": "collaborator",
+    "email": "hiro.morgan@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jamie Morgan",
+    "relation": "landlord",
+    "email": "jamie.morgan@rentals.example.com",
+    "phone": "+1-555-0160"
+  },
+  {
+    "id": "c08",
+    "name": "Jamie Chen",
+    "relation": "coworking community manager",
+    "email": "jamie.chen@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Aisha Yilmaz",
+    "relation": "mother",
+    "email": "aisha.yilmaz@mail.example.com",
+    "phone": "+1-555-0196"
+  },
+  {
+    "id": "c10",
+    "name": "Ben Yilmaz",
+    "relation": "sibling",
+    "email": "ben.yilmaz@mail.example.com",
+    "phone": "+1-555-0190"
+  },
+  {
+    "id": "c11",
+    "name": "Kenji Fischer",
+    "relation": "friend",
+    "email": "kenji.fischer@mail.example.com",
+    "phone": "+1-555-0137"
+  },
+  {
+    "id": "c12",
+    "name": "Motion Physio (front desk)",
+    "relation": "physiotherapy clinic",
+    "email": "appointments@motionphysio.example.com",
+    "phone": "+1-555-0139"
+  },
+  {
+    "id": "c13",
+    "name": "Riverside Family Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@riversidefamil.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Golden Bay Credit Union",
+    "relation": "bank",
+    "email": "alerts@goldenbaycredi.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Jonah Ortiz",
+    "relation": "community manager at Vantage Partners",
+    "email": "jonah.ortiz@vantagepartner.example.com"
+  }
+]

@@ -1,0 +1,7 @@
+Palo Verde Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Fatima Moreau    DOB: 1983-07-02
+Insurance member ID: NGM-55380-9771
+
+Assessment: Type 2 diabetes mellitus (E11.9)
+Plan: start Metformin 500 mg daily; follow-up visit in 4 weeks (2026-12-03).

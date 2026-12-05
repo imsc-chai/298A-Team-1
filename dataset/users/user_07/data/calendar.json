@@ -1,0 +1,1258 @@
+[
+  {
+    "id": "ev_001",
+    "title": "Run",
+    "start": "2026-11-01T08:00",
+    "end": "2026-11-01T08:45",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_002",
+    "title": "Library study block",
+    "start": "2026-11-01T12:00",
+    "end": "2026-11-01T14:00",
+    "location": "Main library",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-10-31T23:04",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_003",
+    "title": "Haircut",
+    "start": "2026-11-01T14:00",
+    "end": "2026-11-01T14:45",
+    "location": "Clip Joint",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_004",
+    "title": "ECON 610 Econometrics lecture",
+    "start": "2026-11-02T09:00",
+    "end": "2026-11-02T10:30",
+    "location": "Riverton Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_005",
+    "title": "Grading session",
+    "start": "2026-11-02T12:00",
+    "end": "2026-11-02T14:00",
+    "location": "Department lounge",
+    "attendees": [
+      "c08"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_006",
+    "title": "Department colloquium",
+    "start": "2026-11-02T15:30",
+    "end": "2026-11-02T16:30",
+    "location": "Auditorium",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_007",
+    "title": "Thesis writing block",
+    "start": "2026-11-02T16:30",
+    "end": "2026-11-02T18:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_008",
+    "title": "Grading session",
+    "start": "2026-11-03T10:00",
+    "end": "2026-11-03T12:00",
+    "location": "Department lounge",
+    "attendees": [
+      "c08"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T07:00"
+  },
+  {
+    "id": "ev_009",
+    "title": "Gym with Chris",
+    "start": "2026-11-03T18:00",
+    "end": "2026-11-03T19:00",
+    "location": "Campus Rec Center",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_010",
+    "title": "ECON 610 Econometrics lecture",
+    "start": "2026-11-04T09:00",
+    "end": "2026-11-04T10:30",
+    "location": "Riverton Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_011",
+    "title": "Advisor meeting - thesis progress",
+    "start": "2026-11-04T11:00",
+    "end": "2026-11-04T11:30",
+    "location": "Riverton Hall 392",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-03T18:30",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_012",
+    "title": "Advisor meeting - thesis progress (moved)",
+    "start": "2026-11-04T11:30",
+    "end": "2026-11-04T12:00",
+    "location": "Riverton Hall 392",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T18:30"
+  },
+  {
+    "id": "ev_013",
+    "title": "ECON 610 Econometrics project sync",
+    "start": "2026-11-04T16:30",
+    "end": "2026-11-04T17:15",
+    "location": "Library basement",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_014",
+    "title": "TA office hours",
+    "start": "2026-11-05T14:00",
+    "end": "2026-11-05T16:00",
+    "location": "Riverton Hall 104",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_015",
+    "title": "Gym with Chris",
+    "start": "2026-11-05T18:00",
+    "end": "2026-11-05T19:00",
+    "location": "Campus Rec Center",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_016",
+    "title": "Doctor appointment - Oakwood Health",
+    "start": "2026-11-06T10:30",
+    "end": "2026-11-06T11:15",
+    "location": "Oakwood Health",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T09:20"
+  },
+  {
+    "id": "ev_017",
+    "title": "Thesis writing block",
+    "start": "2026-11-06T13:30",
+    "end": "2026-11-06T15:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T04:30"
+  },
+  {
+    "id": "ev_018",
+    "title": "Thesis writing block",
+    "start": "2026-11-06T20:00",
+    "end": "2026-11-06T22:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T18:00"
+  },
+  {
+    "id": "ev_019",
+    "title": "Run",
+    "start": "2026-11-07T07:30",
+    "end": "2026-11-07T08:15",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T02:30"
+  },
+  {
+    "id": "ev_020",
+    "title": "Department colloquium",
+    "start": "2026-11-07T15:30",
+    "end": "2026-11-07T16:30",
+    "location": "Auditorium",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-04T11:30"
+  },
+  {
+    "id": "ev_021",
+    "title": "Coffee with Malik",
+    "start": "2026-11-08T12:30",
+    "end": "2026-11-08T13:30",
+    "location": "Bean There Cafe",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T09:30"
+  },
+  {
+    "id": "ev_022",
+    "title": "Grading session",
+    "start": "2026-11-08T15:30",
+    "end": "2026-11-08T17:30",
+    "location": "Department lounge",
+    "attendees": [
+      "c08"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T11:30"
+  },
+  {
+    "id": "ev_023",
+    "title": "ECON 610 Econometrics lecture",
+    "start": "2026-11-09T09:00",
+    "end": "2026-11-09T10:30",
+    "location": "Riverton Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_024",
+    "title": "Grading session",
+    "start": "2026-11-09T13:00",
+    "end": "2026-11-09T15:00",
+    "location": "Department lounge",
+    "attendees": [
+      "c08"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T10:00"
+  },
+  {
+    "id": "ev_025",
+    "title": "Thesis writing block",
+    "start": "2026-11-09T16:00",
+    "end": "2026-11-09T18:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T14:00"
+  },
+  {
+    "id": "ev_026",
+    "title": "Thesis writing block",
+    "start": "2026-11-10T10:30",
+    "end": "2026-11-10T12:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-04T04:30"
+  },
+  {
+    "id": "ev_027",
+    "title": "Haircut",
+    "start": "2026-11-10T14:30",
+    "end": "2026-11-10T15:15",
+    "location": "Clip Joint",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T11:30"
+  },
+  {
+    "id": "ev_028",
+    "title": "Gym with Chris",
+    "start": "2026-11-10T18:00",
+    "end": "2026-11-10T19:00",
+    "location": "Campus Rec Center",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_029",
+    "title": "ECON 610 Econometrics lecture",
+    "start": "2026-11-11T09:00",
+    "end": "2026-11-11T10:30",
+    "location": "Riverton Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_030",
+    "title": "Advisor meeting - thesis progress",
+    "start": "2026-11-11T11:00",
+    "end": "2026-11-11T11:30",
+    "location": "Riverton Hall 392",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-10T19:41",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_031",
+    "title": "Dentist - cleaning",
+    "start": "2026-11-11T13:00",
+    "end": "2026-11-11T14:00",
+    "location": "Smile Dental",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:30"
+  },
+  {
+    "id": "ev_032",
+    "title": "ECON 610 Econometrics project sync",
+    "start": "2026-11-11T16:30",
+    "end": "2026-11-11T17:15",
+    "location": "Library basement",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_033",
+    "title": "Call with Chloe",
+    "start": "2026-11-11T20:30",
+    "end": "2026-11-11T21:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T19:30"
+  },
+  {
+    "id": "ev_034",
+    "title": "Run",
+    "start": "2026-11-12T07:30",
+    "end": "2026-11-12T08:15",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T22:30"
+  },
+  {
+    "id": "ev_035",
+    "title": "TA office hours",
+    "start": "2026-11-12T14:00",
+    "end": "2026-11-12T16:00",
+    "location": "Riverton Hall 104",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_036",
+    "title": "Advisor meeting - thesis progress (moved)",
+    "start": "2026-11-12T16:30",
+    "end": "2026-11-12T17:00",
+    "location": "Riverton Hall 392",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T19:41"
+  },
+  {
+    "id": "ev_037",
+    "title": "Gym with Chris",
+    "start": "2026-11-12T18:00",
+    "end": "2026-11-12T19:00",
+    "location": "Campus Rec Center",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_038",
+    "title": "Thesis writing block",
+    "start": "2026-11-12T20:00",
+    "end": "2026-11-12T22:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T20:00"
+  },
+  {
+    "id": "ev_039",
+    "title": "Run",
+    "start": "2026-11-13T07:00",
+    "end": "2026-11-13T07:45",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T04:00"
+  },
+  {
+    "id": "ev_040",
+    "title": "Library study block",
+    "start": "2026-11-13T12:30",
+    "end": "2026-11-13T14:30",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T12:30"
+  },
+  {
+    "id": "ev_041",
+    "title": "Haircut",
+    "start": "2026-11-13T15:00",
+    "end": "2026-11-13T15:45",
+    "location": "Clip Joint",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T12:00"
+  },
+  {
+    "id": "ev_042",
+    "title": "Library study block",
+    "start": "2026-11-13T19:00",
+    "end": "2026-11-13T21:00",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T14:00"
+  },
+  {
+    "id": "ev_043",
+    "title": "Problem set work",
+    "start": "2026-11-14T19:30",
+    "end": "2026-11-14T21:00",
+    "location": "Library basement",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T16:30"
+  },
+  {
+    "id": "ev_044",
+    "title": "Thesis writing block",
+    "start": "2026-11-15T12:00",
+    "end": "2026-11-15T14:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T08:00"
+  },
+  {
+    "id": "ev_045",
+    "title": "Run",
+    "start": "2026-11-16T08:00",
+    "end": "2026-11-16T08:45",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T03:00"
+  },
+  {
+    "id": "ev_046",
+    "title": "ECON 610 Econometrics lecture",
+    "start": "2026-11-16T09:00",
+    "end": "2026-11-16T10:30",
+    "location": "Riverton Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_047",
+    "title": "Coffee with Malik",
+    "start": "2026-11-16T15:00",
+    "end": "2026-11-16T16:00",
+    "location": "Bean There Cafe",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T06:00"
+  },
+  {
+    "id": "ev_048",
+    "title": "Seminar planning chat with Prof. Anika Dubois",
+    "start": "2026-11-16T15:00",
+    "end": "2026-11-16T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-09T17:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T10:00"
+  },
+  {
+    "id": "ev_049",
+    "title": "Call with Chloe",
+    "start": "2026-11-16T20:30",
+    "end": "2026-11-16T21:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T18:30"
+  },
+  {
+    "id": "ev_050",
+    "title": "Run",
+    "start": "2026-11-17T07:00",
+    "end": "2026-11-17T07:45",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T15:00"
+  },
+  {
+    "id": "ev_051",
+    "title": "Department colloquium",
+    "start": "2026-11-17T15:00",
+    "end": "2026-11-17T16:00",
+    "location": "Auditorium",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T15:00"
+  },
+  {
+    "id": "ev_052",
+    "title": "Gym with Chris",
+    "start": "2026-11-17T18:00",
+    "end": "2026-11-17T19:00",
+    "location": "Campus Rec Center",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_053",
+    "title": "Grocery run",
+    "start": "2026-11-17T19:00",
+    "end": "2026-11-17T19:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T20:00"
+  },
+  {
+    "id": "ev_054",
+    "title": "ECON 610 Econometrics lecture",
+    "start": "2026-11-18T09:00",
+    "end": "2026-11-18T10:30",
+    "location": "Riverton Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_055",
+    "title": "Advisor meeting - thesis progress",
+    "start": "2026-11-18T11:00",
+    "end": "2026-11-18T11:30",
+    "location": "Riverton Hall 392",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_056",
+    "title": "Library study block",
+    "start": "2026-11-18T11:30",
+    "end": "2026-11-18T13:30",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T09:30"
+  },
+  {
+    "id": "ev_057",
+    "title": "ECON 610 Econometrics project sync",
+    "start": "2026-11-18T16:30",
+    "end": "2026-11-18T17:15",
+    "location": "Library basement",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_058",
+    "title": "Library study block",
+    "start": "2026-11-18T19:30",
+    "end": "2026-11-18T21:30",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T14:30"
+  },
+  {
+    "id": "ev_059",
+    "title": "TA office hours",
+    "start": "2026-11-19T14:00",
+    "end": "2026-11-19T16:00",
+    "location": "Riverton Hall 104",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_060",
+    "title": "Seminar planning chat with Prof. Anika Dubois",
+    "start": "2026-11-19T16:00",
+    "end": "2026-11-19T16:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T16:45",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T17:20"
+  },
+  {
+    "id": "ev_061",
+    "title": "Haircut",
+    "start": "2026-11-19T16:30",
+    "end": "2026-11-19T17:15",
+    "location": "Clip Joint",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-16T08:32",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-15T08:30"
+  },
+  {
+    "id": "ev_062",
+    "title": "Gym with Chris",
+    "start": "2026-11-19T18:00",
+    "end": "2026-11-19T19:00",
+    "location": "Campus Rec Center",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_063",
+    "title": "Thesis writing block",
+    "start": "2026-11-20T13:30",
+    "end": "2026-11-20T15:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T06:30"
+  },
+  {
+    "id": "ev_064",
+    "title": "Problem set work",
+    "start": "2026-11-20T19:30",
+    "end": "2026-11-20T21:00",
+    "location": "Library basement",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T10:30"
+  },
+  {
+    "id": "ev_065",
+    "title": "Haircut",
+    "start": "2026-11-21T14:30",
+    "end": "2026-11-21T15:15",
+    "location": "Clip Joint",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T07:30"
+  },
+  {
+    "id": "ev_066",
+    "title": "Problem set work",
+    "start": "2026-11-21T16:00",
+    "end": "2026-11-21T17:30",
+    "location": "Library basement",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T16:00"
+  },
+  {
+    "id": "ev_067",
+    "title": "ECON 610 study group - final review",
+    "start": "2026-11-21T18:30",
+    "end": "2026-11-21T20:30",
+    "location": "Library room 220",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T12:30"
+  },
+  {
+    "id": "ev_068",
+    "title": "Run",
+    "start": "2026-11-22T08:00",
+    "end": "2026-11-22T08:45",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-20T07:00"
+  },
+  {
+    "id": "ev_069",
+    "title": "ECON 610 Econometrics lecture",
+    "start": "2026-11-23T09:00",
+    "end": "2026-11-23T10:30",
+    "location": "Riverton Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_070",
+    "title": "Library study block",
+    "start": "2026-11-24T08:00",
+    "end": "2026-11-24T10:00",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-22T08:00"
+  },
+  {
+    "id": "ev_071",
+    "title": "Coffee with Malik",
+    "start": "2026-11-24T11:00",
+    "end": "2026-11-24T12:00",
+    "location": "Bean There Cafe",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T09:00"
+  },
+  {
+    "id": "ev_072",
+    "title": "Grading session",
+    "start": "2026-11-24T12:00",
+    "end": "2026-11-24T14:00",
+    "location": "Department lounge",
+    "attendees": [
+      "c08"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T07:00"
+  },
+  {
+    "id": "ev_073",
+    "title": "Seminar planning chat with Prof. Anika Dubois",
+    "start": "2026-11-24T15:00",
+    "end": "2026-11-24T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-18T16:45"
+  },
+  {
+    "id": "ev_074",
+    "title": "Library study block",
+    "start": "2026-11-24T15:30",
+    "end": "2026-11-24T17:30",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-20T12:30"
+  },
+  {
+    "id": "ev_075",
+    "title": "Gym with Chris",
+    "start": "2026-11-24T18:00",
+    "end": "2026-11-24T19:00",
+    "location": "Campus Rec Center",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_076",
+    "title": "Flight to Denver (CA 3248)",
+    "start": "2026-11-25T08:30",
+    "end": "2026-11-25T12:30",
+    "location": "BOS airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf Z7S963",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_077",
+    "title": "ECON 610 Econometrics lecture",
+    "start": "2026-11-25T09:00",
+    "end": "2026-11-25T10:30",
+    "location": "Riverton Hall 201",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_078",
+    "title": "Advisor meeting - thesis progress",
+    "start": "2026-11-25T11:00",
+    "end": "2026-11-25T11:30",
+    "location": "Riverton Hall 392",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T16:10",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_079",
+    "title": "ECON 610 Econometrics project sync",
+    "start": "2026-11-25T16:30",
+    "end": "2026-11-25T17:15",
+    "location": "Library basement",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_080",
+    "title": "TA office hours",
+    "start": "2026-11-26T14:00",
+    "end": "2026-11-26T16:00",
+    "location": "Riverton Hall 104",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-16T10:00",
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_081",
+    "title": "Thanksgiving dinner",
+    "start": "2026-11-26T17:00",
+    "end": "2026-11-26T21:00",
+    "location": "Denver",
+    "attendees": [
+      "c09",
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T20:00"
+  },
+  {
+    "id": "ev_082",
+    "title": "Gym with Chris",
+    "start": "2026-11-26T18:00",
+    "end": "2026-11-26T19:00",
+    "location": "Campus Rec Center",
+    "attendees": [
+      "c03"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T20:05",
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_083",
+    "title": "Brunch with Grace",
+    "start": "2026-11-27T11:00",
+    "end": "2026-11-27T12:30",
+    "location": "Denver",
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:00"
+  },
+  {
+    "id": "ev_084",
+    "title": "Lunch with Chloe",
+    "start": "2026-11-28T12:30",
+    "end": "2026-11-28T14:00",
+    "location": "Denver",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:05"
+  },
+  {
+    "id": "ev_085",
+    "title": "Flight back (CA 5273)",
+    "start": "2026-11-29T19:05",
+    "end": "2026-11-29T23:05",
+    "location": "DEN airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf Z7S963",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_086",
+    "title": "ECON 610 Econometrics lecture",
+    "start": "2026-11-30T09:00",
+    "end": "2026-11-30T10:30",
+    "location": "Riverton Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_087",
+    "title": "Library study block",
+    "start": "2026-11-30T11:00",
+    "end": "2026-11-30T13:00",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-26T06:00"
+  },
+  {
+    "id": "ev_088",
+    "title": "Dentist - cleaning (follow-up)",
+    "start": "2026-11-30T13:00",
+    "end": "2026-11-30T14:00",
+    "location": "Smile Dental",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T14:15"
+  },
+  {
+    "id": "ev_089",
+    "title": "Problem set work",
+    "start": "2026-11-30T17:00",
+    "end": "2026-11-30T18:30",
+    "location": "Library basement",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-28T12:00"
+  },
+  {
+    "id": "ev_090",
+    "title": "Call with Chloe",
+    "start": "2026-11-30T20:30",
+    "end": "2026-11-30T21:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-29T16:30"
+  }
+]

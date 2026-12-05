@@ -1,0 +1,7 @@
+Northgate Medical - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Amara Kowalski    DOB: 1956-11-10
+Insurance member ID: NGM-33667-6276
+
+Assessment: Type 2 diabetes mellitus (E11.9)
+Plan: start Metformin 500 mg daily; follow-up visit in 4 weeks (2026-12-03).

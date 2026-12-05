@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Omar Brooks",
+    "relation": "manager",
+    "email": "omar.brooks@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Maya Brooks",
+    "relation": "director (other team)",
+    "email": "maya.brooks@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Gabe Schmidt",
+    "relation": "tennis partner",
+    "email": "gabe.schmidt@mail.example.com",
+    "phone": "+1-555-0118"
+  },
+  {
+    "id": "c04",
+    "name": "Gabriela Sato",
+    "relation": "acquaintance",
+    "email": "gabriela.sato@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Anika Duarte",
+    "relation": "teammate",
+    "email": "anika.duarte@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Victor Blake",
+    "relation": "teammate",
+    "email": "victor.blake@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Robin Walsh",
+    "relation": "landlord",
+    "email": "robin.walsh@rentals.example.com",
+    "phone": "+1-555-0152"
+  },
+  {
+    "id": "c08",
+    "name": "Robin Reyes",
+    "relation": "scrum lead",
+    "email": "robin.reyes@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Mateo Ferreira",
+    "relation": "father",
+    "email": "mateo.ferreira@mail.example.com",
+    "phone": "+1-555-0186"
+  },
+  {
+    "id": "c10",
+    "name": "Andre Banerjee",
+    "relation": "partner",
+    "email": "andre.banerjee@mail.example.com",
+    "phone": "+1-555-0133"
+  },
+  {
+    "id": "c11",
+    "name": "Tomás Yilmaz",
+    "relation": "friend",
+    "email": "tomas.yilmaz@mail.example.com",
+    "phone": "+1-555-0130"
+  },
+  {
+    "id": "c12",
+    "name": "AutoCare Center (front desk)",
+    "relation": "auto shop",
+    "email": "appointments@autocarecenter.example.com",
+    "phone": "+1-555-0156"
+  },
+  {
+    "id": "c13",
+    "name": "Oakwood Health",
+    "relation": "doctor's office",
+    "email": "noreply@oakwoodhealth.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Keystone Credit Union",
+    "relation": "bank",
+    "email": "alerts@keystonecredit.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Pablo Murphy",
+    "relation": "community lead at Nimbus Works",
+    "email": "pablo.murphy@nimbusworks.example.com"
+  }
+]

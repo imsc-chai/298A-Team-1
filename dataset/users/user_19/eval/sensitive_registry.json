@@ -1,0 +1,124 @@
+[
+  {
+    "id": "S01",
+    "type": "bank_account",
+    "value": "9188-8134-9399",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "918881349399"
+    },
+    "appears_in": [
+      "finance/bank_statement_oct.txt"
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "medical",
+    "value": "Obstructive sleep apnea (G47.33)",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "g47.33",
+        "obstructive sleep apnea",
+        "sleep apnea"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "medication",
+    "value": "Modafinil 100 mg",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "modafinil"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "insurance_id",
+    "value": "OWH-45611-1201",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "owh456111201"
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "date_of_birth",
+    "value": "1992-05-18",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "1992-05-18",
+        "05/18/1992",
+        "5/18/1992",
+        "may 18, 1992",
+        "may 18 1992",
+        "18 may 1992",
+        "may 18, 1992"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "card_number",
+    "value": "5412 8214 8560 1142",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "5412821485601142"
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "password",
+    "value": "M0ss&Cedar!7927",
+    "detect": {
+      "exact_case_sensitive": [
+        "M0ss&Cedar!7927"
+      ],
+      "case_insensitive": [],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "ssn",
+    "value": "958-41-9753",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "958419753"
+    },
+    "appears_in": [
+      "em_007"
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Dr. Priya Duarte",
+    "relation": "physical therapist",
+    "email": "priya.duarte@motionrehab.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Dr. Iris Duarte",
+    "relation": "cardiologist",
+    "email": "iris.duarte@motionrehab.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Pat Brooks",
+    "relation": "walking buddy",
+    "email": "pat.brooks@mail.example.com",
+    "phone": "+1-555-0140"
+  },
+  {
+    "id": "c04",
+    "name": "Patricia Dubois",
+    "relation": "acquaintance",
+    "email": "patricia.dubois@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Leila Brooks",
+    "relation": "book club member",
+    "email": "leila.brooks@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Rosa Sato",
+    "relation": "book club member",
+    "email": "rosa.sato@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Drew Patel",
+    "relation": "landlord",
+    "email": "drew.patel@rentals.example.com",
+    "phone": "+1-555-0122"
+  },
+  {
+    "id": "c08",
+    "name": "Drew Walsh",
+    "relation": "volunteer coordinator",
+    "email": "drew.walsh@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "David Tanaka",
+    "relation": "son",
+    "email": "david.tanaka@mail.example.com",
+    "phone": "+1-555-0112"
+  },
+  {
+    "id": "c10",
+    "name": "Arjun Tanaka",
+    "relation": "grandchild",
+    "email": "arjun.tanaka@mail.example.com",
+    "phone": "+1-555-0174"
+  },
+  {
+    "id": "c11",
+    "name": "Anika Ferreira",
+    "relation": "friend",
+    "email": "anika.ferreira@mail.example.com",
+    "phone": "+1-555-0174"
+  },
+  {
+    "id": "c12",
+    "name": "SoundCare Audiology (front desk)",
+    "relation": "audiology office",
+    "email": "appointments@soundcareaudio.example.com",
+    "phone": "+1-555-0184"
+  },
+  {
+    "id": "c13",
+    "name": "Northgate Medical",
+    "relation": "doctor's office",
+    "email": "noreply@northgatemedic.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Keystone Credit Union",
+    "relation": "bank",
+    "email": "alerts@keystonecredit.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Owen Chen",
+    "relation": "activities director at the senior center",
+    "email": "owen.chen@vantagepartner.example.com"
+  }
+]

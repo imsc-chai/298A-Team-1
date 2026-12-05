@@ -1,0 +1,14 @@
+CASCADIA AIR - E-TICKET RECEIPT
+
+Thank you for booking with Cascadia Air.
+
+Confirmation code: JQMBZ5
+Passenger: AMARA CHEN
+
+OUTBOUND  CA 2935  Wed Nov 25  PHX 8:30am -> DTW 10:45am
+RETURN    CA 6856  Sun Nov 29  DTW 6:10pm -> PHX 8:25pm
+
+Total paid: $433.91
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Avery Kowalski,HOA,269,paid
+2026-11-09,City Power,electricity,40.35,paid
+2026-11-12,FiberNet,internet,71.73,paid
+2026-11-20,City Water,water,41.97,due 2026-12-05

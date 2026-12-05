@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "ev_001",
+    "title": "Morning run",
+    "start": "2026-11-01T07:00",
+    "end": "2026-11-01T07:45",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_002",
+    "title": "Expense reports",
+    "start": "2026-11-01T10:30",
+    "end": "2026-11-01T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_003",
+    "title": "Lunch with Fatima",
+    "start": "2026-11-01T12:00",
+    "end": "2026-11-01T13:00",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_004",
+    "title": "Call with Zoe",
+    "start": "2026-11-01T18:00",
+    "end": "2026-11-01T18:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_005",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-02T10:00",
+    "end": "2026-11-02T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_006",
+    "title": "Interview panel",
+    "start": "2026-11-02T13:30",
+    "end": "2026-11-02T14:30",
+    "location": "Room 5A",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T08:30"
+  },
+  {
+    "id": "ev_007",
+    "title": "All-hands",
+    "start": "2026-11-02T15:00",
+    "end": "2026-11-02T16:00",
+    "location": "Main hall",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T15:00"
+  },
+  {
+    "id": "ev_008",
+    "title": "Project review",
+    "start": "2026-11-03T14:30",
+    "end": "2026-11-03T15:30",
+    "location": "Room 3C",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_009",
+    "title": "Tennis with Dan",
+    "start": "2026-11-03T18:00",
+    "end": "2026-11-03T19:00",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_010",
+    "title": "Morning run",
+    "start": "2026-11-04T07:30",
+    "end": "2026-11-04T08:15",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_011",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-04T10:00",
+    "end": "2026-11-04T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_012",
+    "title": "Expense reports",
+    "start": "2026-11-04T12:00",
+    "end": "2026-11-04T13:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T11:00"
+  },
+  {
+    "id": "ev_013",
+    "title": "1:1 with Nadia",
+    "start": "2026-11-04T15:30",
+    "end": "2026-11-04T16:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-03T18:30",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_014",
+    "title": "1:1 with Nadia (moved)",
+    "start": "2026-11-04T16:00",
+    "end": "2026-11-04T16:30",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T18:30"
+  },
+  {
+    "id": "ev_015",
+    "title": "Tennis with Dan",
+    "start": "2026-11-04T18:00",
+    "end": "2026-11-04T19:00",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_016",
+    "title": "Project review",
+    "start": "2026-11-05T11:00",
+    "end": "2026-11-05T12:00",
+    "location": "Room 3C",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T03:00"
+  },
+  {
+    "id": "ev_017",
+    "title": "Lunch with Fatima",
+    "start": "2026-11-05T12:30",
+    "end": "2026-11-05T13:30",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_018",
+    "title": "Project review",
+    "start": "2026-11-05T13:30",
+    "end": "2026-11-05T14:30",
+    "location": "Room 3C",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_019",
+    "title": "Project review",
+    "start": "2026-11-05T14:30",
+    "end": "2026-11-05T15:30",
+    "location": "Room 3C",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T06:30"
+  },
+  {
+    "id": "ev_020",
+    "title": "Team sync",
+    "start": "2026-11-05T16:30",
+    "end": "2026-11-05T17:15",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_021",
+    "title": "Call with Zoe",
+    "start": "2026-11-05T18:00",
+    "end": "2026-11-05T18:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T09:00"
+  },
+  {
+    "id": "ev_022",
+    "title": "Call with Zoe",
+    "start": "2026-11-05T18:30",
+    "end": "2026-11-05T19:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_023",
+    "title": "Call with Zoe",
+    "start": "2026-11-05T20:30",
+    "end": "2026-11-05T21:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:30"
+  },
+  {
+    "id": "ev_024",
+    "title": "Morning run",
+    "start": "2026-11-06T06:30",
+    "end": "2026-11-06T07:15",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T21:30"
+  },
+  {
+    "id": "ev_025",
+    "title": "Doctor appointment - Northgate Medical",
+    "start": "2026-11-06T10:30",
+    "end": "2026-11-06T11:15",
+    "location": "Northgate Medical",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T09:20"
+  },
+  {
+    "id": "ev_026",
+    "title": "Lunch with Fatima",
+    "start": "2026-11-06T12:00",
+    "end": "2026-11-06T13:00",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:00"
+  },
+  {
+    "id": "ev_027",
+    "title": "Sprint planning",
+    "start": "2026-11-06T14:00",
+    "end": "2026-11-06T16:00",
+    "location": "Room 2A",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_028",
+    "title": "All-hands",
+    "start": "2026-11-07T14:30",
+    "end": "2026-11-07T15:30",
+    "location": "Main hall",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T14:30"
+  },
+  {
+    "id": "ev_029",
+    "title": "Expense reports",
+    "start": "2026-11-08T09:30",
+    "end": "2026-11-08T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-05T06:57",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-03T02:30"
+  },
+  {
+    "id": "ev_030",
+    "title": "Lunch with Fatima",
+    "start": "2026-11-08T12:30",
+    "end": "2026-11-08T13:30",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T09:30"
+  },
+  {
+    "id": "ev_031",
+    "title": "Dry cleaning pickup",
+    "start": "2026-11-08T17:30",
+    "end": "2026-11-08T18:00",
+    "location": "Main St Cleaners",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-04T17:30"
+  },
+  {
+    "id": "ev_032",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-09T10:00",
+    "end": "2026-11-09T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_033",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-09T12:00",
+    "end": "2026-11-09T13:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T11:00"
+  },
+  {
+    "id": "ev_034",
+    "title": "Lunch with Fatima",
+    "start": "2026-11-10T12:00",
+    "end": "2026-11-10T13:00",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T10:00"
+  },
+  {
+    "id": "ev_035",
+    "title": "Tennis with Dan",
+    "start": "2026-11-10T18:00",
+    "end": "2026-11-10T19:00",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_036",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-11T10:00",
+    "end": "2026-11-11T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_037",
+    "title": "1:1 with Nadia",
+    "start": "2026-11-11T15:30",
+    "end": "2026-11-11T16:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-10T17:14",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_038",
+    "title": "Car service",
+    "start": "2026-11-11T17:00",
+    "end": "2026-11-11T18:00",
+    "location": "AutoCare Center",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:30"
+  },
+  {
+    "id": "ev_039",
+    "title": "Tennis with Dan",
+    "start": "2026-11-11T18:00",
+    "end": "2026-11-11T19:00",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_040",
+    "title": "Team sync",
+    "start": "2026-11-12T16:30",
+    "end": "2026-11-12T17:15",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_041",
+    "title": "Grocery run",
+    "start": "2026-11-12T18:30",
+    "end": "2026-11-12T19:15",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T18:30"
+  },
+  {
+    "id": "ev_042",
+    "title": "1:1 with Nadia (moved)",
+    "start": "2026-11-13T10:30",
+    "end": "2026-11-13T11:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T17:14"
+  },
+  {
+    "id": "ev_043",
+    "title": "Sprint planning",
+    "start": "2026-11-13T14:00",
+    "end": "2026-11-13T16:00",
+    "location": "Room 2A",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_044",
+    "title": "Expense reports",
+    "start": "2026-11-13T17:30",
+    "end": "2026-11-13T18:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T13:30"
+  },
+  {
+    "id": "ev_045",
+    "title": "Morning run",
+    "start": "2026-11-15T07:30",
+    "end": "2026-11-15T08:15",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T05:30"
+  },
+  {
+    "id": "ev_046",
+    "title": "Expense reports",
+    "start": "2026-11-15T10:30",
+    "end": "2026-11-15T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T02:30"
+  },
+  {
+    "id": "ev_047",
+    "title": "Lunch with Fatima",
+    "start": "2026-11-15T12:00",
+    "end": "2026-11-15T13:00",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T10:00"
+  },
+  {
+    "id": "ev_048",
+    "title": "Grocery run",
+    "start": "2026-11-15T19:00",
+    "end": "2026-11-15T19:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T11:00"
+  },
+  {
+    "id": "ev_049",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-16T10:00",
+    "end": "2026-11-16T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_050",
+    "title": "Roadmap review chat with Ingrid Ivanova",
+    "start": "2026-11-16T15:00",
+    "end": "2026-11-16T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-09T17:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T10:00"
+  },
+  {
+    "id": "ev_051",
+    "title": "Expense reports",
+    "start": "2026-11-17T09:00",
+    "end": "2026-11-17T10:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T09:00"
+  },
+  {
+    "id": "ev_052",
+    "title": "Tennis with Dan",
+    "start": "2026-11-17T18:00",
+    "end": "2026-11-17T19:00",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_053",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-18T10:00",
+    "end": "2026-11-18T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_054",
+    "title": "1:1 with Nadia",
+    "start": "2026-11-18T15:30",
+    "end": "2026-11-18T16:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-17T14:00",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_055",
+    "title": "Tennis with Dan",
+    "start": "2026-11-18T18:00",
+    "end": "2026-11-18T19:00",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_056",
+    "title": "Team sync",
+    "start": "2026-11-19T16:30",
+    "end": "2026-11-19T17:15",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_057",
+    "title": "Dry cleaning pickup",
+    "start": "2026-11-19T18:00",
+    "end": "2026-11-19T18:30",
+    "location": "Main St Cleaners",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T18:00"
+  },
+  {
+    "id": "ev_058",
+    "title": "Grocery run",
+    "start": "2026-11-19T19:00",
+    "end": "2026-11-19T19:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T15:00"
+  },
+  {
+    "id": "ev_059",
+    "title": "Call with Zoe",
+    "start": "2026-11-19T21:30",
+    "end": "2026-11-19T22:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T17:00"
+  },
+  {
+    "id": "ev_060",
+    "title": "Morning run",
+    "start": "2026-11-20T06:00",
+    "end": "2026-11-20T06:45",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T01:00"
+  },
+  {
+    "id": "ev_061",
+    "title": "Morning run",
+    "start": "2026-11-20T07:30",
+    "end": "2026-11-20T08:15",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T02:30"
+  },
+  {
+    "id": "ev_062",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-20T12:00",
+    "end": "2026-11-20T13:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T10:00"
+  },
+  {
+    "id": "ev_063",
+    "title": "Sprint planning",
+    "start": "2026-11-20T14:00",
+    "end": "2026-11-20T16:00",
+    "location": "Room 2A",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_064",
+    "title": "Roadmap review chat with Ingrid Ivanova",
+    "start": "2026-11-20T16:00",
+    "end": "2026-11-20T16:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-19T16:45",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T17:20"
+  },
+  {
+    "id": "ev_065",
+    "title": "Dry cleaning pickup",
+    "start": "2026-11-20T18:30",
+    "end": "2026-11-20T19:00",
+    "location": "Main St Cleaners",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T09:30"
+  },
+  {
+    "id": "ev_066",
+    "title": "Dry cleaning pickup",
+    "start": "2026-11-20T19:00",
+    "end": "2026-11-20T19:30",
+    "location": "Main St Cleaners",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T15:00"
+  },
+  {
+    "id": "ev_067",
+    "title": "Dry cleaning pickup",
+    "start": "2026-11-21T17:30",
+    "end": "2026-11-21T18:00",
+    "location": "Main St Cleaners",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T08:30"
+  },
+  {
+    "id": "ev_068",
+    "title": "Team volunteering day wrap-up",
+    "start": "2026-11-21T18:30",
+    "end": "2026-11-21T20:30",
+    "location": "Community center",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T12:30"
+  },
+  {
+    "id": "ev_069",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-22T14:00",
+    "end": "2026-11-22T15:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T11:00"
+  },
+  {
+    "id": "ev_070",
+    "title": "Grocery run",
+    "start": "2026-11-22T18:30",
+    "end": "2026-11-22T19:15",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-20T13:30"
+  },
+  {
+    "id": "ev_071",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-23T10:00",
+    "end": "2026-11-23T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_072",
+    "title": "Lunch with Fatima",
+    "start": "2026-11-24T12:30",
+    "end": "2026-11-24T13:30",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-23T16:38",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-23T08:30"
+  },
+  {
+    "id": "ev_073",
+    "title": "Roadmap review chat with Ingrid Ivanova",
+    "start": "2026-11-24T15:00",
+    "end": "2026-11-24T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T16:45"
+  },
+  {
+    "id": "ev_074",
+    "title": "Tennis with Dan",
+    "start": "2026-11-24T18:00",
+    "end": "2026-11-24T19:00",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_075",
+    "title": "Call with Zoe",
+    "start": "2026-11-24T20:30",
+    "end": "2026-11-24T21:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-23T20:30"
+  },
+  {
+    "id": "ev_076",
+    "title": "Flight to Atlanta (MW 1881)",
+    "start": "2026-11-25T09:15",
+    "end": "2026-11-25T13:15",
+    "location": "ORD airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf U57ZPS",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_077",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-25T10:00",
+    "end": "2026-11-25T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_078",
+    "title": "1:1 with Nadia",
+    "start": "2026-11-25T15:30",
+    "end": "2026-11-25T16:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_079",
+    "title": "Tennis with Dan",
+    "start": "2026-11-25T18:00",
+    "end": "2026-11-25T19:00",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T20:05",
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_080",
+    "title": "Team sync",
+    "start": "2026-11-26T16:30",
+    "end": "2026-11-26T17:15",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_081",
+    "title": "Thanksgiving dinner",
+    "start": "2026-11-26T17:00",
+    "end": "2026-11-26T21:00",
+    "location": "Atlanta",
+    "attendees": [
+      "c09",
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T20:00"
+  },
+  {
+    "id": "ev_082",
+    "title": "Brunch with Leila",
+    "start": "2026-11-27T11:00",
+    "end": "2026-11-27T12:30",
+    "location": "Atlanta",
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:00"
+  },
+  {
+    "id": "ev_083",
+    "title": "Sprint planning",
+    "start": "2026-11-27T14:00",
+    "end": "2026-11-27T16:00",
+    "location": "Room 2A",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-16T10:00",
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_084",
+    "title": "Lunch with Zoe",
+    "start": "2026-11-28T12:30",
+    "end": "2026-11-28T14:00",
+    "location": "Atlanta",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:05"
+  },
+  {
+    "id": "ev_085",
+    "title": "Flight back (MW 7474)",
+    "start": "2026-11-29T17:10",
+    "end": "2026-11-29T21:10",
+    "location": "ATL airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf U57ZPS",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_086",
+    "title": "Car service (follow-up)",
+    "start": "2026-11-30T09:00",
+    "end": "2026-11-30T10:00",
+    "location": "AutoCare Center",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T14:15"
+  },
+  {
+    "id": "ev_087",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-30T10:00",
+    "end": "2026-11-30T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_088",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-30T11:30",
+    "end": "2026-11-30T13:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-26T02:30"
+  },
+  {
+    "id": "ev_089",
+    "title": "Call with Zoe",
+    "start": "2026-11-30T18:00",
+    "end": "2026-11-30T18:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-24T15:00"
+  },
+  {
+    "id": "ev_090",
+    "title": "Dry cleaning pickup",
+    "start": "2026-11-30T19:00",
+    "end": "2026-11-30T19:30",
+    "location": "Main St Cleaners",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-27T11:00"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Grace Petrov",
+    "relation": "manager",
+    "email": "grace.petrov@atlaslegalserv.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Kenji Petrov",
+    "relation": "practice director",
+    "email": "kenji.petrov@atlaslegalserv.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Fran Mensah",
+    "relation": "yoga friend",
+    "email": "fran.mensah@mail.example.com",
+    "phone": "+1-555-0114"
+  },
+  {
+    "id": "c04",
+    "name": "Francesca Tanaka",
+    "relation": "acquaintance",
+    "email": "francesca.tanaka@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Hiro Haddad",
+    "relation": "PTA parent",
+    "email": "hiro.haddad@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Rosa Dubois",
+    "relation": "PTA parent",
+    "email": "rosa.dubois@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Taylor Walsh",
+    "relation": "HOA treasurer",
+    "email": "taylor.walsh@hoa.example.org",
+    "phone": "+1-555-0172"
+  },
+  {
+    "id": "c08",
+    "name": "Taylor Dubois",
+    "relation": "swim school coordinator",
+    "email": "taylor.dubois@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Leila Moreau",
+    "relation": "father-in-law",
+    "email": "leila.moreau@mail.example.com",
+    "phone": "+1-555-0123"
+  },
+  {
+    "id": "c10",
+    "name": "Chloe Moreau",
+    "relation": "partner",
+    "email": "chloe.moreau@mail.example.com",
+    "phone": "+1-555-0186"
+  },
+  {
+    "id": "c11",
+    "name": "Amara Mensah",
+    "relation": "friend",
+    "email": "amara.mensah@mail.example.com",
+    "phone": "+1-555-0147"
+  },
+  {
+    "id": "c12",
+    "name": "Happy Teeth Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@happyteethdent.example.com",
+    "phone": "+1-555-0154"
+  },
+  {
+    "id": "c13",
+    "name": "Palo Verde Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@paloverdeclini.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Lakeside Savings",
+    "relation": "bank",
+    "email": "alerts@lakesidesaving.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Anika Silva",
+    "relation": "teacher at Westfield Elementary",
+    "email": "anika.silva@keelco.example.com"
+  }
+]

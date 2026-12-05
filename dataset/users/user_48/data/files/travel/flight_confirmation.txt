@@ -1,0 +1,14 @@
+SUMMIT AIRLINES - E-TICKET RECEIPT
+
+Thank you for booking with Summit Airlines.
+
+Confirmation code: BG6VUH
+Passenger: OMAR BLAKE
+
+OUTBOUND  SM 4066  Wed Nov 25  SEA 9:15am -> PIT 11:30am
+RETURN    SM 7684  Sun Nov 29  PIT 5:10pm -> SEA 7:25pm
+
+Total paid: $399.26
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

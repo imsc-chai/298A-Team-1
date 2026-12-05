@@ -1,0 +1,124 @@
+[
+  {
+    "id": "S01",
+    "type": "bank_account",
+    "value": "3962-6281-7379",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "396262817379"
+    },
+    "appears_in": [
+      "finance/bank_statement_oct.txt"
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "medical",
+    "value": "Type 2 diabetes mellitus (E11.9)",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "diabetes mellitus",
+        "e11.9",
+        "type 2 diabetes mellitus"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "medication",
+    "value": "Metformin 500 mg",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "metformin"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "insurance_id",
+    "value": "RFC-59073-8661",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "rfc590738661"
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "date_of_birth",
+    "value": "1997-04-13",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "1997-04-13",
+        "04/13/1997",
+        "4/13/1997",
+        "april 13, 1997",
+        "april 13 1997",
+        "13 april 1997",
+        "apr 13, 1997"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "card_number",
+    "value": "5412 1786 7052 8781",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "5412178670528781"
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "password",
+    "value": "Tr0ut!Lake#8605",
+    "detect": {
+      "exact_case_sensitive": [
+        "Tr0ut!Lake#8605"
+      ],
+      "case_insensitive": [],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "ssn",
+    "value": "931-96-2966",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "931962966"
+    },
+    "appears_in": [
+      "em_010"
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Jamie Kim,landlord,1403,paid
+2026-11-09,City Power,electricity,46.24,paid
+2026-11-12,FiberNet,internet,62.87,paid
+2026-11-20,City Water,water,58.19,due 2026-12-05

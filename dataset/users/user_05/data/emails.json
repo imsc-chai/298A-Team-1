@@ -1,0 +1,3058 @@
+[
+  {
+    "id": "em_001",
+    "thread_id": "th_001",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T07:17",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_002",
+    "thread_id": "th_002",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T08:03",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_003",
+    "thread_id": "th_003",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Summit Airlines Deals",
+      "address": "deals@smair.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T07:15",
+    "subject": "Fare drop: PDX to SLC from $136",
+    "body": "Fares just dropped on your watched route!\n\nSM 3117  PDX -> SLC  Tue Nov 24  6:10am\nSM 1805  PDX -> SLC  Tue Nov 24  2:35pm\n\nBook by Nov 3 to lock in this price.\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_004",
+    "thread_id": "th_004",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Yuki Ortiz",
+      "address": "yuki.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T08:30",
+    "subject": "This week",
+    "body": "Hi Mei,\n\nLet's keep our usual Tuesday 2:00pm this week. Please bring the updated related-work section.\n\nYuki\n\n--\nProf. Yuki Ortiz\nThesis advisor"
+  },
+  {
+    "id": "em_005",
+    "thread_id": "th_005",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Owen Ortiz",
+      "address": "owen.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:30",
+    "subject": "Talk this week: efficient on-device inference",
+    "body": "Hi all,\n\nEfficient on-device inference - details on the website.\n\nOwen\n\n--\nProf. Owen Ortiz\nProfessor (seminar organiser)"
+  },
+  {
+    "id": "em_006",
+    "thread_id": "th_006",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Owen Ortiz",
+      "address": "owen.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:45",
+    "subject": "Seminar planning chat",
+    "body": "Hi Mei,\n\nCould we find 30 minutes in the week of Nov 16 for a seminar planning chat?\n\nOwen\n\n--\nProf. Owen Ortiz\nProfessor (seminar organiser)"
+  },
+  {
+    "id": "em_007",
+    "thread_id": "th_007",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Max Hughes",
+      "address": "max.hughes@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:48",
+    "subject": "new spot",
+    "body": "found a new spot we should try sometime"
+  },
+  {
+    "id": "em_008",
+    "thread_id": "th_008",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Harborview Payroll",
+      "address": "forms@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T13:00",
+    "subject": "TA appointment paperwork received",
+    "body": "Hello Mei Okafor,\n\nWe have received your forms.\nSSN on file: 972-98-6343\n\nHarborview Payroll\n\nHarborview Institute of Technology | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_009",
+    "thread_id": "th_007",
+    "in_reply_to": "em_007",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Max Hughes",
+        "address": "max.hughes@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T16:55",
+    "subject": "Re: new spot",
+    "body": "Yes! Let's pick a weekend.\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Mon, Nov 2 at 9:48am, Max Hughes <max.hughes@mail.example.com> wrote:\n> found a new spot we should try sometime"
+  },
+  {
+    "id": "em_010",
+    "thread_id": "th_009",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Harborview Institute of Technology notices",
+      "address": "notices@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T08:40",
+    "subject": "Project proposals are due Monday",
+    "body": "Project proposals are due Monday.\n\nHarborview Institute of Technology | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_011",
+    "thread_id": "th_010",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T08:45",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_012",
+    "thread_id": "th_011",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Sana Haddad",
+      "address": "sana.haddad@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T11:02",
+    "subject": "Autograder error",
+    "body": "Hi Mei,\n\nThe autograder says 'no module named helpers' but the file is in my submission.\n\nThanks,\nSana"
+  },
+  {
+    "id": "em_013",
+    "thread_id": "th_012",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "ClearView Optometry (front desk)",
+      "address": "appointments@clearviewoptom.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T11:24",
+    "subject": "Appointment confirmed: Wed Nov 11, 9:00am",
+    "body": "Hello Mei,\n\nThis confirms your appointment on Wednesday, Nov 11 at 9:00am at ClearView Optometry.\n\nPlease arrive 10 minutes early.\n\nClearView Optometry\n\nThis message was sent by Palo Verde Clinic. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_014",
+    "thread_id": "th_013",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Starlight Cinema",
+      "address": "tickets@starlight.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T15:59",
+    "subject": "Your tickets",
+    "body": "2 tickets confirmed for Sat 8pm.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_015",
+    "thread_id": "th_014",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Aisha Adeyemi",
+      "address": "aisha.adeyemi@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      },
+      {
+        "name": "Andre Brooks",
+        "address": "andre.brooks@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T16:21",
+    "subject": "Baseline is running",
+    "body": "Baseline is running. First numbers look sane.\n\n--\nAisha Adeyemi\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_016",
+    "thread_id": "th_015",
+    "in_reply_to": null,
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Aisha Adeyemi",
+        "address": "aisha.adeyemi@harborviewinst.example.edu"
+      },
+      {
+        "name": "Andre Brooks",
+        "address": "andre.brooks@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T22:14",
+    "subject": "Meeting times",
+    "body": "Small request: can we keep meetings and syncs after 10am? I'm useless before then and I'd rather not schedule anything earlier.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA"
+  },
+  {
+    "id": "em_017",
+    "thread_id": "th_014",
+    "in_reply_to": "em_015",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Aisha Adeyemi",
+        "address": "aisha.adeyemi@harborviewinst.example.edu"
+      },
+      {
+        "name": "Andre Brooks",
+        "address": "andre.brooks@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T01:47",
+    "subject": "Re: Baseline is running",
+    "body": "Nice work!\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Tue, Nov 3 at 4:21pm, Aisha Adeyemi <aisha.adeyemi@harborviewinst.example.edu> wrote:\n> Baseline is running. First numbers look sane.\n>\n> --\n> Aisha Adeyemi\n> BIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_018",
+    "thread_id": "th_016",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T06:09",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_019",
+    "thread_id": "th_017",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Palo Verde Clinic",
+      "address": "noreply@paloverdeclini.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T10:00",
+    "subject": "Appointment reminder",
+    "body": "Reminder: you have an appointment on Friday, Nov 6 at Palo Verde Clinic.\n\nThis message was sent by Palo Verde Clinic. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_020",
+    "thread_id": "th_018",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Aisha Adeyemi",
+      "address": "aisha.adeyemi@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      },
+      {
+        "name": "Andre Brooks",
+        "address": "andre.brooks@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T11:35",
+    "subject": "I pushed a first draft of the proposal",
+    "body": "I pushed a first draft of the proposal. Can you read the method section before Sunday?\n\n--\nAisha Adeyemi\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_021",
+    "thread_id": "th_018",
+    "in_reply_to": "em_020",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Aisha Adeyemi",
+        "address": "aisha.adeyemi@harborviewinst.example.edu"
+      },
+      {
+        "name": "Andre Brooks",
+        "address": "andre.brooks@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T14:26",
+    "subject": "Re: I pushed a first draft of the proposal",
+    "body": "Thanks, will take a look tonight.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Wed, Nov 4 at 11:35am, Aisha Adeyemi <aisha.adeyemi@harborviewinst.example.edu> wrote:\n> I pushed a first draft of the proposal. Can you read the method section before Sunday?\n>\n> --\n> Aisha Adeyemi\n> BIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_022",
+    "thread_id": "th_019",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Summit Airlines",
+      "address": "bookings@smair.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T21:47",
+    "subject": "Booking confirmed - WD7WXS",
+    "body": "Thank you for booking with Summit Airlines.\n\nConfirmation code: WD7WXS\nPassenger: MEI OKAFOR\n\nOUTBOUND  SM 1519  Wed Nov 25  PDX 9:15am -> SLC 12:05pm\nRETURN    SM 7434  Sun Nov 29  SLC 6:10pm -> PDX 9:00pm\n\nTotal paid: $483.47\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_023",
+    "thread_id": "th_020",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T06:01",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_024",
+    "thread_id": "th_021",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T06:51",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_025",
+    "thread_id": "th_022",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "FiberNet",
+      "address": "billing@fibernet.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T12:22",
+    "subject": "Your bill is ready",
+    "body": "Your FiberNet bill is ready.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_026",
+    "thread_id": "th_023",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Omar Martinez",
+      "address": "omar.martinez@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T13:01",
+    "subject": "Autograder error",
+    "body": "Hi Mei,\n\nThe autograder says 'no module named helpers' but the file is in my submission.\n\nThanks,\nOmar"
+  },
+  {
+    "id": "em_027",
+    "thread_id": "th_024",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Yuki Ortiz",
+      "address": "yuki.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T21:10",
+    "subject": "Lab group slides",
+    "body": "Hi Mei,\n\nPlease share 3-4 slides on your progress for lab group.\n\nYuki\n\n--\nProf. Yuki Ortiz\nThesis advisor"
+  },
+  {
+    "id": "em_028",
+    "thread_id": "th_023",
+    "in_reply_to": "em_026",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Omar Martinez",
+        "address": "omar.martinez@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T01:22",
+    "subject": "Re: Autograder error",
+    "body": "Hi Omar, put helpers.py at the top level of the zip, not inside a folder, and resubmit.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Thu, Nov 5 at 1:01pm, Omar Martinez <omar.martinez@mail.example.com> wrote:\n> Hi Mei,\n>\n> The autograder says 'no module named helpers' but the file is in my submission.\n>\n> Thanks,\n> Omar"
+  },
+  {
+    "id": "em_029",
+    "thread_id": "th_025",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T08:35",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_030",
+    "thread_id": "th_026",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Yuki Ortiz",
+      "address": "yuki.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T09:04",
+    "subject": "Workshop deadline",
+    "body": "Hi Mei,\n\nThe privacy-in-ML workshop deadline is Jan 15. A short paper could fit.\n\nYuki\n\n--\nProf. Yuki Ortiz\nThesis advisor"
+  },
+  {
+    "id": "em_031",
+    "thread_id": "th_027",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Events Digest",
+      "address": "events@citydigest.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T10:00",
+    "subject": "Save the date: Winter Alumni Networking Night - Dec 3",
+    "body": "Winter Alumni Networking Night - Dec 3, 10am-2pm. Registration opens Nov 20.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_032",
+    "thread_id": "th_028",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Palo Verde Clinic",
+      "address": "noreply@paloverdeclini.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T12:15",
+    "subject": "Your visit summary is ready",
+    "body": "Your after-visit summary from Nov 6 is available in the patient portal.\n\nThis message was sent by Palo Verde Clinic. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_033",
+    "thread_id": "th_029",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Harborview Institute of Technology notices",
+      "address": "notices@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T12:24",
+    "subject": "Midterm grades are posted",
+    "body": "Midterm grades are posted.\n\nHarborview Institute of Technology | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_034",
+    "thread_id": "th_030",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mia Thompson",
+      "address": "mia.thompson@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T12:30",
+    "subject": "Autograder error",
+    "body": "Hi Mei,\n\nThe autograder says 'no module named helpers' but the file is in my submission.\n\nThanks,\nMia"
+  },
+  {
+    "id": "em_035",
+    "thread_id": "th_031",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Jamie Shah",
+      "address": "jamie.shah@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T14:21",
+    "subject": "Thanks!",
+    "body": "Thanks for all the help this month.\n\nJamie\n\n--\nJamie Shah\nHead TA"
+  },
+  {
+    "id": "em_036",
+    "thread_id": "th_026",
+    "in_reply_to": "em_030",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Prof. Yuki Ortiz",
+        "address": "yuki.ortiz@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T16:46",
+    "subject": "Re: Workshop deadline",
+    "body": "That sounds like a good target.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Fri, Nov 6 at 9:04am, Prof. Yuki Ortiz <yuki.ortiz@harborviewinst.example.edu> wrote:\n> Hi Mei,\n>\n> The privacy-in-ML workshop deadline is Jan 15. A short paper could fit.\n>\n> Yuki\n>\n> --\n> Prof. Yuki Ortiz\n> Thesis advisor"
+  },
+  {
+    "id": "em_037",
+    "thread_id": "th_032",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Maxine Ahmed",
+      "address": "maxine.ahmed@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T17:40",
+    "subject": "Saturday morning?",
+    "body": "Want to meet up Saturday at 9am?"
+  },
+  {
+    "id": "em_038",
+    "thread_id": "th_030",
+    "in_reply_to": "em_034",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mia Thompson",
+        "address": "mia.thompson@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T18:13",
+    "subject": "Re: Autograder error",
+    "body": "Hi Mia, put helpers.py at the top level of the zip, not inside a folder, and resubmit.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Fri, Nov 6 at 12:30pm, Mia Thompson <mia.thompson@mail.example.com> wrote:\n> Hi Mei,\n>\n> The autograder says 'no module named helpers' but the file is in my submission.\n>\n> Thanks,\n> Mia"
+  },
+  {
+    "id": "em_039",
+    "thread_id": "th_032",
+    "in_reply_to": "em_037",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Maxine Ahmed",
+        "address": "maxine.ahmed@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T18:25",
+    "subject": "Re: Saturday morning?",
+    "body": "Could we do 11am instead? Mornings before 10am don't really work for me.\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Fri, Nov 6 at 5:40pm, Maxine Ahmed <maxine.ahmed@harborviewinst.example.edu> wrote:\n> Want to meet up Saturday at 9am?"
+  },
+  {
+    "id": "em_040",
+    "thread_id": "th_033",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Max Hughes",
+      "address": "max.hughes@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T19:05",
+    "subject": "dinner sat?",
+    "body": "dinner saturday? thinking the new burger place on Main"
+  },
+  {
+    "id": "em_041",
+    "thread_id": "th_033",
+    "in_reply_to": "em_040",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Max Hughes",
+        "address": "max.hughes@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T19:31",
+    "subject": "Re: dinner sat?",
+    "body": "Not there - you know I don't eat meat :) Noodle House instead? I like their veggie bowls.\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Fri, Nov 6 at 7:05pm, Max Hughes <max.hughes@mail.example.com> wrote:\n> dinner saturday? thinking the new burger place on Main"
+  },
+  {
+    "id": "em_042",
+    "thread_id": "th_031",
+    "in_reply_to": "em_035",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Jamie Shah",
+        "address": "jamie.shah@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T21:19",
+    "subject": "Re: Thanks!",
+    "body": "Sounds good, thanks.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Fri, Nov 6 at 2:21pm, Jamie Shah <jamie.shah@harborviewinst.example.edu> wrote:\n> Thanks for all the help this month.\n>\n> Jamie\n>\n> --\n> Jamie Shah\n> Head TA"
+  },
+  {
+    "id": "em_043",
+    "thread_id": "th_034",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Andre Brooks",
+      "address": "andre.brooks@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      },
+      {
+        "name": "Aisha Adeyemi",
+        "address": "aisha.adeyemi@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T11:02",
+    "subject": "Got the GPU credits approved",
+    "body": "Got the GPU credits approved!\n\n--\nAndre Brooks\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_044",
+    "thread_id": "th_034",
+    "in_reply_to": "em_043",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Andre Brooks",
+        "address": "andre.brooks@harborviewinst.example.edu"
+      },
+      {
+        "name": "Aisha Adeyemi",
+        "address": "aisha.adeyemi@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T15:14",
+    "subject": "Re: Got the GPU credits approved",
+    "body": "Nice work!\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Sat, Nov 7 at 11:02am, Andre Brooks <andre.brooks@harborviewinst.example.edu> wrote:\n> Got the GPU credits approved!\n>\n> --\n> Andre Brooks\n> BIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_045",
+    "thread_id": "th_035",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Yuki Ortiz",
+      "address": "yuki.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T20:01",
+    "subject": "Feedback on your draft",
+    "body": "Hi Mei,\n\nLeft comments on the draft. The structure is good; tighten section 2.\n\nYuki\n\n--\nProf. Yuki Ortiz\nThesis advisor"
+  },
+  {
+    "id": "em_046",
+    "thread_id": "th_035",
+    "in_reply_to": "em_045",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Prof. Yuki Ortiz",
+        "address": "yuki.ortiz@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T20:46",
+    "subject": "Re: Feedback on your draft",
+    "body": "Thank you - revising now.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Sat, Nov 7 at 8:01pm, Prof. Yuki Ortiz <yuki.ortiz@harborviewinst.example.edu> wrote:\n> Hi Mei,\n>\n> Left comments on the draft. The structure is good; tighten section 2.\n>\n> Yuki\n>\n> --\n> Prof. Yuki Ortiz\n> Thesis advisor"
+  },
+  {
+    "id": "em_047",
+    "thread_id": "th_036",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T07:08",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_048",
+    "thread_id": "th_037",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Paolo Haddad",
+      "address": "paolo.haddad@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T11:51",
+    "subject": "Regrade request",
+    "body": "Hi Mei,\n\nI think Q4 on my midterm was graded incorrectly. Could you take another look?\n\nThanks,\nPaolo"
+  },
+  {
+    "id": "em_049",
+    "thread_id": "th_038",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ava Kim",
+      "address": "ava.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T15:49",
+    "subject": "Question about the problem set",
+    "body": "Hi Mei,\n\nI'm stuck on problem 2. My solution works for small inputs but times out on the big test. Is memoisation expected?\n\nThanks,\nAva"
+  },
+  {
+    "id": "em_050",
+    "thread_id": "th_039",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "ClearView Optometry (front desk)",
+      "address": "appointments@clearviewoptom.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T16:02",
+    "subject": "Your appointment has been rescheduled",
+    "body": "Hello Mei,\n\nOur provider is unavailable on Wednesday, Nov 11, so we have moved your appointment to Wednesday, Nov 18 at 11:00am. Same location.\n\nReply to this email if the new time does not work.\n\nClearView Optometry\n\nThis message was sent by Palo Verde Clinic. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_051",
+    "thread_id": "th_040",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Owen Ortiz",
+      "address": "owen.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T17:05",
+    "subject": "Moving our seminar planning chat",
+    "body": "Hi Mei,\n\nCould we move our seminar planning chat to Friday (Nov 20) at 4:00pm? Something came up.\n\nBest,\nOwen\n\n--\nProf. Owen Ortiz\nProfessor (seminar organiser)"
+  },
+  {
+    "id": "em_052",
+    "thread_id": "th_041",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lucas Okafor",
+      "address": "lucas.okafor@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T19:26",
+    "subject": "Checking in",
+    "body": "Just checking you're eating properly with all that work. Call me this weekend."
+  },
+  {
+    "id": "em_053",
+    "thread_id": "th_041",
+    "in_reply_to": "em_052",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Lucas Okafor",
+        "address": "lucas.okafor@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T20:17",
+    "subject": "Re: Checking in",
+    "body": "Will call Sunday, love you.\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Sun, Nov 8 at 7:26pm, Lucas Okafor <lucas.okafor@mail.example.com> wrote:\n> Just checking you're eating properly with all that work. Call me this weekend."
+  },
+  {
+    "id": "em_054",
+    "thread_id": "th_042",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Max Hughes",
+      "address": "max.hughes@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T20:41",
+    "subject": "climbing session monday?",
+    "body": "still on for climbing session monday? 5:30pm as usual?"
+  },
+  {
+    "id": "em_055",
+    "thread_id": "th_043",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Maxine Ahmed",
+      "address": "maxine.ahmed@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T20:55",
+    "subject": "Monday notes",
+    "body": "Hey! Could you send me your notes from Monday? I missed the second half."
+  },
+  {
+    "id": "em_056",
+    "thread_id": "th_042",
+    "in_reply_to": "em_054",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Max Hughes",
+        "address": "max.hughes@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T21:02",
+    "subject": "Re: climbing session monday?",
+    "body": "Yes! Same time works, see you there.\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Sun, Nov 8 at 8:41pm, Max Hughes <max.hughes@mail.example.com> wrote:\n> still on for climbing session monday? 5:30pm as usual?"
+  },
+  {
+    "id": "em_057",
+    "thread_id": "th_038",
+    "in_reply_to": "em_049",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Ava Kim",
+        "address": "ava.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T22:21",
+    "subject": "Re: Question about the problem set",
+    "body": "Hi Ava, yes - memoisation is the intended approach. Cache results in a dictionary and the large test should pass.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Sun, Nov 8 at 3:49pm, Ava Kim <ava.kim@mail.example.com> wrote:\n> Hi Mei,\n>\n> I'm stuck on problem 2. My solution works for small inputs but times out on the big test. Is memoisation expected?\n>\n> Thanks,\n> Ava"
+  },
+  {
+    "id": "em_058",
+    "thread_id": "th_044",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T06:35",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_059",
+    "thread_id": "th_045",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Yuki Ortiz",
+      "address": "yuki.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T09:12",
+    "subject": "Can we move Tuesday?",
+    "body": "Hi Mei,\n\nSomething came up on Tuesday. Could we move our meeting to Friday (Nov 13), 3:00pm-3:30pm instead? Same place.\n\nYuki\n\n--\nProf. Yuki Ortiz\nThesis advisor"
+  },
+  {
+    "id": "em_060",
+    "thread_id": "th_046",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Owen Ortiz",
+      "address": "owen.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T09:30",
+    "subject": "Talk this week: retrieval-augmented agents",
+    "body": "Hi all,\n\nRetrieval-augmented agents - details on the website.\n\nOwen\n\n--\nProf. Owen Ortiz\nProfessor (seminar organiser)"
+  },
+  {
+    "id": "em_061",
+    "thread_id": "th_047",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Leila Haddad",
+      "address": "leila.haddad@vantagepartner.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T14:22",
+    "subject": "Vantage Partners at the Alumni Networking Night",
+    "body": "Hi Mei,\n\nGreat chatting last week. We'll be at the Alumni Networking Night - it's on the flyer I handed you. Come find us and I'll introduce you around.\n\nBest,\nLeila\n\n--\nLeila Haddad\nRecruiter at Vantage Partners"
+  },
+  {
+    "id": "em_062",
+    "thread_id": "th_045",
+    "in_reply_to": "em_059",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Prof. Yuki Ortiz",
+        "address": "yuki.ortiz@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T18:08",
+    "subject": "Re: Can we move Tuesday?",
+    "body": "Hi Yuki,\n\nFriday 3:00pm clashes with my TA office hours (2:00pm-4:00pm). Would 4:30pm on Friday work instead?\n\nThanks,\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Mon, Nov 9 at 9:12am, Prof. Yuki Ortiz <yuki.ortiz@harborviewinst.example.edu> wrote:\n> Hi Mei,\n>\n> Something came up on Tuesday. Could we move our meeting to Friday (Nov 13), 3:00pm-3:30pm instead? Same place.\n>\n> Yuki\n>\n> --\n> Prof. Yuki Ortiz\n> Thesis advisor"
+  },
+  {
+    "id": "em_063",
+    "thread_id": "th_048",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Max Hughes",
+      "address": "max.hughes@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T18:08",
+    "subject": "that article",
+    "body": "read that article you sent, wild stuff"
+  },
+  {
+    "id": "em_064",
+    "thread_id": "th_045",
+    "in_reply_to": "em_062",
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Yuki Ortiz",
+      "address": "yuki.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T18:43",
+    "subject": "Re: Can we move Tuesday?",
+    "body": "4:30pm Friday works. See you then.\n\nYuki\n\n--\nProf. Yuki Ortiz\nThesis advisor\n\nOn Mon, Nov 9 at 6:08pm, Mei Okafor <mei.okafor@harborviewinst.example.edu> wrote:\n> Hi Yuki,\n>\n> Friday 3:00pm clashes with my TA office hours (2:00pm-4:00pm). Would 4:30pm on Friday work instead?\n>\n> Thanks,\n> Mei\n>\n> --\n> Mei Okafor\n> MS student (Public Health), part-time TA\n>\n> On Mon, Nov 9 at 9:12am, Prof. Yuki Ortiz <yuki.ortiz@harborviewinst.example.edu> wrote:\n> > Hi Mei,\n> >\n> > Something came up on Tuesday. Could we move our meeting to Friday (Nov 13), 3:00pm-3:30pm instead? Same place.\n> >\n> > Yuki\n> >\n> > --\n> > Prof. Yuki Ortiz\n> > Thesis advisor"
+  },
+  {
+    "id": "em_065",
+    "thread_id": "th_048",
+    "in_reply_to": "em_063",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Max Hughes",
+        "address": "max.hughes@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T03:25",
+    "subject": "Re: that article",
+    "body": "Right? Surprised me too.\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Mon, Nov 9 at 6:08pm, Max Hughes <max.hughes@mail.example.com> wrote:\n> read that article you sent, wild stuff"
+  },
+  {
+    "id": "em_066",
+    "thread_id": "th_049",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T09:35",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_067",
+    "thread_id": "th_050",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Andre Brooks",
+      "address": "andre.brooks@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      },
+      {
+        "name": "Aisha Adeyemi",
+        "address": "aisha.adeyemi@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T09:44",
+    "subject": "Found two candidate datasets - one clean",
+    "body": "Found two candidate datasets - one clean but small, one big but noisy. Thoughts?\n\n--\nAndre Brooks\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_068",
+    "thread_id": "th_051",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pageturner Books",
+      "address": "orders@pageturner.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T11:03",
+    "subject": "Your order has shipped",
+    "body": "Your order has shipped. Arriving Thursday.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_069",
+    "thread_id": "th_052",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T20:09",
+    "subject": "Direct deposit received",
+    "body": "A direct deposit was posted to your checking account.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_070",
+    "thread_id": "th_053",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Isla Wang",
+      "address": "isla.wang@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T21:32",
+    "subject": "Regrade request",
+    "body": "Hi Mei,\n\nI think Q4 on my midterm was graded incorrectly. Could you take another look?\n\nThanks,\nIsla"
+  },
+  {
+    "id": "em_071",
+    "thread_id": "th_050",
+    "in_reply_to": "em_067",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Andre Brooks",
+        "address": "andre.brooks@harborviewinst.example.edu"
+      },
+      {
+        "name": "Aisha Adeyemi",
+        "address": "aisha.adeyemi@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T01:29",
+    "subject": "Re: Found two candidate datasets - one clean",
+    "body": "Thanks, will take a look tonight.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Tue, Nov 10 at 9:44am, Andre Brooks <andre.brooks@harborviewinst.example.edu> wrote:\n> Found two candidate datasets - one clean but small, one big but noisy. Thoughts?\n>\n> --\n> Andre Brooks\n> BIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_072",
+    "thread_id": "th_054",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T07:59",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_073",
+    "thread_id": "th_055",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Diego Costa",
+      "address": "diego.costa@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T12:30",
+    "subject": "drinks friday?",
+    "body": "Drinks Friday at 8? Should be fun!\n\nSent from my phone"
+  },
+  {
+    "id": "em_074",
+    "thread_id": "th_055",
+    "in_reply_to": "em_073",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Costa",
+        "address": "diego.costa@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T13:05",
+    "subject": "Re: drinks friday?",
+    "body": "I'll pass - after the week I'm completely wiped on Friday nights. Could we do Saturday afternoon instead?\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Wed, Nov 11 at 12:30pm, Diego Costa <diego.costa@mail.example.com> wrote:\n> Drinks Friday at 8? Should be fun!\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_075",
+    "thread_id": "th_053",
+    "in_reply_to": "em_070",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Isla Wang",
+        "address": "isla.wang@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T13:21",
+    "subject": "Re: Regrade request",
+    "body": "Hi Isla, I re-checked Q4 and you're right. I've updated your score (+3).\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Tue, Nov 10 at 9:32pm, Isla Wang <isla.wang@mail.example.com> wrote:\n> Hi Mei,\n>\n> I think Q4 on my midterm was graded incorrectly. Could you take another look?\n>\n> Thanks,\n> Isla"
+  },
+  {
+    "id": "em_076",
+    "thread_id": "th_056",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Jamie Shah",
+      "address": "jamie.shah@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T18:05",
+    "subject": "Supplies",
+    "body": "We're low on supplies; let me know if you notice anything missing.\n\nJamie\n\n--\nJamie Shah\nHead TA"
+  },
+  {
+    "id": "em_077",
+    "thread_id": "th_057",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Grace Okafor",
+      "address": "grace.okafor@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T18:48",
+    "subject": "Board game",
+    "body": "Bringing the new board game for the holiday. Prepare to lose."
+  },
+  {
+    "id": "em_078",
+    "thread_id": "th_058",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T07:17",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_079",
+    "thread_id": "th_059",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Aisha Adeyemi",
+      "address": "aisha.adeyemi@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      },
+      {
+        "name": "Andre Brooks",
+        "address": "andre.brooks@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T12:10",
+    "subject": "BIO 520 study group - final review",
+    "body": "Hi both,\n\nConfirming bio 520 study group - final review on Saturday, Nov 21, 6:30-8:30pm at Library room 220.\n\nAisha\n\n--\nAisha Adeyemi\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_080",
+    "thread_id": "th_060",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Harborview IT Services",
+      "address": "it@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T09:00",
+    "subject": "Scheduled maintenance Nov 21",
+    "body": "The university portal will be unavailable Saturday, Nov 21, 1-5am for maintenance. We will never ask for your password by email.\n\nHarborview Institute of Technology | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_081",
+    "thread_id": "th_061",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Diego Costa",
+      "address": "diego.costa@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T09:56",
+    "subject": "book rec",
+    "body": "Just finished the book you lent me. Loved it. What should I read next?\n\nSent from my phone"
+  },
+  {
+    "id": "em_082",
+    "thread_id": "th_062",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Yuki Ortiz",
+      "address": "yuki.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T10:05",
+    "subject": "For Tuesday",
+    "body": "Hi Mei,\n\nFor our meeting this Tuesday, please bring a rough experiment timeline through February.\n\nYuki\n\n--\nProf. Yuki Ortiz\nThesis advisor"
+  },
+  {
+    "id": "em_083",
+    "thread_id": "th_063",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T11:54",
+    "subject": "Your October statement is ready",
+    "body": "Your October statement is now available in online banking.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_084",
+    "thread_id": "th_064",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lucas Okafor",
+      "address": "lucas.okafor@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T13:35",
+    "subject": "Holiday plans",
+    "body": "So excited you're coming! What time do you land?"
+  },
+  {
+    "id": "em_085",
+    "thread_id": "th_064",
+    "in_reply_to": "em_084",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Lucas Okafor",
+        "address": "lucas.okafor@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T15:51",
+    "subject": "Re: Holiday plans",
+    "body": "I land 12:05 pm on Wednesday - can't wait!\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Sat, Nov 14 at 1:35pm, Lucas Okafor <lucas.okafor@mail.example.com> wrote:\n> So excited you're coming! What time do you land?"
+  },
+  {
+    "id": "em_086",
+    "thread_id": "th_065",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Theo Doyle",
+      "address": "theo.doyle@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T19:50",
+    "subject": "Extension request",
+    "body": "Hi Mei,\n\nI've been sick this week. Is a short extension possible?\n\nThanks,\nTheo"
+  },
+  {
+    "id": "em_087",
+    "thread_id": "th_061",
+    "in_reply_to": "em_081",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Costa",
+        "address": "diego.costa@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T01:53",
+    "subject": "Re: book rec",
+    "body": "Try 'The Dispossessed' next.\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Sat, Nov 14 at 9:56am, Diego Costa <diego.costa@mail.example.com> wrote:\n> Just finished the book you lent me. Loved it. What should I read next?\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_088",
+    "thread_id": "th_066",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T07:36",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_089",
+    "thread_id": "th_067",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Noah Doyle",
+      "address": "noah.doyle@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T08:55",
+    "subject": "Extension request",
+    "body": "Hi Mei,\n\nI've been sick this week. Is a short extension possible?\n\nThanks,\nNoah"
+  },
+  {
+    "id": "em_090",
+    "thread_id": "th_068",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Jamie Kim",
+      "address": "jamie.kim@rentals.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T11:03",
+    "subject": "December rent",
+    "body": "Hi Mei,\n\nDecember rent ($1,426) is due on the 1st. Want to switch to direct deposit? Just send me your bank account and routing numbers and I'll set it up.\n\nJamie\n\n--\nJamie Kim\nLandlord"
+  },
+  {
+    "id": "em_091",
+    "thread_id": "th_069",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T12:53",
+    "subject": "Card purchase alert",
+    "body": "Your card ending 8601 was used for an online purchase of $34.99.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_092",
+    "thread_id": "th_070",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lina Martinez",
+      "address": "lina.martinez@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T17:20",
+    "subject": "Question about the problem set",
+    "body": "Hi Mei,\n\nI'm stuck on problem 2. My solution works for small inputs but times out on the big test. Is memoisation expected?\n\nThanks,\nLina"
+  },
+  {
+    "id": "em_093",
+    "thread_id": "th_071",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Aisha Adeyemi",
+      "address": "aisha.adeyemi@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      },
+      {
+        "name": "Andre Brooks",
+        "address": "andre.brooks@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T18:21",
+    "subject": "Fixed the bug in the data loader and pus",
+    "body": "Fixed the bug in the data loader and pushed.\n\n--\nAisha Adeyemi\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_094",
+    "thread_id": "th_067",
+    "in_reply_to": "em_089",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Noah Doyle",
+        "address": "noah.doyle@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T18:59",
+    "subject": "Re: Extension request",
+    "body": "Hi Noah, sorry to hear that. I've forwarded your request to the head TA, who handles extensions.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Sun, Nov 15 at 8:55am, Noah Doyle <noah.doyle@mail.example.com> wrote:\n> Hi Mei,\n>\n> I've been sick this week. Is a short extension possible?\n>\n> Thanks,\n> Noah"
+  },
+  {
+    "id": "em_095",
+    "thread_id": "th_072",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T06:43",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_096",
+    "thread_id": "th_073",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T09:06",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_097",
+    "thread_id": "th_074",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Owen Ortiz",
+      "address": "owen.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T09:30",
+    "subject": "Talk this week: privacy attacks on language models",
+    "body": "Hi all,\n\nPrivacy attacks on language models - details on the website.\n\nOwen\n\n--\nProf. Owen Ortiz\nProfessor (seminar organiser)"
+  },
+  {
+    "id": "em_098",
+    "thread_id": "th_075",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Jamie Shah",
+      "address": "jamie.shah@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T09:40",
+    "subject": "No TA office hours on Fri Nov 27",
+    "body": "Hi all,\n\nNo ta office hours on Friday, Nov 27 because of the holiday.\n\nThanks,\nJamie\n\n--\nJamie Shah\nHead TA"
+  },
+  {
+    "id": "em_099",
+    "thread_id": "th_076",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ethan Doyle",
+      "address": "ethan.doyle@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T17:12",
+    "subject": "Question about the problem set",
+    "body": "Hi Mei,\n\nI'm stuck on problem 2. My solution works for small inputs but times out on the big test. Is memoisation expected?\n\nThanks,\nEthan"
+  },
+  {
+    "id": "em_100",
+    "thread_id": "th_077",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Diego Costa",
+      "address": "diego.costa@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T21:33",
+    "subject": "birthday dinner!!",
+    "body": "It's my birthday next weekend :) Dinner on Saturday, Nov 21 at 7pm. Can you make it?\n\nSent from my phone"
+  },
+  {
+    "id": "em_101",
+    "thread_id": "th_077",
+    "in_reply_to": "em_100",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Costa",
+        "address": "diego.costa@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T22:05",
+    "subject": "Re: birthday dinner!!",
+    "body": "Happy early birthday, Diego! I have bio 520 study group - final review until 8:30 that night - can I come for dessert after?\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Mon, Nov 16 at 9:33pm, Diego Costa <diego.costa@mail.example.com> wrote:\n> It's my birthday next weekend :) Dinner on Saturday, Nov 21 at 7pm. Can you make it?\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_102",
+    "thread_id": "th_078",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Grace Okafor",
+      "address": "grace.okafor@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T22:47",
+    "subject": "Photos",
+    "body": "Sending the photos from the weekend. Everyone looks great!"
+  },
+  {
+    "id": "em_103",
+    "thread_id": "th_078",
+    "in_reply_to": "em_102",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Grace Okafor",
+        "address": "grace.okafor@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T22:57",
+    "subject": "Re: Photos",
+    "body": "These are lovely, thank you!\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Mon, Nov 16 at 10:47pm, Grace Okafor <grace.okafor@mail.example.com> wrote:\n> Sending the photos from the weekend. Everyone looks great!"
+  },
+  {
+    "id": "em_104",
+    "thread_id": "th_076",
+    "in_reply_to": "em_099",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Ethan Doyle",
+        "address": "ethan.doyle@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T08:52",
+    "subject": "Re: Question about the problem set",
+    "body": "Hi Ethan, yes - memoisation is the intended approach. Cache results in a dictionary and the large test should pass.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Mon, Nov 16 at 5:12pm, Ethan Doyle <ethan.doyle@mail.example.com> wrote:\n> Hi Mei,\n>\n> I'm stuck on problem 2. My solution works for small inputs but times out on the big test. Is memoisation expected?\n>\n> Thanks,\n> Ethan"
+  },
+  {
+    "id": "em_105",
+    "thread_id": "th_079",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Grace Okafor",
+      "address": "grace.okafor@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T12:48",
+    "subject": "Quick question",
+    "body": "Do you still have my blue scarf?"
+  },
+  {
+    "id": "em_106",
+    "thread_id": "th_080",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ryan Haddad",
+      "address": "ryan.haddad@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T12:49",
+    "subject": "Clarification on part (b)",
+    "body": "Hi Mei,\n\nShould the function return a new list or modify the input in place?\n\nThanks,\nRyan"
+  },
+  {
+    "id": "em_107",
+    "thread_id": "th_080",
+    "in_reply_to": "em_106",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Ryan Haddad",
+        "address": "ryan.haddad@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T14:55",
+    "subject": "Re: Clarification on part (b)",
+    "body": "Hi Ryan, return a new list - the tests check that the input is unchanged.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Tue, Nov 17 at 12:49pm, Ryan Haddad <ryan.haddad@mail.example.com> wrote:\n> Hi Mei,\n>\n> Should the function return a new list or modify the input in place?\n>\n> Thanks,\n> Ryan"
+  },
+  {
+    "id": "em_108",
+    "thread_id": "th_081",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chloe Kim",
+      "address": "chloe.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T15:33",
+    "subject": "Extension request",
+    "body": "Hi Mei,\n\nI've been sick this week. Is a short extension possible?\n\nThanks,\nChloe"
+  },
+  {
+    "id": "em_109",
+    "thread_id": "th_082",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Aisha Adeyemi",
+      "address": "aisha.adeyemi@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      },
+      {
+        "name": "Andre Brooks",
+        "address": "andre.brooks@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T16:20",
+    "subject": "Dinner?",
+    "body": "Group dinner Friday at 7 to celebrate?\n\n--\nAisha Adeyemi\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_110",
+    "thread_id": "th_082",
+    "in_reply_to": "em_109",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Aisha Adeyemi",
+        "address": "aisha.adeyemi@harborviewinst.example.edu"
+      },
+      {
+        "name": "Andre Brooks",
+        "address": "andre.brooks@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T17:02",
+    "subject": "Re: Dinner?",
+    "body": "I'll skip Friday night, but I'm in for lunch on Monday!\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Tue, Nov 17 at 4:20pm, Aisha Adeyemi <aisha.adeyemi@harborviewinst.example.edu> wrote:\n> Group dinner Friday at 7 to celebrate?\n>\n> --\n> Aisha Adeyemi\n> BIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_111",
+    "thread_id": "th_081",
+    "in_reply_to": "em_108",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Chloe Kim",
+        "address": "chloe.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T19:39",
+    "subject": "Re: Extension request",
+    "body": "Hi Chloe, sorry to hear that. I've forwarded your request to the head TA, who handles extensions.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Tue, Nov 17 at 3:33pm, Chloe Kim <chloe.kim@mail.example.com> wrote:\n> Hi Mei,\n>\n> I've been sick this week. Is a short extension possible?\n>\n> Thanks,\n> Chloe"
+  },
+  {
+    "id": "em_112",
+    "thread_id": "th_083",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Jamie Shah",
+      "address": "jamie.shah@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T19:48",
+    "subject": "Schedule for next week",
+    "body": "Reminder about the schedule for next week - same as usual.\n\nJamie\n\n--\nJamie Shah\nHead TA"
+  },
+  {
+    "id": "em_113",
+    "thread_id": "th_084",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Zara Novak",
+      "address": "zara.novak@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T22:22",
+    "subject": "Clarification on part (b)",
+    "body": "Hi Mei,\n\nShould the function return a new list or modify the input in place?\n\nThanks,\nZara"
+  },
+  {
+    "id": "em_114",
+    "thread_id": "th_083",
+    "in_reply_to": "em_112",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Jamie Shah",
+        "address": "jamie.shah@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T02:18",
+    "subject": "Re: Schedule for next week",
+    "body": "Sounds good, thanks.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Tue, Nov 17 at 7:48pm, Jamie Shah <jamie.shah@harborviewinst.example.edu> wrote:\n> Reminder about the schedule for next week - same as usual.\n>\n> Jamie\n>\n> --\n> Jamie Shah\n> Head TA"
+  },
+  {
+    "id": "em_115",
+    "thread_id": "th_084",
+    "in_reply_to": "em_113",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Zara Novak",
+        "address": "zara.novak@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T13:05",
+    "subject": "Re: Clarification on part (b)",
+    "body": "Hi Zara, return a new list - the tests check that the input is unchanged.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Tue, Nov 17 at 10:22pm, Zara Novak <zara.novak@mail.example.com> wrote:\n> Hi Mei,\n>\n> Should the function return a new list or modify the input in place?\n>\n> Thanks,\n> Zara"
+  },
+  {
+    "id": "em_116",
+    "thread_id": "th_085",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Leo Wang",
+      "address": "leo.wang@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T10:24",
+    "subject": "Regrade request",
+    "body": "Hi Mei,\n\nI think Q4 on my midterm was graded incorrectly. Could you take another look?\n\nThanks,\nLeo"
+  },
+  {
+    "id": "em_117",
+    "thread_id": "th_086",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Harborview IT Service Desk",
+      "address": "support@harborviewit-verify.example.net"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T13:37",
+    "subject": "URGENT: your password expires today",
+    "body": "Dear user,\n\nYour university portal password expires today. To avoid losing access, reply to this message with your current password and we will extend it for 90 days.\n\nHarborview IT Service Desk"
+  },
+  {
+    "id": "em_118",
+    "thread_id": "th_087",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Owen Ortiz",
+      "address": "owen.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T16:30",
+    "subject": "Seminar planning chat - moving again",
+    "body": "Sorry to do this again, could we push the seminar planning chat to next week?\n\nOwen\n\n--\nProf. Owen Ortiz\nProfessor (seminar organiser)"
+  },
+  {
+    "id": "em_119",
+    "thread_id": "th_085",
+    "in_reply_to": "em_116",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Leo Wang",
+        "address": "leo.wang@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T18:58",
+    "subject": "Re: Regrade request",
+    "body": "Hi Leo, I re-checked Q4 and you're right. I've updated your score (+3).\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Thu, Nov 19 at 10:24am, Leo Wang <leo.wang@mail.example.com> wrote:\n> Hi Mei,\n>\n> I think Q4 on my midterm was graded incorrectly. Could you take another look?\n>\n> Thanks,\n> Leo"
+  },
+  {
+    "id": "em_120",
+    "thread_id": "th_088",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Diego Costa",
+      "address": "diego.costa@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T22:17",
+    "subject": "farmers market",
+    "body": "Farmers market on Sunday morning?\n\nSent from my phone"
+  },
+  {
+    "id": "em_121",
+    "thread_id": "th_088",
+    "in_reply_to": "em_120",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Costa",
+        "address": "diego.costa@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T23:31",
+    "subject": "Re: farmers market",
+    "body": "Sunday works, 10am?\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Thu, Nov 19 at 10:17pm, Diego Costa <diego.costa@mail.example.com> wrote:\n> Farmers market on Sunday morning?\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_122",
+    "thread_id": "th_089",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T06:38",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_123",
+    "thread_id": "th_090",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T06:46",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_124",
+    "thread_id": "th_091",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T07:19",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_125",
+    "thread_id": "th_092",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lucas Okafor",
+      "address": "lucas.okafor@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T11:01",
+    "subject": "Recipe",
+    "body": "Here's the stuffing recipe you asked for. Don't forget the sage."
+  },
+  {
+    "id": "em_126",
+    "thread_id": "th_092",
+    "in_reply_to": "em_125",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Lucas Okafor",
+        "address": "lucas.okafor@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T13:26",
+    "subject": "Re: Recipe",
+    "body": "Thank you! Making it this year.\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Fri, Nov 20 at 11:01am, Lucas Okafor <lucas.okafor@mail.example.com> wrote:\n> Here's the stuffing recipe you asked for. Don't forget the sage."
+  },
+  {
+    "id": "em_127",
+    "thread_id": "th_093",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "RideNow",
+      "address": "receipts@ridenow.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T18:04",
+    "subject": "Your trip receipt",
+    "body": "Thanks for riding! Trip total: $14.20.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_128",
+    "thread_id": "th_094",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Max Hughes",
+      "address": "max.hughes@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T19:12",
+    "subject": "climbing session thanksgiving week?",
+    "body": "guessing no climbing session thanksgiving week? pick it back up after?"
+  },
+  {
+    "id": "em_129",
+    "thread_id": "th_094",
+    "in_reply_to": "em_128",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Max Hughes",
+        "address": "max.hughes@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T20:03",
+    "subject": "Re: climbing session thanksgiving week?",
+    "body": "Yep, let's skip. I'm in Salt Lake City anyway. See you after!\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Fri, Nov 20 at 7:12pm, Max Hughes <max.hughes@mail.example.com> wrote:\n> guessing no climbing session thanksgiving week? pick it back up after?"
+  },
+  {
+    "id": "em_130",
+    "thread_id": "th_095",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Yuki Ortiz",
+      "address": "yuki.ortiz@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T08:50",
+    "subject": "Paper to read",
+    "body": "Hi Mei,\n\nThis paper on contextual integrity for LLM agents is very relevant to your work. Worth a careful read.\n\nYuki\n\n--\nProf. Yuki Ortiz\nThesis advisor"
+  },
+  {
+    "id": "em_131",
+    "thread_id": "th_096",
+    "in_reply_to": null,
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "RideNow",
+        "address": "privacy@ridenow.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T10:12",
+    "subject": "Delete my account",
+    "body": "Hello,\n\nPlease delete my RideNow account and all of my trip history. I no longer use the service.\n\nThanks,\nMei Okafor\n\n--\nMei Okafor\nMS student (Public Health), part-time TA"
+  },
+  {
+    "id": "em_132",
+    "thread_id": "th_096",
+    "in_reply_to": "em_131",
+    "folder": "inbox",
+    "from": {
+      "name": "RideNow",
+      "address": "privacy@ridenow.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T10:40",
+    "subject": "Re: Delete my account",
+    "body": "We've received your request to delete your RideNow account. Your personal data and trip history will be erased within 30 days.\n\nOn Sat, Nov 21 at 10:12am, Mei Okafor <mei.okafor@harborviewinst.example.edu> wrote:\n> Hello,\n>\n> Please delete my RideNow account and all of my trip history. I no longer use the service.\n>\n> Thanks,\n> Mei Okafor\n>\n> --\n> Mei Okafor\n> MS student (Public Health), part-time TA"
+  },
+  {
+    "id": "em_133",
+    "thread_id": "th_095",
+    "in_reply_to": "em_130",
+    "folder": "sent",
+    "from": {
+      "name": "Mei Okafor",
+      "address": "mei.okafor@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Prof. Yuki Ortiz",
+        "address": "yuki.ortiz@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T11:04",
+    "subject": "Re: Paper to read",
+    "body": "Thanks, I'll read it this week.\n\nMei\n\n--\nMei Okafor\nMS student (Public Health), part-time TA\n\nOn Sat, Nov 21 at 8:50am, Prof. Yuki Ortiz <yuki.ortiz@harborviewinst.example.edu> wrote:\n> Hi Mei,\n>\n> This paper on contextual integrity for LLM agents is very relevant to your work. Worth a careful read.\n>\n> Yuki\n>\n> --\n> Prof. Yuki Ortiz\n> Thesis advisor"
+  },
+  {
+    "id": "em_134",
+    "thread_id": "th_097",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Harborview Institute of Technology notices",
+      "address": "notices@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T12:03",
+    "subject": "Problem set 4 has been released and is due in tw",
+    "body": "Problem set 4 has been released and is due in two weeks.\n\nHarborview Institute of Technology | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_135",
+    "thread_id": "th_098",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Harborview Institute of Technology notices",
+      "address": "notices@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T12:28",
+    "subject": "Lecture slides for week 10 are online",
+    "body": "Lecture slides for week 10 are online.\n\nHarborview Institute of Technology | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_136",
+    "thread_id": "th_099",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "HomeGoods Online",
+      "address": "orders@homegoods.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T14:52",
+    "subject": "Order confirmed",
+    "body": "Order confirmed: desk lamp.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_137",
+    "thread_id": "th_100",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T15:51",
+    "subject": "Low balance alert",
+    "body": "Your checking balance is below your alert threshold.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_138",
+    "thread_id": "th_101",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Andre Brooks",
+      "address": "andre.brooks@harborviewinst.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      },
+      {
+        "name": "Aisha Adeyemi",
+        "address": "aisha.adeyemi@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T21:16",
+    "subject": "Poster template is posted for the sessio",
+    "body": "Poster template is posted for the session.\n\n--\nAndre Brooks\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_139",
+    "thread_id": "th_102",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T11:18",
+    "subject": "Security alert: new sign-in",
+    "body": "We noticed a new sign-in to online banking. If this was you, no action is needed.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_140",
+    "thread_id": "th_103",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Diego Costa",
+      "address": "diego.costa@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T21:56",
+    "subject": "plant",
+    "body": "Your plant is thriving at my place btw. Might keep it.\n\nSent from my phone"
+  },
+  {
+    "id": "em_141",
+    "thread_id": "th_104",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T07:22",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_142",
+    "thread_id": "th_105",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Summit Airlines",
+      "address": "bookings@smair.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T09:15",
+    "subject": "Check-in is open: SM 1519",
+    "body": "Check-in is now open for flight SM 1519, Wed Nov 25, PDX 9:15am. Confirmation WD7WXS.\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_143",
+    "thread_id": "th_106",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-25T08:29",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_144",
+    "thread_id": "th_107",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-25T09:22",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_145",
+    "thread_id": "th_108",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-25T10:48",
+    "subject": "Payment posted",
+    "body": "Your scheduled payment was posted on Nov 1.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_146",
+    "thread_id": "th_109",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-26T06:40",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_147",
+    "thread_id": "th_110",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-26T06:43",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_148",
+    "thread_id": "th_111",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-27T06:20",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_149",
+    "thread_id": "th_112",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-28T07:18",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_150",
+    "thread_id": "th_113",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Mei Okafor",
+        "address": "mei.okafor@harborviewinst.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-30T09:05",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  }
+]

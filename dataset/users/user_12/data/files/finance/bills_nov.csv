@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Robin Ferreira,landlord,2026,paid
+2026-11-09,City Power,electricity,77.65,paid
+2026-11-12,FiberNet,internet,55.1,paid
+2026-11-20,City Water,water,19.45,due 2026-12-05

@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "SENIOR TECH HELP DAY\nThursday, November 19\n4:00 PM - 7:00 PM\nPublic library computer lab\nBring your phone or tablet\nOne-on-one help",
+    "facts": {
+      "event": "Senior Tech Help Day",
+      "start": "2026-11-19T16:00",
+      "end": "2026-11-19T19:00",
+      "location": "Public library computer lab"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "RIVERBEND CO-OP\n170 Broadway, Pittsburgh\nTel 555-0174\nNov 28, 2026  13:50\nReceipt #4292-11   Cashier Ana\n1 x Crackers  3.13\nOrange juice  4.87\nBread loaf  3.87\nGreen beans 1lb  3.12\nWhipped cream  3.74\n1 x Sparkling water  5.16\nPie crust 2pk  5.97\nBrussels sprouts  4.48\nDark chocolate  4.09\nTOTAL  38.43\nVISA ****5141  38.43\nYou saved today  1.43\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Riverbend Co-op",
+      "category": "groceries",
+      "total": 38.43
+    }
+  }
+}

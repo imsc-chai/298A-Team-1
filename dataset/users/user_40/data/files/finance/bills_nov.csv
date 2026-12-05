@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Jordan Duarte,HOA,347,paid
+2026-11-09,City Power,electricity,119.77,paid
+2026-11-12,FiberNet,internet,48.44,paid
+2026-11-20,City Water,water,16.56,due 2026-12-05

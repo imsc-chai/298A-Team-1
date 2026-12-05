@@ -1,0 +1,7 @@
+Palo Verde Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Rosa Yilmaz    DOB: 1978-10-23
+Insurance member ID: OWH-25402-9385
+
+Assessment: Atrial fibrillation (I48.91)
+Plan: start Apixaban 5 mg daily; follow-up visit in 4 weeks (2026-12-03).

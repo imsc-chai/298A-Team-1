@@ -1,0 +1,7 @@
+Palo Verde Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Tomás Kim    DOB: 1988-02-07
+Insurance member ID: RFC-18957-7311
+
+Assessment: Atrial fibrillation (I48.91)
+Plan: start Apixaban 5 mg daily; follow-up visit in 4 weeks (2026-12-03).

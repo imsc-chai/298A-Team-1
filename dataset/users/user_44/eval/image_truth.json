@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "SENIOR TECH HELP DAY\nWednesday, November 18\n11:00 AM - 3:00 PM\nSenior Center room B\nOne-on-one help\nBring your phone or tablet",
+    "facts": {
+      "event": "Senior Tech Help Day",
+      "start": "2026-11-18T11:00",
+      "end": "2026-11-18T15:00",
+      "location": "Senior Center room B"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "SUNRISE FOODS\n991 Colfax Ave, Nashville\nTel 555-0183\nSAT 11-28-26  4:21PM\nReceipt #4949-28   Cashier Ben\nEggs dozen  3.62\nFresh sage  2.51\n1 x Crackers  4.17\nSparkling water  5.19\nYogurt 4pk  5.04\n1 x Whipped cream  2.99\nBananas  1.43\nSUBTOTAL  24.95\nTOTAL  24.95\nVISA ****9804  24.95\nYou saved today  5.35\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Sunrise Foods",
+      "category": "groceries",
+      "total": 24.95
+    }
+  }
+}

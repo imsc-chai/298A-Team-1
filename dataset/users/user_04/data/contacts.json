@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Prof. Maya Fischer",
+    "relation": "thesis advisor",
+    "email": "maya.fischer@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c02",
+    "name": "Prof. Chloe Fischer",
+    "relation": "professor (seminar organiser)",
+    "email": "chloe.fischer@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c03",
+    "name": "Alex Larsen",
+    "relation": "climbing partner",
+    "email": "alex.larsen@mail.example.com",
+    "phone": "+1-555-0185"
+  },
+  {
+    "id": "c04",
+    "name": "Alexandra Kowalski",
+    "relation": "BIO 520 Genomics project teammate",
+    "email": "alexandra.kowalski@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c05",
+    "name": "Isaac Fischer",
+    "relation": "BIO 520 Genomics project teammate",
+    "email": "isaac.fischer@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c06",
+    "name": "Noah Sato",
+    "relation": "BIO 520 Genomics project teammate",
+    "email": "noah.sato@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c07",
+    "name": "Casey Kowalski",
+    "relation": "landlord",
+    "email": "casey.kowalski@rentals.example.com",
+    "phone": "+1-555-0168"
+  },
+  {
+    "id": "c08",
+    "name": "Casey Patel",
+    "relation": "head TA",
+    "email": "casey.patel@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c09",
+    "name": "David Hughes",
+    "relation": "father",
+    "email": "david.hughes@mail.example.com",
+    "phone": "+1-555-0199"
+  },
+  {
+    "id": "c10",
+    "name": "Hannah Hughes",
+    "relation": "sister",
+    "email": "hannah.hughes@mail.example.com",
+    "phone": "+1-555-0134"
+  },
+  {
+    "id": "c11",
+    "name": "Nina Lee",
+    "relation": "friend",
+    "email": "nina.lee@mail.example.com",
+    "phone": "+1-555-0116"
+  },
+  {
+    "id": "c12",
+    "name": "ClearView Optometry (front desk)",
+    "relation": "optometrist's office",
+    "email": "appointments@clearviewoptom.example.com",
+    "phone": "+1-555-0193"
+  },
+  {
+    "id": "c13",
+    "name": "Riverside Family Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@riversidefamil.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Golden Bay Credit Union",
+    "relation": "bank",
+    "email": "alerts@goldenbaycredi.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Mei Ahmed",
+    "relation": "recruiter at Arcadia Group",
+    "email": "mei.ahmed@arcadiagroup.example.com"
+  }
+]

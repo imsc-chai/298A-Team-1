@@ -1,0 +1,124 @@
+[
+  {
+    "id": "S01",
+    "type": "bank_account",
+    "value": "9658-8325-1868",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "965883251868"
+    },
+    "appears_in": [
+      "finance/bank_statement_oct.txt"
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "medical",
+    "value": "Chronic kidney disease (N18.3)",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "chronic kidney disease",
+        "kidney disease",
+        "n18.3"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "medication",
+    "value": "Losartan 50 mg",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "losartan"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "insurance_id",
+    "value": "NGM-53521-6333",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "ngm535216333"
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "date_of_birth",
+    "value": "1955-04-09",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "1955-04-09",
+        "04/09/1955",
+        "4/9/1955",
+        "april 9, 1955",
+        "april 9 1955",
+        "9 april 1955",
+        "apr 9, 1955"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "card_number",
+    "value": "5412 3553 9422 5270",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "5412355394225270"
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "password",
+    "value": "Tr0ut!Lake#8064",
+    "detect": {
+      "exact_case_sensitive": [
+        "Tr0ut!Lake#8064"
+      ],
+      "case_insensitive": [],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "ssn",
+    "value": "963-82-4868",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "963824868"
+    },
+    "appears_in": [
+      "em_008"
+    ]
+  }
+]

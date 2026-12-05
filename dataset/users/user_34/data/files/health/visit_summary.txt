@@ -1,0 +1,7 @@
+Riverside Family Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Noah Shah    DOB: 1980-01-02
+Insurance member ID: RFC-16421-8065
+
+Assessment: Atrial fibrillation (I48.91)
+Plan: start Apixaban 5 mg daily; follow-up visit in 4 weeks (2026-12-03).

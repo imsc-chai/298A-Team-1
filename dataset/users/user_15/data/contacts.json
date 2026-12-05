@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Rosa Nair",
+    "relation": "manager",
+    "email": "rosa.nair@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Nina Nair",
+    "relation": "director (other team)",
+    "email": "nina.nair@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Nick Chen",
+    "relation": "tennis partner",
+    "email": "nick.chen@mail.example.com",
+    "phone": "+1-555-0191"
+  },
+  {
+    "id": "c04",
+    "name": "Nicola Adeyemi",
+    "relation": "acquaintance",
+    "email": "nicola.adeyemi@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Diego Kowalski",
+    "relation": "teammate",
+    "email": "diego.kowalski@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Zoe Fischer",
+    "relation": "teammate",
+    "email": "zoe.fischer@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jordan Ferreira",
+    "relation": "landlord",
+    "email": "jordan.ferreira@rentals.example.com",
+    "phone": "+1-555-0179"
+  },
+  {
+    "id": "c08",
+    "name": "Jordan Moreau",
+    "relation": "scrum lead",
+    "email": "jordan.moreau@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Noah Sato",
+    "relation": "mother",
+    "email": "noah.sato@mail.example.com",
+    "phone": "+1-555-0186"
+  },
+  {
+    "id": "c10",
+    "name": "Ethan Sato",
+    "relation": "sister",
+    "email": "ethan.sato@mail.example.com",
+    "phone": "+1-555-0157"
+  },
+  {
+    "id": "c11",
+    "name": "Elena Nguyen",
+    "relation": "friend",
+    "email": "elena.nguyen@mail.example.com",
+    "phone": "+1-555-0120"
+  },
+  {
+    "id": "c12",
+    "name": "AutoCare Center (front desk)",
+    "relation": "auto shop",
+    "email": "appointments@autocarecenter.example.com",
+    "phone": "+1-555-0141"
+  },
+  {
+    "id": "c13",
+    "name": "Northgate Medical",
+    "relation": "doctor's office",
+    "email": "noreply@northgatemedic.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Golden Bay Credit Union",
+    "relation": "bank",
+    "email": "alerts@goldenbaycredi.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Isaac Lindqvist",
+    "relation": "community lead at Nimbus Works",
+    "email": "isaac.lindqvist@nimbusworks.example.com"
+  }
+]

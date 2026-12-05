@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "GRADUATE RESEARCH SYMPOSIUM\nWednesday, November 18\n11:00 AM - 3:00 PM\nHall B, 2nd floor\nPoster session + short talks\nOpen to all departments\nKeel & Co: booth 19",
+    "facts": {
+      "event": "Graduate Research Symposium",
+      "start": "2026-11-18T11:00",
+      "end": "2026-11-18T15:00",
+      "location": "Hall B, 2nd floor"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Market Square Foods\n696 Oak Ave, Denver\nTel 555-0168\nSAT 11-28-26  2:40PM\nReceipt #9234-91   Cashier Ben\nFresh sage  2.08\nSpinach  3.30\nWhipped cream  4.02\nEggs dozen  4.36\n1 x Butter 1lb  4.56\nPasta  2.49\nOat milk  3.99\nCranberries  3.15\nSUBTOTAL  27.95\nTOTAL  27.95\nVISA ****6038  27.95\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Market Square Foods",
+      "category": "groceries",
+      "total": 27.95
+    }
+  }
+}

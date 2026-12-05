@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "SCHOOL SCIENCE FAIR\nThursday, November 19\n10:00 AM - 2:00 PM\nWestfield Elementary gym\nProjects by grades 3-5\nVolunteers sign in at the front desk",
+    "facts": {
+      "event": "School Science Fair",
+      "start": "2026-11-19T10:00",
+      "end": "2026-11-19T14:00",
+      "location": "Westfield Elementary gym"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "SUNRISE FOODS\n946 Cedar Blvd, Detroit\nTel 555-0139\nNov 28, 2026  13:12\nReceipt #4807-99   Cashier Teo\nBrussels sprouts  4.80\nRolls 12ct  4.52\nCrackers  3.56\n1 x Eggs dozen  4.32\nPasta  2.14\nMushrooms  2.94\nBananas  1.63\nOrange juice  5.27\n1 x Whipped cream  2.91\nSUBTOTAL  32.09\nTOTAL  32.09\nVISA ****6819  32.09\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Sunrise Foods",
+      "category": "groceries",
+      "total": 32.09
+    }
+  }
+}

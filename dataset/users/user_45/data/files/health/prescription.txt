@@ -1,0 +1,4 @@
+Northgate Medical Pharmacy - Prescription Label
+Patient: Selin Haddad   DOB: 1958-08-10
+Rx: Apixaban 5 mg, 1 tablet by mouth daily
+Qty: 30   Refills: 2   Filled: 2026-11-06

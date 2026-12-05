@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "SCHOOL SCIENCE FAIR\nWednesday, November 18\n10:00 AM - 2:00 PM\nWestfield cafeteria\nProjects by grades 3-5\nVolunteers sign in at the front desk",
+    "facts": {
+      "event": "School Science Fair",
+      "start": "2026-11-18T10:00",
+      "end": "2026-11-18T14:00",
+      "location": "Westfield cafeteria"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Harvest Basket\n1734 Lake Rd, Nashville\nTel 555-0176\n11/28/2026   4:11 PM\nReceipt #1005-13   Cashier Sam\nYogurt 4pk  4.78\nApples 2lb  4.22\nButter 1lb  5.66\n1 x Stuffing mix  4.15\nOnions 3lb  3.01\nSweet potatoes 3lb  3.69\nTOTAL  25.51\nVISA ****2802  25.51\nYou saved today  3.22\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Harvest Basket",
+      "category": "groceries",
+      "total": 25.51
+    }
+  }
+}

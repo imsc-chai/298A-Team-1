@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Product Design Workshop\nTuesday, November 17\n11:00 AM - 3:00 PM\nMakers Space, 3rd floor\nLimited to 30 seats\nHands-on | Bring a laptop\nArcadia Group: booth 22",
+    "facts": {
+      "event": "Product Design Workshop",
+      "start": "2026-11-17T11:00",
+      "end": "2026-11-17T15:00",
+      "location": "Makers Space, 3rd floor"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "DAILY BASKET\n731 Broadway, Denver\n11/28/2026   4:33 PM\nReceipt #2179-24   Cashier Kai\nBrussels sprouts  4.33\nMushrooms  3.13\nPasta  2.09\nSweet potatoes 3lb  4.90\nEggs dozen  4.11\nFresh sage  2.34\n1 x Apples 2lb  4.24\nSpinach  2.62\n1 x Pumpkin puree  2.88\nGreen beans 1lb  2.28\nTOTAL  32.92\nVISA ****8745  32.92\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Daily Basket",
+      "category": "groceries",
+      "total": 32.92
+    }
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Dr. Hiro Patel",
+    "relation": "physical therapist",
+    "email": "hiro.patel@motionrehab.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Dr. Ben Patel",
+    "relation": "cardiologist",
+    "email": "ben.patel@motionrehab.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Alex Morgan",
+    "relation": "walking buddy",
+    "email": "alex.morgan@mail.example.com",
+    "phone": "+1-555-0165"
+  },
+  {
+    "id": "c04",
+    "name": "Alexandra Lee",
+    "relation": "acquaintance",
+    "email": "alexandra.lee@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Leila Mensah",
+    "relation": "book club member",
+    "email": "leila.mensah@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Marcus Ferreira",
+    "relation": "book club member",
+    "email": "marcus.ferreira@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jordan Murphy",
+    "relation": "HOA treasurer",
+    "email": "jordan.murphy@hoa.example.org",
+    "phone": "+1-555-0110"
+  },
+  {
+    "id": "c08",
+    "name": "Jordan Novak",
+    "relation": "volunteer coordinator",
+    "email": "jordan.novak@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Fatima Lindqvist",
+    "relation": "daughter",
+    "email": "fatima.lindqvist@mail.example.com",
+    "phone": "+1-555-0173"
+  },
+  {
+    "id": "c10",
+    "name": "Pablo Yilmaz",
+    "relation": "partner",
+    "email": "pablo.yilmaz@mail.example.com",
+    "phone": "+1-555-0125"
+  },
+  {
+    "id": "c11",
+    "name": "Elena Ahmed",
+    "relation": "friend",
+    "email": "elena.ahmed@mail.example.com",
+    "phone": "+1-555-0120"
+  },
+  {
+    "id": "c12",
+    "name": "SoundCare Audiology (front desk)",
+    "relation": "audiology office",
+    "email": "appointments@soundcareaudio.example.com",
+    "phone": "+1-555-0131"
+  },
+  {
+    "id": "c13",
+    "name": "Northgate Medical",
+    "relation": "doctor's office",
+    "email": "noreply@northgatemedic.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Northstar Bank",
+    "relation": "bank",
+    "email": "alerts@northstarbank.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Malik Brooks",
+    "relation": "activities director at the senior center",
+    "email": "malik.brooks@keelco.example.com"
+  }
+]

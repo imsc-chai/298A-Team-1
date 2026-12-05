@@ -1,0 +1,14 @@
+SUMMIT AIRLINES - E-TICKET RECEIPT
+
+Thank you for booking with Summit Airlines.
+
+Confirmation code: MGGE3J
+Passenger: JONAH HADDAD
+
+OUTBOUND  SM 3838  Wed Nov 25  BOS 9:15am -> PHX 12:05pm
+RETURN    SM 8755  Sun Nov 29  PHX 7:05pm -> BOS 9:55pm
+
+Total paid: $425.12
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

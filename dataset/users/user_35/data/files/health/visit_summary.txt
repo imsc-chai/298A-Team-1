@@ -1,0 +1,7 @@
+Oakwood Health - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Laila Adeyemi    DOB: 1987-06-22
+Insurance member ID: NGM-93258-8624
+
+Assessment: Obstructive sleep apnea (G47.33)
+Plan: start Modafinil 100 mg daily; follow-up visit in 4 weeks (2026-12-03).

@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Riley Larsen,landlord,1706,paid
+2026-11-09,City Power,electricity,110.14,paid
+2026-11-12,FiberNet,internet,77.22,paid
+2026-11-20,City Water,water,39.63,due 2026-12-05

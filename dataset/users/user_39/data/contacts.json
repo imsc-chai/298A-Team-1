@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Kwame Kim",
+    "relation": "main client (account lead)",
+    "email": "kwame.kim@kestrel.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Nadia Kim",
+    "relation": "client (different company)",
+    "email": "nadia.kim@harbordigital.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Alex Ivanova",
+    "relation": "cycling partner",
+    "email": "alex.ivanova@mail.example.com",
+    "phone": "+1-555-0149"
+  },
+  {
+    "id": "c04",
+    "name": "Alexandra Adeyemi",
+    "relation": "acquaintance",
+    "email": "alexandra.adeyemi@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Grace Lee",
+    "relation": "collaborator",
+    "email": "grace.lee@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Lena Walsh",
+    "relation": "collaborator",
+    "email": "lena.walsh@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jamie Fischer",
+    "relation": "coworking space manager",
+    "email": "jamie.fischer@hivecowork.example.com",
+    "phone": "+1-555-0180"
+  },
+  {
+    "id": "c08",
+    "name": "Jamie Novak",
+    "relation": "coworking community manager",
+    "email": "jamie.novak@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Owen Kim",
+    "relation": "mother",
+    "email": "owen.kim@mail.example.com",
+    "phone": "+1-555-0143"
+  },
+  {
+    "id": "c10",
+    "name": "Ethan Kim",
+    "relation": "brother",
+    "email": "ethan.kim@mail.example.com",
+    "phone": "+1-555-0115"
+  },
+  {
+    "id": "c11",
+    "name": "Malik Morgan",
+    "relation": "friend",
+    "email": "malik.morgan@mail.example.com",
+    "phone": "+1-555-0132"
+  },
+  {
+    "id": "c12",
+    "name": "Gentle Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@gentledental.example.com",
+    "phone": "+1-555-0157"
+  },
+  {
+    "id": "c13",
+    "name": "Oakwood Health",
+    "relation": "doctor's office",
+    "email": "noreply@oakwoodhealth.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Keystone Credit Union",
+    "relation": "bank",
+    "email": "alerts@keystonecredit.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Leila Ferreira",
+    "relation": "community manager at Nimbus Works",
+    "email": "leila.ferreira@nimbusworks.example.com"
+  }
+]

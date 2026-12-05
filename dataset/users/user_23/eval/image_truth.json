@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "SCHOLASTIC BOOK FAIR\nThursday, November 19\n4:00 PM - 7:00 PM\nSchool library\nEvery purchase supports our library\nFamily night - all welcome",
+    "facts": {
+      "event": "Scholastic Book Fair",
+      "start": "2026-11-19T16:00",
+      "end": "2026-11-19T19:00",
+      "location": "School library"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "ORCHARD LANE MARKET\n2746 Lake Rd, Raleigh\nTel 555-0123\nSAT 11-28-26  4:23PM\nReceipt #6279-62   Cashier Ana\n1 x Yogurt 4pk  4.98\nCrackers  3.58\nButter 1lb  4.81\nMushrooms  3.46\nOrange juice  4.07\nBananas  2.11\nSpinach  2.97\nPie crust 2pk  5.46\nSUBTOTAL  31.44\nTOTAL  31.44\nVISA ****5429  31.44\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Orchard Lane Market",
+      "category": "groceries",
+      "total": 31.44
+    }
+  }
+}

@@ -1,0 +1,7 @@
+Oakwood Health - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Grace Ivanova    DOB: 2000-02-21
+Insurance member ID: OWH-30058-3049
+
+Assessment: Bipolar II disorder (F31.81)
+Plan: start Lamotrigine 100 mg daily; follow-up visit in 4 weeks (2026-12-03).

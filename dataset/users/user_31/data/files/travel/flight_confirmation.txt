@@ -1,0 +1,14 @@
+CASCADIA AIR - E-TICKET RECEIPT
+
+Thank you for booking with Cascadia Air.
+
+Confirmation code: XPXG24
+Passenger: MATEO AHMED
+
+OUTBOUND  CA 4019  Wed Nov 25  SEA 9:15am -> RDU 12:40pm
+RETURN    CA 5173  Sun Nov 29  RDU 6:10pm -> SEA 9:35pm
+
+Total paid: $408.25
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

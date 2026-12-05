@@ -1,0 +1,7 @@
+Oakwood Health - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Aisha Ortiz    DOB: 1992-05-18
+Insurance member ID: OWH-45611-1201
+
+Assessment: Obstructive sleep apnea (G47.33)
+Plan: start Modafinil 100 mg daily; follow-up visit in 4 weeks (2026-12-03).

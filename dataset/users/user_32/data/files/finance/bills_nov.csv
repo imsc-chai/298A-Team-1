@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Avery Larsen,landlord,2306,paid
+2026-11-09,City Power,electricity,104.47,paid
+2026-11-12,FiberNet,internet,58.88,paid
+2026-11-20,City Water,water,35.28,due 2026-12-05

@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Industry Networking Mixer\nThursday, November 19\n10:00 AM - 2:00 PM\nUnion Club\nFirst drink on us\nOpen to all professionals\nBrightline Labs: booth 28",
+    "facts": {
+      "event": "Industry Networking Mixer",
+      "start": "2026-11-19T10:00",
+      "end": "2026-11-19T14:00",
+      "location": "Union Club"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Green Leaf Grocers\n1324 Main St, Atlanta\n11/28/2026   3:13 PM\nReceipt #4569-28   Cashier Teo\nPumpkin puree  2.54\nPasta  1.94\nCheddar block  5.35\nCranberries  3.45\nSparkling water  5.98\nSweet potatoes 3lb  3.53\nTOTAL  22.79\nVISA ****7997  22.79\nYou saved today  4.87\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Green Leaf Grocers",
+      "category": "groceries",
+      "total": 22.79
+    }
+  }
+}

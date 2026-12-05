@@ -1,0 +1,10 @@
+Northstar Bank - Monthly Statement
+Statement period: Oct 1 - Oct 31, 2026
+Account holder: Mateo Ahmed
+Checking account number: 1879-2243-1613
+
+Opening balance        $4,091.43
+Deposits               $4,976.00
+Withdrawals/payments   $4,772.18
+
+Largest items: Morgan Yilmaz $333.00 (Oct 1); utilities $127.27

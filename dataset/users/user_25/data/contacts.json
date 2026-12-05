@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Esther Chen",
+    "relation": "manager",
+    "email": "esther.chen@pinecoaccounti.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Lucas Chen",
+    "relation": "practice director",
+    "email": "lucas.chen@pinecoaccounti.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Jo Kowalski",
+    "relation": "swim buddy",
+    "email": "jo.kowalski@mail.example.com",
+    "phone": "+1-555-0170"
+  },
+  {
+    "id": "c04",
+    "name": "Joanna Moreau",
+    "relation": "acquaintance",
+    "email": "joanna.moreau@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "David Petrov",
+    "relation": "PTA parent",
+    "email": "david.petrov@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Diego Rossi",
+    "relation": "PTA parent",
+    "email": "diego.rossi@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jamie Mensah",
+    "relation": "HOA treasurer",
+    "email": "jamie.mensah@hoa.example.org",
+    "phone": "+1-555-0155"
+  },
+  {
+    "id": "c08",
+    "name": "Jamie Blake",
+    "relation": "swim school coordinator",
+    "email": "jamie.blake@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Marcus Reyes",
+    "relation": "parent",
+    "email": "marcus.reyes@mail.example.com",
+    "phone": "+1-555-0139"
+  },
+  {
+    "id": "c10",
+    "name": "Nadia Reyes",
+    "relation": "sister",
+    "email": "nadia.reyes@mail.example.com",
+    "phone": "+1-555-0180"
+  },
+  {
+    "id": "c11",
+    "name": "Tomás Ortiz",
+    "relation": "friend",
+    "email": "tomas.ortiz@mail.example.com",
+    "phone": "+1-555-0138"
+  },
+  {
+    "id": "c12",
+    "name": "Happy Teeth Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@happyteethdent.example.com",
+    "phone": "+1-555-0190"
+  },
+  {
+    "id": "c13",
+    "name": "Oakwood Health",
+    "relation": "doctor's office",
+    "email": "noreply@oakwoodhealth.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Golden Bay Credit Union",
+    "relation": "bank",
+    "email": "alerts@goldenbaycredi.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Maya Kim",
+    "relation": "teacher at Westfield Elementary",
+    "email": "maya.kim@vantagepartner.example.com"
+  }
+]

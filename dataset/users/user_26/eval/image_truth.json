@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Kindergarten Open House\nThursday, November 19\n4:00 PM - 7:00 PM\nMain office lobby\nMeet the teachers\nTours every 30 minutes",
+    "facts": {
+      "event": "Kindergarten Open House",
+      "start": "2026-11-19T16:00",
+      "end": "2026-11-19T19:00",
+      "location": "Main office lobby"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Harvest Basket\n1162 2nd Ave, Salt Lake City\nTel 555-0115\n11/28/2026   4:45 PM\nReceipt #4237-44   Cashier Teo\nTomato sauce  2.36\nSpinach  3.41\nWhipped cream  3.41\n1 x Yogurt 4pk  4.22\nGreen beans 1lb  2.51\nSUBTOTAL  15.91\nTOTAL  15.91\nVISA ****6245  15.91\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Harvest Basket",
+      "category": "groceries",
+      "total": 15.91
+    }
+  }
+}

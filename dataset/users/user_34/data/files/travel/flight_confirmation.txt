@@ -1,0 +1,14 @@
+SUMMIT AIRLINES - E-TICKET RECEIPT
+
+Thank you for booking with Summit Airlines.
+
+Confirmation code: KA47X6
+Passenger: NOAH SHAH
+
+OUTBOUND  SM 1142  Wed Nov 25  SJC 7:45am -> PIT 10:35am
+RETURN    SM 8670  Sun Nov 29  PIT 7:05pm -> SJC 9:55pm
+
+Total paid: $519.89
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

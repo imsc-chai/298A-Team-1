@@ -1,0 +1,10 @@
+Northstar Bank - Monthly Statement
+Statement period: Oct 1 - Oct 31, 2026
+Account holder: Felix Costa
+Checking account number: 2777-2662-9399
+
+Opening balance        $5,309.42
+Deposits               $4,627.00
+Withdrawals/payments   $3,102.24
+
+Largest items: Riley Sato $1,720.00 (Oct 1); utilities $86.13

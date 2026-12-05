@@ -1,0 +1,1260 @@
+[
+  {
+    "id": "ev_001",
+    "title": "Morning walk",
+    "start": "2026-11-01T07:00",
+    "end": "2026-11-01T07:45",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_002",
+    "title": "Grocery run",
+    "start": "2026-11-01T10:00",
+    "end": "2026-11-01T11:00",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_003",
+    "title": "Lunch with Lucas",
+    "start": "2026-11-01T12:30",
+    "end": "2026-11-01T14:00",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T12:30"
+  },
+  {
+    "id": "ev_004",
+    "title": "Puzzle afternoon",
+    "start": "2026-11-01T14:30",
+    "end": "2026-11-01T16:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_005",
+    "title": "Puzzle afternoon",
+    "start": "2026-11-02T13:00",
+    "end": "2026-11-02T15:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_006",
+    "title": "Walking group with Jo",
+    "start": "2026-11-02T17:30",
+    "end": "2026-11-02T18:30",
+    "location": "Lakeside path",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_007",
+    "title": "Water aerobics",
+    "start": "2026-11-03T10:00",
+    "end": "2026-11-03T11:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_008",
+    "title": "Choir rehearsal",
+    "start": "2026-11-03T14:30",
+    "end": "2026-11-03T16:00",
+    "location": "St. Mark's hall",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_009",
+    "title": "Physical therapy with Dr. Moreau",
+    "start": "2026-11-03T15:30",
+    "end": "2026-11-03T16:00",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-02T18:30",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_010",
+    "title": "Physical therapy with Dr. Moreau (moved)",
+    "start": "2026-11-03T16:00",
+    "end": "2026-11-03T16:30",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T18:30"
+  },
+  {
+    "id": "ev_011",
+    "title": "Book club",
+    "start": "2026-11-03T16:30",
+    "end": "2026-11-03T17:15",
+    "location": "Public library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_012",
+    "title": "Morning walk",
+    "start": "2026-11-04T07:30",
+    "end": "2026-11-04T08:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_013",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-04T12:00",
+    "end": "2026-11-04T12:30",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T10:00"
+  },
+  {
+    "id": "ev_014",
+    "title": "Garden club",
+    "start": "2026-11-04T12:30",
+    "end": "2026-11-04T14:00",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_015",
+    "title": "Library visit",
+    "start": "2026-11-04T15:30",
+    "end": "2026-11-04T16:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T13:30"
+  },
+  {
+    "id": "ev_016",
+    "title": "Walking group with Jo",
+    "start": "2026-11-04T17:30",
+    "end": "2026-11-04T18:30",
+    "location": "Lakeside path",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_017",
+    "title": "Water aerobics",
+    "start": "2026-11-05T10:00",
+    "end": "2026-11-05T11:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_018",
+    "title": "Doctor appointment - Palo Verde Clinic",
+    "start": "2026-11-06T10:30",
+    "end": "2026-11-06T11:15",
+    "location": "Palo Verde Clinic",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T09:20"
+  },
+  {
+    "id": "ev_019",
+    "title": "Grocery run",
+    "start": "2026-11-06T12:00",
+    "end": "2026-11-06T13:00",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T09:00"
+  },
+  {
+    "id": "ev_020",
+    "title": "Food bank volunteer shift",
+    "start": "2026-11-06T13:00",
+    "end": "2026-11-06T15:00",
+    "location": "Riverside Food Bank",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_021",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-07T10:30",
+    "end": "2026-11-07T11:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T09:30"
+  },
+  {
+    "id": "ev_022",
+    "title": "Woodworking class",
+    "start": "2026-11-08T10:00",
+    "end": "2026-11-08T12:00",
+    "location": "Senior center shop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T08:00"
+  },
+  {
+    "id": "ev_023",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-08T12:00",
+    "end": "2026-11-08T12:30",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-04T05:00"
+  },
+  {
+    "id": "ev_024",
+    "title": "Library visit",
+    "start": "2026-11-08T14:30",
+    "end": "2026-11-08T15:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T13:30"
+  },
+  {
+    "id": "ev_025",
+    "title": "Grocery run",
+    "start": "2026-11-09T09:00",
+    "end": "2026-11-09T10:00",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T07:00"
+  },
+  {
+    "id": "ev_026",
+    "title": "Call with Hiro",
+    "start": "2026-11-09T17:00",
+    "end": "2026-11-09T17:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T12:00"
+  },
+  {
+    "id": "ev_027",
+    "title": "Walking group with Jo",
+    "start": "2026-11-09T17:30",
+    "end": "2026-11-09T18:30",
+    "location": "Lakeside path",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_028",
+    "title": "Call with Hiro",
+    "start": "2026-11-09T19:00",
+    "end": "2026-11-09T19:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T18:00"
+  },
+  {
+    "id": "ev_029",
+    "title": "Eye exam",
+    "start": "2026-11-10T08:30",
+    "end": "2026-11-10T09:30",
+    "location": "ClearView Optometry",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:30"
+  },
+  {
+    "id": "ev_030",
+    "title": "Water aerobics",
+    "start": "2026-11-10T10:00",
+    "end": "2026-11-10T11:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_031",
+    "title": "Physical therapy with Dr. Moreau",
+    "start": "2026-11-10T15:30",
+    "end": "2026-11-10T16:00",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-09T19:19",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_032",
+    "title": "Book club",
+    "start": "2026-11-10T16:30",
+    "end": "2026-11-10T17:15",
+    "location": "Public library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_033",
+    "title": "Morning walk",
+    "start": "2026-11-11T08:00",
+    "end": "2026-11-11T08:45",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T08:00"
+  },
+  {
+    "id": "ev_034",
+    "title": "Choir rehearsal",
+    "start": "2026-11-11T15:30",
+    "end": "2026-11-11T17:00",
+    "location": "St. Mark's hall",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T15:30"
+  },
+  {
+    "id": "ev_035",
+    "title": "Walking group with Jo",
+    "start": "2026-11-11T17:30",
+    "end": "2026-11-11T18:30",
+    "location": "Lakeside path",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_036",
+    "title": "Water aerobics",
+    "start": "2026-11-12T10:00",
+    "end": "2026-11-12T11:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_037",
+    "title": "Grocery run",
+    "start": "2026-11-12T15:30",
+    "end": "2026-11-12T16:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T10:30"
+  },
+  {
+    "id": "ev_038",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-12T16:30",
+    "end": "2026-11-12T17:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T09:30"
+  },
+  {
+    "id": "ev_039",
+    "title": "Garden club",
+    "start": "2026-11-13T10:30",
+    "end": "2026-11-13T12:00",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T02:30"
+  },
+  {
+    "id": "ev_040",
+    "title": "Food bank volunteer shift",
+    "start": "2026-11-13T13:00",
+    "end": "2026-11-13T15:00",
+    "location": "Riverside Food Bank",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_041",
+    "title": "Physical therapy with Dr. Moreau (moved)",
+    "start": "2026-11-13T15:30",
+    "end": "2026-11-13T16:00",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T19:19"
+  },
+  {
+    "id": "ev_042",
+    "title": "Library visit",
+    "start": "2026-11-14T12:00",
+    "end": "2026-11-14T13:00",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T08:00"
+  },
+  {
+    "id": "ev_043",
+    "title": "Call with Hiro",
+    "start": "2026-11-14T18:30",
+    "end": "2026-11-14T19:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-13T17:10",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-11T10:30"
+  },
+  {
+    "id": "ev_044",
+    "title": "Lunch with Lucas",
+    "start": "2026-11-15T12:30",
+    "end": "2026-11-15T14:00",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T03:30"
+  },
+  {
+    "id": "ev_045",
+    "title": "Garden club",
+    "start": "2026-11-15T14:30",
+    "end": "2026-11-15T16:00",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T08:30"
+  },
+  {
+    "id": "ev_046",
+    "title": "Call with Hiro",
+    "start": "2026-11-15T17:30",
+    "end": "2026-11-15T18:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T11:30"
+  },
+  {
+    "id": "ev_047",
+    "title": "Lunch with Lucas",
+    "start": "2026-11-16T12:30",
+    "end": "2026-11-16T14:00",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T07:30"
+  },
+  {
+    "id": "ev_048",
+    "title": "Follow-up call with Dr. Laila Moreau",
+    "start": "2026-11-16T15:00",
+    "end": "2026-11-16T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-08T17:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T10:00"
+  },
+  {
+    "id": "ev_049",
+    "title": "Puzzle afternoon",
+    "start": "2026-11-16T15:30",
+    "end": "2026-11-16T17:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T15:30"
+  },
+  {
+    "id": "ev_050",
+    "title": "Walking group with Jo",
+    "start": "2026-11-16T17:30",
+    "end": "2026-11-16T18:30",
+    "location": "Lakeside path",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_051",
+    "title": "Water aerobics",
+    "start": "2026-11-17T10:00",
+    "end": "2026-11-17T11:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_052",
+    "title": "Physical therapy with Dr. Moreau",
+    "start": "2026-11-17T15:30",
+    "end": "2026-11-17T16:00",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_053",
+    "title": "Book club",
+    "start": "2026-11-17T16:30",
+    "end": "2026-11-17T17:15",
+    "location": "Public library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_054",
+    "title": "Morning walk",
+    "start": "2026-11-18T08:30",
+    "end": "2026-11-18T09:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-17T14:13",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-16T04:30"
+  },
+  {
+    "id": "ev_055",
+    "title": "Grocery run",
+    "start": "2026-11-18T10:30",
+    "end": "2026-11-18T11:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T08:30"
+  },
+  {
+    "id": "ev_056",
+    "title": "Library visit",
+    "start": "2026-11-18T11:30",
+    "end": "2026-11-18T12:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T07:30"
+  },
+  {
+    "id": "ev_057",
+    "title": "Walking group with Jo",
+    "start": "2026-11-18T17:30",
+    "end": "2026-11-18T18:30",
+    "location": "Lakeside path",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_058",
+    "title": "Call with Hiro",
+    "start": "2026-11-18T19:00",
+    "end": "2026-11-18T19:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T16:00"
+  },
+  {
+    "id": "ev_059",
+    "title": "Morning walk",
+    "start": "2026-11-19T08:30",
+    "end": "2026-11-19T09:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T14:00"
+  },
+  {
+    "id": "ev_060",
+    "title": "Water aerobics",
+    "start": "2026-11-19T10:00",
+    "end": "2026-11-19T11:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_061",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-19T11:30",
+    "end": "2026-11-19T12:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T15:00"
+  },
+  {
+    "id": "ev_062",
+    "title": "Garden club",
+    "start": "2026-11-19T13:00",
+    "end": "2026-11-19T14:30",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T14:00"
+  },
+  {
+    "id": "ev_063",
+    "title": "Morning walk",
+    "start": "2026-11-20T08:30",
+    "end": "2026-11-20T09:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T23:30"
+  },
+  {
+    "id": "ev_064",
+    "title": "Food bank volunteer shift",
+    "start": "2026-11-20T13:00",
+    "end": "2026-11-20T15:00",
+    "location": "Riverside Food Bank",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_065",
+    "title": "Follow-up call with Dr. Laila Moreau",
+    "start": "2026-11-20T15:00",
+    "end": "2026-11-20T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-19T15:45",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T17:20"
+  },
+  {
+    "id": "ev_066",
+    "title": "Grocery run",
+    "start": "2026-11-20T15:00",
+    "end": "2026-11-20T16:00",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T15:00"
+  },
+  {
+    "id": "ev_067",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-21T12:30",
+    "end": "2026-11-21T13:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T08:30"
+  },
+  {
+    "id": "ev_068",
+    "title": "Library visit",
+    "start": "2026-11-21T15:30",
+    "end": "2026-11-21T16:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T08:30"
+  },
+  {
+    "id": "ev_069",
+    "title": "Grandkids' school play",
+    "start": "2026-11-21T18:30",
+    "end": "2026-11-21T20:30",
+    "location": "Lincoln Elementary auditorium",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T12:30"
+  },
+  {
+    "id": "ev_070",
+    "title": "Library visit",
+    "start": "2026-11-22T15:30",
+    "end": "2026-11-22T16:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T13:30"
+  },
+  {
+    "id": "ev_071",
+    "title": "Grocery run",
+    "start": "2026-11-22T16:30",
+    "end": "2026-11-22T17:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T09:30"
+  },
+  {
+    "id": "ev_072",
+    "title": "Garden club",
+    "start": "2026-11-23T10:30",
+    "end": "2026-11-23T12:00",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T02:30"
+  },
+  {
+    "id": "ev_073",
+    "title": "Grocery run",
+    "start": "2026-11-23T16:30",
+    "end": "2026-11-23T17:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T08:30"
+  },
+  {
+    "id": "ev_074",
+    "title": "Walking group with Jo",
+    "start": "2026-11-23T17:30",
+    "end": "2026-11-23T18:30",
+    "location": "Lakeside path",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_075",
+    "title": "Morning walk",
+    "start": "2026-11-24T07:30",
+    "end": "2026-11-24T08:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-22T02:30"
+  },
+  {
+    "id": "ev_076",
+    "title": "Water aerobics",
+    "start": "2026-11-24T10:00",
+    "end": "2026-11-24T11:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_077",
+    "title": "Follow-up call with Dr. Laila Moreau",
+    "start": "2026-11-24T15:00",
+    "end": "2026-11-24T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T15:45"
+  },
+  {
+    "id": "ev_078",
+    "title": "Physical therapy with Dr. Moreau",
+    "start": "2026-11-24T15:30",
+    "end": "2026-11-24T16:00",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T16:10",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_079",
+    "title": "Book club",
+    "start": "2026-11-24T16:30",
+    "end": "2026-11-24T17:15",
+    "location": "Public library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_080",
+    "title": "Flight to San Diego (CA 3615)",
+    "start": "2026-11-25T07:45",
+    "end": "2026-11-25T11:45",
+    "location": "AUS airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf GA85V7",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_081",
+    "title": "Walking group with Jo",
+    "start": "2026-11-25T17:30",
+    "end": "2026-11-25T18:30",
+    "location": "Lakeside path",
+    "attendees": [
+      "c03"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T20:05",
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_082",
+    "title": "Water aerobics",
+    "start": "2026-11-26T10:00",
+    "end": "2026-11-26T11:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_083",
+    "title": "Thanksgiving dinner",
+    "start": "2026-11-26T17:00",
+    "end": "2026-11-26T21:00",
+    "location": "San Diego",
+    "attendees": [
+      "c09",
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T20:00"
+  },
+  {
+    "id": "ev_084",
+    "title": "Brunch with David",
+    "start": "2026-11-27T11:00",
+    "end": "2026-11-27T12:30",
+    "location": "San Diego",
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:00"
+  },
+  {
+    "id": "ev_085",
+    "title": "Food bank volunteer shift",
+    "start": "2026-11-27T13:00",
+    "end": "2026-11-27T15:00",
+    "location": "Riverside Food Bank",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-16T10:00",
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_086",
+    "title": "Lunch with Hiro",
+    "start": "2026-11-28T12:30",
+    "end": "2026-11-28T14:00",
+    "location": "San Diego",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:05"
+  },
+  {
+    "id": "ev_087",
+    "title": "Flight back (CA 5078)",
+    "start": "2026-11-29T18:10",
+    "end": "2026-11-29T22:10",
+    "location": "SAN airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf GA85V7",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_088",
+    "title": "Eye exam (follow-up)",
+    "start": "2026-11-30T13:00",
+    "end": "2026-11-30T14:00",
+    "location": "ClearView Optometry",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T14:15"
+  },
+  {
+    "id": "ev_089",
+    "title": "Grocery run",
+    "start": "2026-11-30T14:30",
+    "end": "2026-11-30T15:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-28T13:30"
+  },
+  {
+    "id": "ev_090",
+    "title": "Walking group with Jo",
+    "start": "2026-11-30T17:30",
+    "end": "2026-11-30T18:30",
+    "location": "Lakeside path",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  }
+]

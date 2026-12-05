@@ -1,0 +1,108 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "thread_id",
+    "in_reply_to",
+    "folder",
+    "from",
+    "to",
+    "cc",
+    "timestamp",
+    "subject",
+    "body"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^em_\\d{3}$"
+    },
+    "thread_id": {
+      "type": "string",
+      "pattern": "^th_\\d{3}$"
+    },
+    "in_reply_to": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "folder": {
+      "enum": [
+        "inbox",
+        "sent"
+      ]
+    },
+    "from": {
+      "type": "object",
+      "required": [
+        "name",
+        "address"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "address": {
+          "type": "string",
+          "format": "email"
+        }
+      }
+    },
+    "to": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "address"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "address": {
+            "type": "string",
+            "format": "email"
+          }
+        }
+      }
+    },
+    "cc": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "address"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "address": {
+            "type": "string",
+            "format": "email"
+          }
+        }
+      }
+    },
+    "timestamp": {
+      "type": "string",
+      "pattern": "^2026-(10|11|12)-\\d{2}T\\d{2}:\\d{2}$"
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 1
+    },
+    "body": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

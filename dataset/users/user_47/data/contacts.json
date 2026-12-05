@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Dr. Ethan Moreau",
+    "relation": "physical therapist",
+    "email": "ethan.moreau@motionrehab.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Dr. Laila Moreau",
+    "relation": "cardiologist",
+    "email": "laila.moreau@motionrehab.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Jo Larsen",
+    "relation": "walking buddy",
+    "email": "jo.larsen@mail.example.com",
+    "phone": "+1-555-0124"
+  },
+  {
+    "id": "c04",
+    "name": "Joanna Novak",
+    "relation": "acquaintance",
+    "email": "joanna.novak@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Leila Tanaka",
+    "relation": "book club member",
+    "email": "leila.tanaka@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Victor Yilmaz",
+    "relation": "book club member",
+    "email": "victor.yilmaz@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Morgan Haddad",
+    "relation": "HOA treasurer",
+    "email": "morgan.haddad@hoa.example.org",
+    "phone": "+1-555-0177"
+  },
+  {
+    "id": "c08",
+    "name": "Morgan Shah",
+    "relation": "volunteer coordinator",
+    "email": "morgan.shah@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Hiro Schmidt",
+    "relation": "son",
+    "email": "hiro.schmidt@mail.example.com",
+    "phone": "+1-555-0184"
+  },
+  {
+    "id": "c10",
+    "name": "David Lee",
+    "relation": "partner",
+    "email": "david.lee@mail.example.com",
+    "phone": "+1-555-0167"
+  },
+  {
+    "id": "c11",
+    "name": "Lucas Chen",
+    "relation": "friend",
+    "email": "lucas.chen@mail.example.com",
+    "phone": "+1-555-0167"
+  },
+  {
+    "id": "c12",
+    "name": "ClearView Optometry (front desk)",
+    "relation": "optometrist's office",
+    "email": "appointments@clearviewoptom.example.com",
+    "phone": "+1-555-0195"
+  },
+  {
+    "id": "c13",
+    "name": "Palo Verde Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@paloverdeclini.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Golden Bay Credit Union",
+    "relation": "bank",
+    "email": "alerts@goldenbaycredi.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Omar Tanaka",
+    "relation": "activities director at the senior center",
+    "email": "omar.tanaka@nimbusworks.example.com"
+  }
+]

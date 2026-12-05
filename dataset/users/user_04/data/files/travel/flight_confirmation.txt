@@ -1,0 +1,14 @@
+SUMMIT AIRLINES - E-TICKET RECEIPT
+
+Thank you for booking with Summit Airlines.
+
+Confirmation code: WMHDMR
+Passenger: ETHAN HUGHES
+
+OUTBOUND  SM 1977  Wed Nov 25  SEA 7:45am -> BNA 11:45am
+RETURN    SM 8030  Sun Nov 29  BNA 5:10pm -> SEA 9:10pm
+
+Total paid: $436.35
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

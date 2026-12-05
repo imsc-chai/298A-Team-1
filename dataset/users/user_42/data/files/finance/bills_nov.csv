@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Taylor Nair,HOA,338,paid
+2026-11-09,City Power,electricity,40.96,paid
+2026-11-12,FiberNet,internet,64.31,paid
+2026-11-20,City Water,water,18.55,due 2026-12-05

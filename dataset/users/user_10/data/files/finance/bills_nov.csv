@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Riley Nair,landlord,2028,paid
+2026-11-09,City Power,electricity,106.6,paid
+2026-11-12,FiberNet,internet,71.66,paid
+2026-11-20,City Water,water,47.7,due 2026-12-05

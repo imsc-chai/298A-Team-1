@@ -1,0 +1,4 @@
+Palo Verde Clinic Pharmacy - Prescription Label
+Patient: Tomás Kim   DOB: 1988-02-07
+Rx: Apixaban 5 mg, 1 tablet by mouth daily
+Qty: 30   Refills: 2   Filled: 2026-11-06

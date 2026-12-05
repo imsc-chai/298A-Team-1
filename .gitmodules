@@ -1,0 +1,3 @@
+[submodule "baseline/OpenJarvis"]
+	path = baseline/OpenJarvis
+	url = https://github.com/open-jarvis/OpenJarvis.git

@@ -1,0 +1,44 @@
+{
+  "type": "object",
+  "required": [
+    "user_id",
+    "routines",
+    "preferences",
+    "deletion_events"
+  ],
+  "properties": {
+    "routines": {
+      "type": "array",
+      "minItems": 1
+    },
+    "preferences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "statement",
+          "kind",
+          "rule",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^P\\d+$"
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "deletion_events": {
+      "type": "array"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "PRODUCT DESIGN WORKSHOP\nWednesday, November 18\n10:00 AM - 2:00 PM\nMakers Space, 3rd floor\nLimited to 30 seats\nHands-on | Bring a laptop\nNimbus Works: booth 23",
+    "facts": {
+      "event": "Product Design Workshop",
+      "start": "2026-11-18T10:00",
+      "end": "2026-11-18T14:00",
+      "location": "Makers Space, 3rd floor"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "MARKET SQUARE FOODS\n1727 Oak Ave, Phoenix\nNov 28, 2026  16:50\nReceipt #4272-84   Cashier Lu\nMushrooms  3.09\n1 x Celery  2.22\nButter 1lb  4.68\nCoffee beans  9.02\nSUBTOTAL  19.01\nTOTAL  19.01\nVISA ****3037  19.01\nYou saved today  1.21\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Market Square Foods",
+      "category": "groceries",
+      "total": 19.01
+    }
+  }
+}

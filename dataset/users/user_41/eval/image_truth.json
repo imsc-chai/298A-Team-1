@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "GARDENING WORKSHOP\nWednesday, November 18\n4:00 PM - 7:00 PM\nBotanical gardens classroom\nTools provided\nWinter pruning basics",
+    "facts": {
+      "event": "Gardening Workshop",
+      "start": "2026-11-18T16:00",
+      "end": "2026-11-18T19:00",
+      "location": "Botanical gardens classroom"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "CORNER FRESH\n568 Lake Rd, Phoenix\nSAT 11-28-26  1:16PM\nReceipt #3834-59   Cashier Kai\nFresh sage  2.40\nPie crust 2pk  5.56\nCelery  2.03\n1 x Green beans 1lb  3.36\nSparkling water  5.22\nSUBTOTAL  18.57\nTOTAL  18.57\nVISA ****5270  18.57\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Corner Fresh",
+      "category": "groceries",
+      "total": 18.57
+    }
+  }
+}

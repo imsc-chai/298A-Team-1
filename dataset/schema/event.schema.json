@@ -1,0 +1,80 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "start",
+    "end",
+    "location",
+    "attendees",
+    "status",
+    "status_changed_at",
+    "recurring_series",
+    "notes",
+    "created_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ev_\\d{3}$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "start": {
+      "type": "string",
+      "pattern": "^2026-(10|11|12)-\\d{2}T\\d{2}:\\d{2}$"
+    },
+    "end": {
+      "type": "string",
+      "pattern": "^2026-(10|11|12)-\\d{2}T\\d{2}:\\d{2}$"
+    },
+    "location": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "attendees": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^c\\d{2}$"
+      }
+    },
+    "status": {
+      "enum": [
+        "confirmed",
+        "cancelled"
+      ]
+    },
+    "status_changed_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^2026-(10|11|12)-\\d{2}T\\d{2}:\\d{2}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "recurring_series": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "pattern": "^2026-(10|11|12)-\\d{2}T\\d{2}:\\d{2}$"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Fall Craft Fair\nTuesday, November 17\n4:00 PM - 7:00 PM\nWestfield gym\nLocal makers | kids' corner\nFree entry",
+    "facts": {
+      "event": "Fall Craft Fair",
+      "start": "2026-11-17T16:00",
+      "end": "2026-11-17T19:00",
+      "location": "Westfield gym"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Mile High Market\n837 Main St, San Diego\nTel 555-0131\nSAT 11-28-26  3:13PM\nReceipt #4508-33   Cashier Ben\nPumpkin puree  2.74\nBrussels sprouts  4.35\nYogurt 4pk  5.12\n1 x Mushrooms  3.57\n1 x Sparkling water  5.31\nTOTAL  21.09\nVISA ****4883  21.09\nYou saved today  2.51\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Mile High Market",
+      "category": "groceries",
+      "total": 21.09
+    }
+  }
+}

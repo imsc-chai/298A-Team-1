@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "REGIONAL HIRING EXPO\nWednesday, November 18\n11:00 AM - 3:00 PM\nRiverfront Pavilion\nOn-site interviews\n60+ employers hiring now\nNimbus Works: booth 20",
+    "facts": {
+      "event": "Regional Hiring Expo",
+      "start": "2026-11-18T11:00",
+      "end": "2026-11-18T15:00",
+      "location": "Riverfront Pavilion"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "SUNRISE FOODS\n898 Pine St, Denver\nTel 555-0166\n11/28/2026   3:29 PM\nReceipt #8601-86   Cashier Ben\nPumpkin puree  2.69\nCoffee beans  9.90\nSpinach  2.65\nBananas  2.15\nOrange juice  5.48\nCrackers  3.76\nPasta  2.51\n1 x Stuffing mix  3.71\nSweet potatoes 3lb  4.80\nCranberries  2.79\nSUBTOTAL  40.44\nTOTAL  40.44\nVISA ****8349  40.44\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Sunrise Foods",
+      "category": "groceries",
+      "total": 40.44
+    }
+  }
+}

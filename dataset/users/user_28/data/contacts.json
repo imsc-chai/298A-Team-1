@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Isaac Ortiz",
+    "relation": "manager",
+    "email": "isaac.ortiz@atlaslegalserv.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Kenji Ortiz",
+    "relation": "practice director",
+    "email": "kenji.ortiz@atlaslegalserv.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Pat Mensah",
+    "relation": "swim buddy",
+    "email": "pat.mensah@mail.example.com",
+    "phone": "+1-555-0176"
+  },
+  {
+    "id": "c04",
+    "name": "Patricia Kowalski",
+    "relation": "acquaintance",
+    "email": "patricia.kowalski@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Laila Murphy",
+    "relation": "PTA parent",
+    "email": "laila.murphy@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Hannah Morgan",
+    "relation": "PTA parent",
+    "email": "hannah.morgan@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jamie Reyes",
+    "relation": "landlord",
+    "email": "jamie.reyes@rentals.example.com",
+    "phone": "+1-555-0185"
+  },
+  {
+    "id": "c08",
+    "name": "Jamie Fischer",
+    "relation": "swim school coordinator",
+    "email": "jamie.fischer@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Felix Ivanova",
+    "relation": "parent",
+    "email": "felix.ivanova@mail.example.com",
+    "phone": "+1-555-0150"
+  },
+  {
+    "id": "c10",
+    "name": "Nadia Ivanova",
+    "relation": "sister",
+    "email": "nadia.ivanova@mail.example.com",
+    "phone": "+1-555-0118"
+  },
+  {
+    "id": "c11",
+    "name": "Noah Ortiz",
+    "relation": "friend",
+    "email": "noah.ortiz@mail.example.com",
+    "phone": "+1-555-0173"
+  },
+  {
+    "id": "c12",
+    "name": "Little Steps Pediatrics (front desk)",
+    "relation": "pediatrician's office",
+    "email": "appointments@littlestepsped.example.com",
+    "phone": "+1-555-0137"
+  },
+  {
+    "id": "c13",
+    "name": "Northgate Medical",
+    "relation": "doctor's office",
+    "email": "noreply@northgatemedic.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Keystone Credit Union",
+    "relation": "bank",
+    "email": "alerts@keystonecredit.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Omar Brooks",
+    "relation": "teacher at Westfield Elementary",
+    "email": "omar.brooks@vantagepartner.example.com"
+  }
+]

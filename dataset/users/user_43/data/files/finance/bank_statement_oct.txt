@@ -1,0 +1,10 @@
+Northstar Bank - Monthly Statement
+Statement period: Oct 1 - Oct 31, 2026
+Account holder: Nina Lindqvist
+Checking account number: 4935-2752-8773
+
+Opening balance        $5,291.71
+Deposits               $2,995.00
+Withdrawals/payments   $2,072.85
+
+Largest items: Jordan Murphy $285.00 (Oct 1); utilities $97.59

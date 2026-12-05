@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Regional Hiring Expo\nTuesday, November 17\n11:00 AM - 3:00 PM\nRiverfront Pavilion\n60+ employers hiring now\nOn-site interviews\nVantage Partners: booth 23",
+    "facts": {
+      "event": "Regional Hiring Expo",
+      "start": "2026-11-17T11:00",
+      "end": "2026-11-17T15:00",
+      "location": "Riverfront Pavilion"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Mile High Market\n2855 2nd Ave, Chicago\nSAT 11-28-26  1:35PM\nReceipt #6323-35   Cashier Sam\nPasta  2.73\n1 x Apples 2lb  3.56\nCoffee beans  8.91\n1 x Crackers  2.81\nSUBTOTAL  18.01\nTOTAL  18.01\nVISA ****1873  18.01\nYou saved today  2.47\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Mile High Market",
+      "category": "groceries",
+      "total": 18.01
+    }
+  }
+}

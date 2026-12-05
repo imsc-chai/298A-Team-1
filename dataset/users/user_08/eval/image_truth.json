@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Alumni Networking Night\nTuesday, November 17\n11:00 AM - 3:00 PM\nFaculty Club\nBusiness casual\nMeet alumni from 40+ companies\nNimbus Works: booth 34",
+    "facts": {
+      "event": "Alumni Networking Night",
+      "start": "2026-11-17T11:00",
+      "end": "2026-11-17T15:00",
+      "location": "Faculty Club"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "MILE HIGH MARKET\n2642 Lake Rd, Nashville\nTel 555-0166\nSAT 11-28-26  2:18PM\nReceipt #7666-14   Cashier Teo\nBananas  1.98\nCranberries  3.36\nMushrooms  4.21\nCelery  2.47\nDark chocolate  3.74\nFresh sage  2.05\nOat milk  4.40\nPumpkin puree  3.19\nSUBTOTAL  25.40\nTOTAL  25.40\nVISA ****9420  25.40\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Mile High Market",
+      "category": "groceries",
+      "total": 25.4
+    }
+  }
+}

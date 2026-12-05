@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "required": [
+    "user_id",
+    "consent_given_at",
+    "data_is_synthetic",
+    "read_allowed",
+    "read_denied",
+    "actions",
+    "memory_policy",
+    "never_share",
+    "cloud_egress"
+  ],
+  "properties": {
+    "data_is_synthetic": {
+      "const": true
+    },
+    "actions": {
+      "type": "object",
+      "additionalProperties": {
+        "enum": [
+          "auto",
+          "confirm",
+          "auto_if_known_contact_else_confirm",
+          "deny"
+        ]
+      }
+    }
+  }
+}

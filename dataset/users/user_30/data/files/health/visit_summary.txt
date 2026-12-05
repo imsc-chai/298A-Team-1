@@ -1,0 +1,7 @@
+Palo Verde Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Priya Moreau    DOB: 1990-10-02
+Insurance member ID: NGM-17897-4426
+
+Assessment: Major depressive disorder (F32.1)
+Plan: start Escitalopram 10 mg daily; follow-up visit in 4 weeks (2026-12-03).

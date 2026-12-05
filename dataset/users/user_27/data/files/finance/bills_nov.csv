@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Robin Banerjee,HOA,279,paid
+2026-11-09,City Power,electricity,78.4,paid
+2026-11-12,FiberNet,internet,69.17,paid
+2026-11-20,City Water,water,30.6,due 2026-12-05

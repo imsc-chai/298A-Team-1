@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Owen Kowalski",
+    "relation": "manager",
+    "email": "owen.kowalski@northwindanaly.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Omar Kowalski",
+    "relation": "director (other team)",
+    "email": "omar.kowalski@northwindanaly.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Pat Duarte",
+    "relation": "running partner",
+    "email": "pat.duarte@mail.example.com",
+    "phone": "+1-555-0149"
+  },
+  {
+    "id": "c04",
+    "name": "Patricia Nair",
+    "relation": "acquaintance",
+    "email": "patricia.nair@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Lucas Novak",
+    "relation": "teammate",
+    "email": "lucas.novak@northwindanaly.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Victor Novak",
+    "relation": "teammate",
+    "email": "victor.novak@northwindanaly.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Avery Banerjee",
+    "relation": "HOA treasurer",
+    "email": "avery.banerjee@hoa.example.org",
+    "phone": "+1-555-0149"
+  },
+  {
+    "id": "c08",
+    "name": "Avery Duarte",
+    "relation": "scrum lead",
+    "email": "avery.duarte@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Leila Hughes",
+    "relation": "father",
+    "email": "leila.hughes@mail.example.com",
+    "phone": "+1-555-0141"
+  },
+  {
+    "id": "c10",
+    "name": "Iris Hughes",
+    "relation": "partner",
+    "email": "iris.hughes@mail.example.com",
+    "phone": "+1-555-0175"
+  },
+  {
+    "id": "c11",
+    "name": "Noah Murphy",
+    "relation": "friend",
+    "email": "noah.murphy@mail.example.com",
+    "phone": "+1-555-0150"
+  },
+  {
+    "id": "c12",
+    "name": "Bright Smile Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@brightsmileden.example.com",
+    "phone": "+1-555-0155"
+  },
+  {
+    "id": "c13",
+    "name": "Riverside Family Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@riversidefamil.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Evergreen Federal",
+    "relation": "bank",
+    "email": "alerts@evergreenfeder.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Ben Fischer",
+    "relation": "community lead at Arcadia Group",
+    "email": "ben.fischer@arcadiagroup.example.com"
+  }
+]

@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Robin Walsh,landlord,2432,paid
+2026-11-09,City Power,electricity,81.66,paid
+2026-11-12,FiberNet,internet,66.01,paid
+2026-11-20,City Water,water,45.35,due 2026-12-05

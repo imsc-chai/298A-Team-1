@@ -1,0 +1,14 @@
+CASCADIA AIR - E-TICKET RECEIPT
+
+Thank you for booking with Cascadia Air.
+
+Confirmation code: GA85V7
+Passenger: YUKI SCHMIDT
+
+OUTBOUND  CA 3615  Wed Nov 25  AUS 7:45am -> SAN 11:45am
+RETURN    CA 5078  Sun Nov 29  SAN 6:10pm -> AUS 10:10pm
+
+Total paid: $395.34
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

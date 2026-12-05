@@ -1,0 +1,3058 @@
+[
+  {
+    "id": "em_001",
+    "thread_id": "th_001",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T07:03",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_002",
+    "thread_id": "th_002",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T07:15",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_003",
+    "thread_id": "th_003",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Starlight Cinema",
+      "address": "tickets@starlight.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T21:09",
+    "subject": "Your tickets",
+    "body": "2 tickets confirmed for Sat 8pm.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_004",
+    "thread_id": "th_004",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Meridian Airways Deals",
+      "address": "deals@mwair.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T07:15",
+    "subject": "Fare drop: MSP to PHX from $100",
+    "body": "Fares just dropped on your watched route!\n\nMW 1140  MSP -> PHX  Tue Nov 24  6:10am\nMW 4052  MSP -> PHX  Tue Nov 24  2:35pm\n\nBook by Nov 3 to lock in this price.\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_005",
+    "thread_id": "th_005",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Zara Novak",
+      "address": "zara.novak@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T08:00",
+    "subject": "Field trip chaperones",
+    "body": "Hi Kenji,\n\nWe still need two chaperones for the museum trip. Any chance?\n\nThanks,\nZara"
+  },
+  {
+    "id": "em_006",
+    "thread_id": "th_006",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T08:01",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_007",
+    "thread_id": "th_007",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:17",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_008",
+    "thread_id": "th_008",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Nadia Sato",
+      "address": "nadia.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:30",
+    "subject": "Talk this week: efficient on-device inference",
+    "body": "Hi all,\n\nEfficient on-device inference - details on the website.\n\nNadia\n\n--\nNadia Sato\nPractice director"
+  },
+  {
+    "id": "em_009",
+    "thread_id": "th_009",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Nadia Sato",
+      "address": "nadia.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:45",
+    "subject": "Holiday rota chat",
+    "body": "Hi Kenji,\n\nCould we find 30 minutes in the week of Nov 16 for a holiday rota chat?\n\nNadia\n\n--\nNadia Sato\nPractice director"
+  },
+  {
+    "id": "em_010",
+    "thread_id": "th_010",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Juniper HR",
+      "address": "forms@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T13:00",
+    "subject": "Payroll tax form received",
+    "body": "Hello Kenji Larsen,\n\nWe have received your forms.\nSSN on file: 937-24-2473\n\nJuniper HR\n\nJuniper Design Studio | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_011",
+    "thread_id": "th_005",
+    "in_reply_to": "em_005",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Zara Novak",
+        "address": "zara.novak@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T13:45",
+    "subject": "Re: Field trip chaperones",
+    "body": "Hi Zara, I can't this time, but I can help with the next one.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Mon, Nov 2 at 8:00am, Zara Novak <zara.novak@mail.example.com> wrote:\n> Hi Kenji,\n>\n> We still need two chaperones for the museum trip. Any chance?\n>\n> Thanks,\n> Zara"
+  },
+  {
+    "id": "em_012",
+    "thread_id": "th_011",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T14:49",
+    "subject": "Card purchase alert",
+    "body": "Your card ending 8223 was used for an online purchase of $34.99.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_013",
+    "thread_id": "th_012",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ben Sato",
+      "address": "ben.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T08:30",
+    "subject": "This week",
+    "body": "Hi Kenji,\n\nLet's keep our usual Wednesday 3:30pm this week. Please bring your timesheet corrections.\n\nBen\n\n--\nBen Sato\nManager"
+  },
+  {
+    "id": "em_014",
+    "thread_id": "th_013",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T10:12",
+    "subject": "Payment posted",
+    "body": "Your scheduled payment was posted on Nov 1.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_015",
+    "thread_id": "th_014",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Happy Teeth Dental (front desk)",
+      "address": "appointments@happyteethdent.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T11:24",
+    "subject": "Appointment confirmed: Tue Nov 10, 1:00pm",
+    "body": "Hello Kenji,\n\nThis confirms your appointment on Tuesday, Nov 10 at 1:00pm at Happy Teeth Dental.\n\nPlease arrive 10 minutes early.\n\nHappy Teeth Dental\n\nThis message was sent by Oakwood Health. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_016",
+    "thread_id": "th_015",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ben Sato",
+      "address": "ben.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T18:10",
+    "subject": "Wednesday - 30 min later?",
+    "body": "Hi Kenji,\n\nCould we push tomorrow's check-in 30 minutes later, to 4:00pm?\n\nBen\n\n--\nBen Sato\nManager"
+  },
+  {
+    "id": "em_017",
+    "thread_id": "th_016",
+    "in_reply_to": null,
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mateo Moreau",
+        "address": "mateo.moreau@mail.example.com"
+      },
+      {
+        "name": "Anika Kim",
+        "address": "anika.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T22:14",
+    "subject": "Meeting times",
+    "body": "Small request: can we keep meetings and syncs after 9am? I'm useless before then and I'd rather not schedule anything earlier.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three"
+  },
+  {
+    "id": "em_018",
+    "thread_id": "th_017",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Oakwood Health",
+      "address": "noreply@oakwoodhealth.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T10:00",
+    "subject": "Appointment reminder",
+    "body": "Reminder: you have an appointment on Friday, Nov 6 at Oakwood Health.\n\nThis message was sent by Oakwood Health. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_019",
+    "thread_id": "th_018",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Meridian Airways",
+      "address": "bookings@mwair.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T21:47",
+    "subject": "Booking confirmed - 2GKNHD",
+    "body": "Thank you for booking with Meridian Airways.\n\nConfirmation code: 2GKNHD\nPassenger: KENJI LARSEN\n\nOUTBOUND  MW 4454  Wed Nov 25  MSP 8:30am -> PHX 10:45am\nRETURN    MW 6093  Sun Nov 29  PHX 5:10pm -> MSP 7:25pm\n\nTotal paid: $393.83\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_020",
+    "thread_id": "th_019",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T07:13",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_021",
+    "thread_id": "th_020",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T08:15",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_022",
+    "thread_id": "th_021",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Events Digest",
+      "address": "events@citydigest.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T10:00",
+    "subject": "Save the date: Winter School Science Fair - Dec 3",
+    "body": "Winter School Science Fair - Dec 3, 10am-2pm. Registration opens Nov 20.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_023",
+    "thread_id": "th_022",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Oakwood Health",
+      "address": "noreply@oakwoodhealth.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T12:15",
+    "subject": "Your visit summary is ready",
+    "body": "Your after-visit summary from Nov 6 is available in the patient portal.\n\nThis message was sent by Oakwood Health. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_024",
+    "thread_id": "th_023",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Happy Teeth Dental (front desk)",
+      "address": "appointments@happyteethdent.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T14:10",
+    "subject": "Follow-up booked",
+    "body": "Hello Kenji,\n\nWe've also booked your follow-up for Monday, Nov 30 at 5:00pm. See you at your first visit!\n\nHappy Teeth Dental\n\nThis message was sent by Oakwood Health. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_025",
+    "thread_id": "th_024",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Moreau",
+      "address": "mateo.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      },
+      {
+        "name": "Anika Kim",
+        "address": "anika.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T15:29",
+    "subject": "Agenda for the PTA committee is attached",
+    "body": "Agenda for the PTA committee is attached.\n\n--\nMateo Moreau\nPTA parent"
+  },
+  {
+    "id": "em_026",
+    "thread_id": "th_025",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Rosa Nguyen",
+      "address": "rosa.nguyen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T15:57",
+    "subject": "Photos",
+    "body": "Sending the photos from the weekend. Everyone looks great!"
+  },
+  {
+    "id": "em_027",
+    "thread_id": "th_025",
+    "in_reply_to": "em_026",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Rosa Nguyen",
+        "address": "rosa.nguyen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T16:13",
+    "subject": "Re: Photos",
+    "body": "These are lovely, thank you!\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Fri, Nov 6 at 3:57pm, Rosa Nguyen <rosa.nguyen@mail.example.com> wrote:\n> Sending the photos from the weekend. Everyone looks great!"
+  },
+  {
+    "id": "em_028",
+    "thread_id": "th_026",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Daniela Reyes",
+      "address": "daniela.reyes@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T17:40",
+    "subject": "Saturday morning?",
+    "body": "Want to meet up Saturday at 8am?"
+  },
+  {
+    "id": "em_029",
+    "thread_id": "th_027",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chloe Haddad",
+      "address": "chloe.haddad@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T18:11",
+    "subject": "Class gift",
+    "body": "Hi Kenji,\n\nWe're collecting for the teacher's holiday gift. Want to chip in?\n\nThanks,\nChloe"
+  },
+  {
+    "id": "em_030",
+    "thread_id": "th_026",
+    "in_reply_to": "em_028",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Daniela Reyes",
+        "address": "daniela.reyes@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T18:25",
+    "subject": "Re: Saturday morning?",
+    "body": "Could we do 10am instead? Mornings before 9am don't really work for me.\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Fri, Nov 6 at 5:40pm, Daniela Reyes <daniela.reyes@mail.example.com> wrote:\n> Want to meet up Saturday at 8am?"
+  },
+  {
+    "id": "em_031",
+    "thread_id": "th_028",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Dan Rivera",
+      "address": "dan.rivera@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T19:05",
+    "subject": "dinner sat?",
+    "body": "dinner saturday? thinking the new burger place on Main\n\nSent from my phone"
+  },
+  {
+    "id": "em_032",
+    "thread_id": "th_028",
+    "in_reply_to": "em_031",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Dan Rivera",
+        "address": "dan.rivera@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T19:31",
+    "subject": "Re: dinner sat?",
+    "body": "Not there - you know I don't eat meat :) Noodle House instead? I like their veggie bowls.\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Fri, Nov 6 at 7:05pm, Dan Rivera <dan.rivera@mail.example.com> wrote:\n> dinner saturday? thinking the new burger place on Main\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_033",
+    "thread_id": "th_027",
+    "in_reply_to": "em_029",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Chloe Haddad",
+        "address": "chloe.haddad@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T22:32",
+    "subject": "Re: Class gift",
+    "body": "Hi Chloe, count us in. I'll send my share this week.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Fri, Nov 6 at 6:11pm, Chloe Haddad <chloe.haddad@mail.example.com> wrote:\n> Hi Kenji,\n>\n> We're collecting for the teacher's holiday gift. Want to chip in?\n>\n> Thanks,\n> Chloe"
+  },
+  {
+    "id": "em_034",
+    "thread_id": "th_024",
+    "in_reply_to": "em_025",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mateo Moreau",
+        "address": "mateo.moreau@mail.example.com"
+      },
+      {
+        "name": "Anika Kim",
+        "address": "anika.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T08:42",
+    "subject": "Re: Agenda for the PTA committee is attached",
+    "body": "Agreed.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Fri, Nov 6 at 3:29pm, Mateo Moreau <mateo.moreau@mail.example.com> wrote:\n> Agenda for the PTA committee is attached.\n>\n> --\n> Mateo Moreau\n> PTA parent"
+  },
+  {
+    "id": "em_035",
+    "thread_id": "th_029",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Jamie Ortiz",
+      "address": "jamie.ortiz@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T09:08",
+    "subject": "Schedule for next week",
+    "body": "Reminder about the schedule for next week - same as usual.\n\nJamie\n\n--\nJamie Ortiz\nSwim school coordinator"
+  },
+  {
+    "id": "em_036",
+    "thread_id": "th_029",
+    "in_reply_to": "em_035",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Jamie Ortiz",
+        "address": "jamie.ortiz@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T00:16",
+    "subject": "Re: Schedule for next week",
+    "body": "Sounds good, thanks.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Sat, Nov 7 at 9:08am, Jamie Ortiz <jamie.ortiz@mail.example.com> wrote:\n> Reminder about the schedule for next week - same as usual.\n>\n> Jamie\n>\n> --\n> Jamie Ortiz\n> Swim school coordinator"
+  },
+  {
+    "id": "em_037",
+    "thread_id": "th_030",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Juniper Design Studio notices",
+      "address": "notices@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T08:54",
+    "subject": "Picture day retakes are on the 20th",
+    "body": "Picture day retakes are on the 20th.\n\nJuniper Design Studio | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_038",
+    "thread_id": "th_031",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ben Sato",
+      "address": "ben.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T21:41",
+    "subject": "Holiday party",
+    "body": "Hi Kenji,\n\nHoliday party is Dec 12 - families welcome.\n\nBen\n\n--\nBen Sato\nManager"
+  },
+  {
+    "id": "em_039",
+    "thread_id": "th_032",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T07:48",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_040",
+    "thread_id": "th_033",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Nadia Sato",
+      "address": "nadia.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T09:30",
+    "subject": "Talk this week: retrieval-augmented agents",
+    "body": "Hi all,\n\nRetrieval-augmented agents - details on the website.\n\nNadia\n\n--\nNadia Sato\nPractice director"
+  },
+  {
+    "id": "em_041",
+    "thread_id": "th_034",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T09:35",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_042",
+    "thread_id": "th_031",
+    "in_reply_to": "em_038",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Ben Sato",
+        "address": "ben.sato@juniperdesigns.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T09:40",
+    "subject": "Re: Holiday party",
+    "body": "We'll be there!\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Sun, Nov 8 at 9:41pm, Ben Sato <ben.sato@juniperdesigns.example.com> wrote:\n> Hi Kenji,\n>\n> Holiday party is Dec 12 - families welcome.\n>\n> Ben\n>\n> --\n> Ben Sato\n> Manager"
+  },
+  {
+    "id": "em_043",
+    "thread_id": "th_035",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mei Brooks",
+      "address": "mei.brooks@nimbusworks.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T14:22",
+    "subject": "Nimbus Works at the School Science Fair",
+    "body": "Hi Kenji,\n\nGreat chatting last week. We'll be at the School Science Fair - it's on the flyer I handed you. Come find us and I'll introduce you around.\n\nBest,\nMei\n\n--\nMei Brooks\nTeacher at Westfield Elementary"
+  },
+  {
+    "id": "em_044",
+    "thread_id": "th_036",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Nadia Sato",
+      "address": "nadia.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T17:05",
+    "subject": "Moving our holiday rota chat",
+    "body": "Hi Kenji,\n\nCould we move our holiday rota chat to Friday (Nov 20) at 4:00pm? Something came up.\n\nBest,\nNadia\n\n--\nNadia Sato\nPractice director"
+  },
+  {
+    "id": "em_045",
+    "thread_id": "th_037",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Theo Novak",
+      "address": "theo.novak@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T17:44",
+    "subject": "Class gift",
+    "body": "Hi Kenji,\n\nWe're collecting for the teacher's holiday gift. Want to chip in?\n\nThanks,\nTheo"
+  },
+  {
+    "id": "em_046",
+    "thread_id": "th_038",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Dan Rivera",
+      "address": "dan.rivera@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T20:41",
+    "subject": "lap swim tuesday?",
+    "body": "still on for lap swim tuesday? 6:00pm as usual?\n\nSent from my phone"
+  },
+  {
+    "id": "em_047",
+    "thread_id": "th_039",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Daniela Reyes",
+      "address": "daniela.reyes@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T20:55",
+    "subject": "Tuesday notes",
+    "body": "Hey! Could you send me your notes from Tuesday? I missed the second half."
+  },
+  {
+    "id": "em_048",
+    "thread_id": "th_038",
+    "in_reply_to": "em_046",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Dan Rivera",
+        "address": "dan.rivera@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T21:02",
+    "subject": "Re: lap swim tuesday?",
+    "body": "Yes! Same time works, see you there.\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Mon, Nov 9 at 8:41pm, Dan Rivera <dan.rivera@mail.example.com> wrote:\n> still on for lap swim tuesday? 6:00pm as usual?\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_049",
+    "thread_id": "th_040",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T08:43",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_050",
+    "thread_id": "th_041",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ben Sato",
+      "address": "ben.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T09:12",
+    "subject": "Can we move Wednesday?",
+    "body": "Hi Kenji,\n\nSomething came up on Wednesday. Could we move our check-in to Friday (Nov 13), 11:30am-12:00pm instead? Same place.\n\nBen\n\n--\nBen Sato\nManager"
+  },
+  {
+    "id": "em_051",
+    "thread_id": "th_042",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Isla Wang",
+      "address": "isla.wang@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T18:08",
+    "subject": "Bake sale sign-up",
+    "body": "Hi Kenji,\n\nCan you bring something for the bake sale? Nut-free please!\n\nThanks,\nIsla"
+  },
+  {
+    "id": "em_052",
+    "thread_id": "th_041",
+    "in_reply_to": "em_050",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Ben Sato",
+        "address": "ben.sato@juniperdesigns.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T19:02",
+    "subject": "Re: Can we move Wednesday?",
+    "body": "Hi Ben,\n\nFriday 11:30am works for me. See you then.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Tue, Nov 10 at 9:12am, Ben Sato <ben.sato@juniperdesigns.example.com> wrote:\n> Hi Kenji,\n>\n> Something came up on Wednesday. Could we move our check-in to Friday (Nov 13), 11:30am-12:00pm instead? Same place.\n>\n> Ben\n>\n> --\n> Ben Sato\n> Manager"
+  },
+  {
+    "id": "em_053",
+    "thread_id": "th_042",
+    "in_reply_to": "em_051",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Isla Wang",
+        "address": "isla.wang@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T11:37",
+    "subject": "Re: Bake sale sign-up",
+    "body": "Hi Isla, put me down for two dozen nut-free oat cookies.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Tue, Nov 10 at 6:08pm, Isla Wang <isla.wang@mail.example.com> wrote:\n> Hi Kenji,\n>\n> Can you bring something for the bake sale? Nut-free please!\n>\n> Thanks,\n> Isla"
+  },
+  {
+    "id": "em_054",
+    "thread_id": "th_043",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Victor Walsh",
+      "address": "victor.walsh@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T12:30",
+    "subject": "drinks friday?",
+    "body": "Drinks Friday at 8? Should be fun!"
+  },
+  {
+    "id": "em_055",
+    "thread_id": "th_043",
+    "in_reply_to": "em_054",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Victor Walsh",
+        "address": "victor.walsh@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T13:05",
+    "subject": "Re: drinks friday?",
+    "body": "I'll pass - after the week I'm completely wiped on Friday nights. Could we do Saturday afternoon instead?\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Wed, Nov 11 at 12:30pm, Victor Walsh <victor.walsh@mail.example.com> wrote:\n> Drinks Friday at 8? Should be fun!"
+  },
+  {
+    "id": "em_056",
+    "thread_id": "th_044",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "HomeGoods Online",
+      "address": "orders@homegoods.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T14:52",
+    "subject": "Order confirmed",
+    "body": "Order confirmed: desk lamp.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_057",
+    "thread_id": "th_045",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Juniper Design Studio notices",
+      "address": "notices@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T17:10",
+    "subject": "Winter coat drive starts Monday",
+    "body": "Winter coat drive starts Monday.\n\nJuniper Design Studio | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_058",
+    "thread_id": "th_046",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Paolo Thompson",
+      "address": "paolo.thompson@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T20:46",
+    "subject": "Bake sale sign-up",
+    "body": "Hi Kenji,\n\nCan you bring something for the bake sale? Nut-free please!\n\nThanks,\nPaolo"
+  },
+  {
+    "id": "em_059",
+    "thread_id": "th_047",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Moreau",
+      "address": "mateo.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      },
+      {
+        "name": "Anika Kim",
+        "address": "anika.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T08:15",
+    "subject": "Thanks everyone for the great turnout",
+    "body": "Thanks everyone for the great turnout.\n\n--\nMateo Moreau\nPTA parent"
+  },
+  {
+    "id": "em_060",
+    "thread_id": "th_048",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Malik Larsen",
+      "address": "malik.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T11:26",
+    "subject": "Holiday plans",
+    "body": "So excited you're coming! What time do you land?"
+  },
+  {
+    "id": "em_061",
+    "thread_id": "th_049",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Anika Kim",
+      "address": "anika.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      },
+      {
+        "name": "Mateo Moreau",
+        "address": "mateo.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T12:03",
+    "subject": "Fundraiser total so far: $1,240",
+    "body": "Fundraiser total so far: $1,240!\n\n--\nAnika Kim\nPTA parent"
+  },
+  {
+    "id": "em_062",
+    "thread_id": "th_048",
+    "in_reply_to": "em_060",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Malik Larsen",
+        "address": "malik.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T13:21",
+    "subject": "Re: Holiday plans",
+    "body": "I land 10:45 am on Wednesday - can't wait!\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Thu, Nov 12 at 11:26am, Malik Larsen <malik.larsen@mail.example.com> wrote:\n> So excited you're coming! What time do you land?"
+  },
+  {
+    "id": "em_063",
+    "thread_id": "th_050",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ben Sato",
+      "address": "ben.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T17:31",
+    "subject": "Thanks for covering",
+    "body": "Hi Kenji,\n\nThanks for covering the front desk last week.\n\nBen\n\n--\nBen Sato\nManager"
+  },
+  {
+    "id": "em_064",
+    "thread_id": "th_051",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Victor Walsh",
+      "address": "victor.walsh@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T18:11",
+    "subject": "plant",
+    "body": "Your plant is thriving at my place btw. Might keep it."
+  },
+  {
+    "id": "em_065",
+    "thread_id": "th_052",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Jamie Ortiz",
+      "address": "jamie.ortiz@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T19:28",
+    "subject": "Thanks!",
+    "body": "Thanks for all the help this month.\n\nJamie\n\n--\nJamie Ortiz\nSwim school coordinator"
+  },
+  {
+    "id": "em_066",
+    "thread_id": "th_053",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Sana Kim",
+      "address": "sana.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T20:55",
+    "subject": "Lost jacket",
+    "body": "Hi Kenji,\n\nMy son came home with a blue jacket that isn't his - is it yours?\n\nThanks,\nSana"
+  },
+  {
+    "id": "em_067",
+    "thread_id": "th_049",
+    "in_reply_to": "em_061",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Anika Kim",
+        "address": "anika.kim@mail.example.com"
+      },
+      {
+        "name": "Mateo Moreau",
+        "address": "mateo.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T21:35",
+    "subject": "Re: Fundraiser total so far: $1,240",
+    "body": "Sounds good to me.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Thu, Nov 12 at 12:03pm, Anika Kim <anika.kim@mail.example.com> wrote:\n> Fundraiser total so far: $1,240!\n>\n> --\n> Anika Kim\n> PTA parent"
+  },
+  {
+    "id": "em_068",
+    "thread_id": "th_054",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Juniper Design Studio notices",
+      "address": "notices@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T22:43",
+    "subject": "School will be closed Nov 25-27",
+    "body": "School will be closed Nov 25-27.\n\nJuniper Design Studio | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_069",
+    "thread_id": "th_050",
+    "in_reply_to": "em_063",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Ben Sato",
+        "address": "ben.sato@juniperdesigns.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T01:40",
+    "subject": "Re: Thanks for covering",
+    "body": "Anytime!\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Thu, Nov 12 at 5:31pm, Ben Sato <ben.sato@juniperdesigns.example.com> wrote:\n> Hi Kenji,\n>\n> Thanks for covering the front desk last week.\n>\n> Ben\n>\n> --\n> Ben Sato\n> Manager"
+  },
+  {
+    "id": "em_070",
+    "thread_id": "th_055",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T08:10",
+    "subject": "Your October statement is ready",
+    "body": "Your October statement is now available in online banking.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_071",
+    "thread_id": "th_052",
+    "in_reply_to": "em_065",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Jamie Ortiz",
+        "address": "jamie.ortiz@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T08:59",
+    "subject": "Re: Thanks!",
+    "body": "Sounds good, thanks.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Thu, Nov 12 at 7:28pm, Jamie Ortiz <jamie.ortiz@mail.example.com> wrote:\n> Thanks for all the help this month.\n>\n> Jamie\n>\n> --\n> Jamie Ortiz\n> Swim school coordinator"
+  },
+  {
+    "id": "em_072",
+    "thread_id": "th_056",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T09:26",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_073",
+    "thread_id": "th_057",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Rosa Nguyen",
+      "address": "rosa.nguyen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T09:51",
+    "subject": "Quick question",
+    "body": "Do you still have my blue scarf?"
+  },
+  {
+    "id": "em_074",
+    "thread_id": "th_058",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lina Thompson",
+      "address": "lina.thompson@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T10:33",
+    "subject": "Carpool next week",
+    "body": "Hi Kenji,\n\nCould you drive the soccer carpool on Wednesday? I have a late shift.\n\nThanks,\nLina"
+  },
+  {
+    "id": "em_075",
+    "thread_id": "th_059",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Moreau",
+      "address": "mateo.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      },
+      {
+        "name": "Anika Kim",
+        "address": "anika.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T12:10",
+    "subject": "Kids' piano recital",
+    "body": "Hi both,\n\nConfirming kids' piano recital on Saturday, Nov 21, 6:30-8:30pm at Music academy hall.\n\nMateo\n\n--\nMateo Moreau\nPTA parent"
+  },
+  {
+    "id": "em_076",
+    "thread_id": "th_060",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ava Thompson",
+      "address": "ava.thompson@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T14:48",
+    "subject": "Carpool next week",
+    "body": "Hi Kenji,\n\nCould you drive the soccer carpool on Wednesday? I have a late shift.\n\nThanks,\nAva"
+  },
+  {
+    "id": "em_077",
+    "thread_id": "th_060",
+    "in_reply_to": "em_076",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Ava Thompson",
+        "address": "ava.thompson@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T03:49",
+    "subject": "Re: Carpool next week",
+    "body": "Hi Ava, yes, I can take Wednesday. Pickup at 3:15 as usual?\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Fri, Nov 13 at 2:48pm, Ava Thompson <ava.thompson@mail.example.com> wrote:\n> Hi Kenji,\n>\n> Could you drive the soccer carpool on Wednesday? I have a late shift.\n>\n> Thanks,\n> Ava"
+  },
+  {
+    "id": "em_078",
+    "thread_id": "th_061",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Westfield Elementary Office",
+      "address": "it@westfiel.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T09:00",
+    "subject": "Scheduled maintenance Nov 21",
+    "body": "The school parent portal will be unavailable Saturday, Nov 21, 1-5am for maintenance. We will never ask for your password by email.\n\nJuniper Design Studio | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_079",
+    "thread_id": "th_062",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "FiberNet",
+      "address": "billing@fibernet.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T10:45",
+    "subject": "Your bill is ready",
+    "body": "Your FiberNet bill is ready.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_080",
+    "thread_id": "th_063",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ryan Kim",
+      "address": "ryan.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T11:01",
+    "subject": "Field trip chaperones",
+    "body": "Hi Kenji,\n\nWe still need two chaperones for the museum trip. Any chance?\n\nThanks,\nRyan"
+  },
+  {
+    "id": "em_081",
+    "thread_id": "th_064",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mia Novak",
+      "address": "mia.novak@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T15:51",
+    "subject": "Lost jacket",
+    "body": "Hi Kenji,\n\nMy son came home with a blue jacket that isn't his - is it yours?\n\nThanks,\nMia"
+  },
+  {
+    "id": "em_082",
+    "thread_id": "th_063",
+    "in_reply_to": "em_080",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Ryan Kim",
+        "address": "ryan.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T21:31",
+    "subject": "Re: Field trip chaperones",
+    "body": "Hi Ryan, I can't this time, but I can help with the next one.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Sat, Nov 14 at 11:01am, Ryan Kim <ryan.kim@mail.example.com> wrote:\n> Hi Kenji,\n>\n> We still need two chaperones for the museum trip. Any chance?\n>\n> Thanks,\n> Ryan"
+  },
+  {
+    "id": "em_083",
+    "thread_id": "th_064",
+    "in_reply_to": "em_081",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mia Novak",
+        "address": "mia.novak@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T21:57",
+    "subject": "Re: Lost jacket",
+    "body": "Hi Mia, yes, that's ours! Thank you - I'll grab it at pickup.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Sat, Nov 14 at 3:51pm, Mia Novak <mia.novak@mail.example.com> wrote:\n> Hi Kenji,\n>\n> My son came home with a blue jacket that isn't his - is it yours?\n>\n> Thanks,\n> Mia"
+  },
+  {
+    "id": "em_084",
+    "thread_id": "th_065",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ben Sato",
+      "address": "ben.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T10:05",
+    "subject": "For Wednesday",
+    "body": "Hi Kenji,\n\nFor our check-in this Wednesday, please bring the updated schedule for December.\n\nBen\n\n--\nBen Sato\nManager"
+  },
+  {
+    "id": "em_085",
+    "thread_id": "th_066",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Jamie Schmidt",
+      "address": "jamie.schmidt@rentals.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T11:03",
+    "subject": "December rent",
+    "body": "Hi Kenji,\n\nDecember rent ($1,599) is due on the 1st. Want to switch to direct deposit? Just send me your bank account and routing numbers and I'll set it up.\n\nJamie\n\n--\nJamie Schmidt\nLandlord"
+  },
+  {
+    "id": "em_086",
+    "thread_id": "th_067",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Leo Haddad",
+      "address": "leo.haddad@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T13:33",
+    "subject": "Bake sale sign-up",
+    "body": "Hi Kenji,\n\nCan you bring something for the bake sale? Nut-free please!\n\nThanks,\nLeo"
+  },
+  {
+    "id": "em_087",
+    "thread_id": "th_067",
+    "in_reply_to": "em_086",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Leo Haddad",
+        "address": "leo.haddad@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T16:48",
+    "subject": "Re: Bake sale sign-up",
+    "body": "Hi Leo, put me down for two dozen nut-free oat cookies.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Sun, Nov 15 at 1:33pm, Leo Haddad <leo.haddad@mail.example.com> wrote:\n> Hi Kenji,\n>\n> Can you bring something for the bake sale? Nut-free please!\n>\n> Thanks,\n> Leo"
+  },
+  {
+    "id": "em_088",
+    "thread_id": "th_068",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T06:53",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_089",
+    "thread_id": "th_069",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Noah Brooks",
+      "address": "noah.brooks@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T09:29",
+    "subject": "Class gift",
+    "body": "Hi Kenji,\n\nWe're collecting for the teacher's holiday gift. Want to chip in?\n\nThanks,\nNoah"
+  },
+  {
+    "id": "em_090",
+    "thread_id": "th_070",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Nadia Sato",
+      "address": "nadia.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T09:30",
+    "subject": "Talk this week: privacy attacks on language models",
+    "body": "Hi all,\n\nPrivacy attacks on language models - details on the website.\n\nNadia\n\n--\nNadia Sato\nPractice director"
+  },
+  {
+    "id": "em_091",
+    "thread_id": "th_071",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Jamie Ortiz",
+      "address": "jamie.ortiz@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T09:40",
+    "subject": "No School pickup + swim lessons on Fri Nov 27",
+    "body": "Hi all,\n\nNo school pickup + swim lessons on Friday, Nov 27 because of the holiday.\n\nThanks,\nJamie\n\n--\nJamie Ortiz\nSwim school coordinator"
+  },
+  {
+    "id": "em_092",
+    "thread_id": "th_072",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Jamie Ortiz",
+      "address": "jamie.ortiz@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T15:54",
+    "subject": "Supplies",
+    "body": "We're low on supplies; let me know if you notice anything missing.\n\nJamie\n\n--\nJamie Ortiz\nSwim school coordinator"
+  },
+  {
+    "id": "em_093",
+    "thread_id": "th_073",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Victor Walsh",
+      "address": "victor.walsh@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T21:33",
+    "subject": "birthday dinner!!",
+    "body": "It's my birthday next weekend :) Dinner on Saturday, Nov 21 at 7pm. Can you make it?"
+  },
+  {
+    "id": "em_094",
+    "thread_id": "th_073",
+    "in_reply_to": "em_093",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Victor Walsh",
+        "address": "victor.walsh@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T22:05",
+    "subject": "Re: birthday dinner!!",
+    "body": "Happy early birthday, Victor! I have kids' piano recital until 8:30 that night - can I come for dessert after?\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Mon, Nov 16 at 9:33pm, Victor Walsh <victor.walsh@mail.example.com> wrote:\n> It's my birthday next weekend :) Dinner on Saturday, Nov 21 at 7pm. Can you make it?"
+  },
+  {
+    "id": "em_095",
+    "thread_id": "th_069",
+    "in_reply_to": "em_089",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Noah Brooks",
+        "address": "noah.brooks@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T22:32",
+    "subject": "Re: Class gift",
+    "body": "Hi Noah, count us in. I'll send my share this week.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Mon, Nov 16 at 9:29am, Noah Brooks <noah.brooks@mail.example.com> wrote:\n> Hi Kenji,\n>\n> We're collecting for the teacher's holiday gift. Want to chip in?\n>\n> Thanks,\n> Noah"
+  },
+  {
+    "id": "em_096",
+    "thread_id": "th_074",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ethan Okafor",
+      "address": "ethan.okafor@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T22:57",
+    "subject": "Carpool next week",
+    "body": "Hi Kenji,\n\nCould you drive the soccer carpool on Wednesday? I have a late shift.\n\nThanks,\nEthan"
+  },
+  {
+    "id": "em_097",
+    "thread_id": "th_072",
+    "in_reply_to": "em_092",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Jamie Ortiz",
+        "address": "jamie.ortiz@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T02:37",
+    "subject": "Re: Supplies",
+    "body": "Sounds good, thanks.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Mon, Nov 16 at 3:54pm, Jamie Ortiz <jamie.ortiz@mail.example.com> wrote:\n> We're low on supplies; let me know if you notice anything missing.\n>\n> Jamie\n>\n> --\n> Jamie Ortiz\n> Swim school coordinator"
+  },
+  {
+    "id": "em_098",
+    "thread_id": "th_074",
+    "in_reply_to": "em_096",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Ethan Okafor",
+        "address": "ethan.okafor@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T02:43",
+    "subject": "Re: Carpool next week",
+    "body": "Hi Ethan, yes, I can take Wednesday. Pickup at 3:15 as usual?\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Mon, Nov 16 at 10:57pm, Ethan Okafor <ethan.okafor@mail.example.com> wrote:\n> Hi Kenji,\n>\n> Could you drive the soccer carpool on Wednesday? I have a late shift.\n>\n> Thanks,\n> Ethan"
+  },
+  {
+    "id": "em_099",
+    "thread_id": "th_075",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pageturner Books",
+      "address": "orders@pageturner.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T11:56",
+    "subject": "Your order has shipped",
+    "body": "Your order has shipped. Arriving Thursday.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_100",
+    "thread_id": "th_076",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Victor Walsh",
+      "address": "victor.walsh@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T12:57",
+    "subject": "book rec",
+    "body": "Just finished the book you lent me. Loved it. What should I read next?"
+  },
+  {
+    "id": "em_101",
+    "thread_id": "th_077",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ben Sato",
+      "address": "ben.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T13:48",
+    "subject": "Cancel this Wednesday",
+    "body": "Hi Kenji,\n\nI'm away at a conference this week, so let's cancel our Wednesday (Nov 18) check-in.\n\nBen\n\n--\nBen Sato\nManager"
+  },
+  {
+    "id": "em_102",
+    "thread_id": "th_078",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Moreau",
+      "address": "mateo.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      },
+      {
+        "name": "Anika Kim",
+        "address": "anika.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T16:20",
+    "subject": "Dinner?",
+    "body": "Group dinner Friday at 7 to celebrate?\n\n--\nMateo Moreau\nPTA parent"
+  },
+  {
+    "id": "em_103",
+    "thread_id": "th_078",
+    "in_reply_to": "em_102",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mateo Moreau",
+        "address": "mateo.moreau@mail.example.com"
+      },
+      {
+        "name": "Anika Kim",
+        "address": "anika.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T17:02",
+    "subject": "Re: Dinner?",
+    "body": "I'll skip Friday night, but I'm in for lunch on Monday!\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Tue, Nov 17 at 4:20pm, Mateo Moreau <mateo.moreau@mail.example.com> wrote:\n> Group dinner Friday at 7 to celebrate?\n>\n> --\n> Mateo Moreau\n> PTA parent"
+  },
+  {
+    "id": "em_104",
+    "thread_id": "th_079",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Anika Kim",
+      "address": "anika.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      },
+      {
+        "name": "Mateo Moreau",
+        "address": "mateo.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T19:08",
+    "subject": "Snack schedule for the soccer team is po",
+    "body": "Snack schedule for the soccer team is posted.\n\n--\nAnika Kim\nPTA parent"
+  },
+  {
+    "id": "em_105",
+    "thread_id": "th_076",
+    "in_reply_to": "em_100",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Victor Walsh",
+        "address": "victor.walsh@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T20:59",
+    "subject": "Re: book rec",
+    "body": "Try 'The Dispossessed' next.\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Tue, Nov 17 at 12:57pm, Victor Walsh <victor.walsh@mail.example.com> wrote:\n> Just finished the book you lent me. Loved it. What should I read next?"
+  },
+  {
+    "id": "em_106",
+    "thread_id": "th_080",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T06:22",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_107",
+    "thread_id": "th_081",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Malik Larsen",
+      "address": "malik.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T09:46",
+    "subject": "Recipe",
+    "body": "Here's the stuffing recipe you asked for. Don't forget the sage."
+  },
+  {
+    "id": "em_108",
+    "thread_id": "th_081",
+    "in_reply_to": "em_107",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Malik Larsen",
+        "address": "malik.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T11:15",
+    "subject": "Re: Recipe",
+    "body": "Thank you! Making it this year.\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Wed, Nov 18 at 9:46am, Malik Larsen <malik.larsen@mail.example.com> wrote:\n> Here's the stuffing recipe you asked for. Don't forget the sage."
+  },
+  {
+    "id": "em_109",
+    "thread_id": "th_082",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ben Sato",
+      "address": "ben.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T11:32",
+    "subject": "New software",
+    "body": "Hi Kenji,\n\nWe're switching to a new scheduling app in January.\n\nBen\n\n--\nBen Sato\nManager"
+  },
+  {
+    "id": "em_110",
+    "thread_id": "th_082",
+    "in_reply_to": "em_109",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Ben Sato",
+        "address": "ben.sato@juniperdesigns.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T18:45",
+    "subject": "Re: New software",
+    "body": "Good to know.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Wed, Nov 18 at 11:32am, Ben Sato <ben.sato@juniperdesigns.example.com> wrote:\n> Hi Kenji,\n>\n> We're switching to a new scheduling app in January.\n>\n> Ben\n>\n> --\n> Ben Sato\n> Manager"
+  },
+  {
+    "id": "em_111",
+    "thread_id": "th_083",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T09:01",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_112",
+    "thread_id": "th_084",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Dan Rivera",
+      "address": "dan.rivera@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T10:01",
+    "subject": "new spot",
+    "body": "found a new spot we should try sometime\n\nSent from my phone"
+  },
+  {
+    "id": "em_113",
+    "thread_id": "th_085",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Westfield Schools Portal Support",
+      "address": "support@westfieldsch-verify.example.net"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T13:37",
+    "subject": "URGENT: your password expires today",
+    "body": "Dear user,\n\nYour school parent portal password expires today. To avoid losing access, reply to this message with your current password and we will extend it for 90 days.\n\nWestfield Schools Portal Support"
+  },
+  {
+    "id": "em_114",
+    "thread_id": "th_086",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Anika Kim",
+      "address": "anika.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      },
+      {
+        "name": "Mateo Moreau",
+        "address": "mateo.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T16:24",
+    "subject": "Volunteer sign-up sheet is live",
+    "body": "Volunteer sign-up sheet is live.\n\n--\nAnika Kim\nPTA parent"
+  },
+  {
+    "id": "em_115",
+    "thread_id": "th_087",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Nadia Sato",
+      "address": "nadia.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T16:30",
+    "subject": "Holiday rota chat - moving again",
+    "body": "Sorry to do this again, could we push the holiday rota chat to next week?\n\nNadia\n\n--\nNadia Sato\nPractice director"
+  },
+  {
+    "id": "em_116",
+    "thread_id": "th_088",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Omar Novak",
+      "address": "omar.novak@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T16:54",
+    "subject": "Lost jacket",
+    "body": "Hi Kenji,\n\nMy son came home with a blue jacket that isn't his - is it yours?\n\nThanks,\nOmar"
+  },
+  {
+    "id": "em_117",
+    "thread_id": "th_084",
+    "in_reply_to": "em_112",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Dan Rivera",
+        "address": "dan.rivera@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T19:37",
+    "subject": "Re: new spot",
+    "body": "Yes! Let's pick a weekend.\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Thu, Nov 19 at 10:01am, Dan Rivera <dan.rivera@mail.example.com> wrote:\n> found a new spot we should try sometime\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_118",
+    "thread_id": "th_089",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T21:05",
+    "subject": "Security alert: new sign-in",
+    "body": "We noticed a new sign-in to online banking. If this was you, no action is needed.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_119",
+    "thread_id": "th_086",
+    "in_reply_to": "em_114",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Anika Kim",
+        "address": "anika.kim@mail.example.com"
+      },
+      {
+        "name": "Mateo Moreau",
+        "address": "mateo.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T22:10",
+    "subject": "Re: Volunteer sign-up sheet is live",
+    "body": "Thanks, will take a look tonight.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Thu, Nov 19 at 4:24pm, Anika Kim <anika.kim@mail.example.com> wrote:\n> Volunteer sign-up sheet is live.\n>\n> --\n> Anika Kim\n> PTA parent"
+  },
+  {
+    "id": "em_120",
+    "thread_id": "th_088",
+    "in_reply_to": "em_116",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Omar Novak",
+        "address": "omar.novak@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T00:28",
+    "subject": "Re: Lost jacket",
+    "body": "Hi Omar, yes, that's ours! Thank you - I'll grab it at pickup.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Thu, Nov 19 at 4:54pm, Omar Novak <omar.novak@mail.example.com> wrote:\n> Hi Kenji,\n>\n> My son came home with a blue jacket that isn't his - is it yours?\n>\n> Thanks,\n> Omar"
+  },
+  {
+    "id": "em_121",
+    "thread_id": "th_090",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T06:54",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_122",
+    "thread_id": "th_091",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Juniper Design Studio notices",
+      "address": "notices@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T08:54",
+    "subject": "Report cards go home on Friday",
+    "body": "Report cards go home on Friday.\n\nJuniper Design Studio | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_123",
+    "thread_id": "th_092",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Dan Rivera",
+      "address": "dan.rivera@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T13:27",
+    "subject": "that article",
+    "body": "read that article you sent, wild stuff\n\nSent from my phone"
+  },
+  {
+    "id": "em_124",
+    "thread_id": "th_093",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ben Sato",
+      "address": "ben.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T16:02",
+    "subject": "Thanksgiving week",
+    "body": "Next week is Thanksgiving week - let's skip our check-in on Wednesday (Nov 25) and pick up after the break.\n\nBen\n\n--\nBen Sato\nManager"
+  },
+  {
+    "id": "em_125",
+    "thread_id": "th_094",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Dan Rivera",
+      "address": "dan.rivera@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T19:12",
+    "subject": "lap swim thanksgiving week?",
+    "body": "guessing no lap swim thanksgiving week? pick it back up after?\n\nSent from my phone"
+  },
+  {
+    "id": "em_126",
+    "thread_id": "th_092",
+    "in_reply_to": "em_123",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Dan Rivera",
+        "address": "dan.rivera@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T19:51",
+    "subject": "Re: that article",
+    "body": "Right? Surprised me too.\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Fri, Nov 20 at 1:27pm, Dan Rivera <dan.rivera@mail.example.com> wrote:\n> read that article you sent, wild stuff\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_127",
+    "thread_id": "th_094",
+    "in_reply_to": "em_125",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Dan Rivera",
+        "address": "dan.rivera@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T20:03",
+    "subject": "Re: lap swim thanksgiving week?",
+    "body": "Yep, let's skip. I'm in Phoenix anyway. See you after!\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Fri, Nov 20 at 7:12pm, Dan Rivera <dan.rivera@mail.example.com> wrote:\n> guessing no lap swim thanksgiving week? pick it back up after?\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_128",
+    "thread_id": "th_095",
+    "in_reply_to": null,
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "RideNow",
+        "address": "privacy@ridenow.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T10:12",
+    "subject": "Delete my account",
+    "body": "Hello,\n\nPlease delete my RideNow account and all of my trip history. I no longer use the service.\n\nThanks,\nKenji Larsen\n\n--\nKenji Larsen\nNurse (part-time) and parent of three"
+  },
+  {
+    "id": "em_129",
+    "thread_id": "th_095",
+    "in_reply_to": "em_128",
+    "folder": "inbox",
+    "from": {
+      "name": "RideNow",
+      "address": "privacy@ridenow.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T10:40",
+    "subject": "Re: Delete my account",
+    "body": "We've received your request to delete your RideNow account. Your personal data and trip history will be erased within 30 days.\n\nOn Sat, Nov 21 at 10:12am, Kenji Larsen <kenji.larsen@mail.example.com> wrote:\n> Hello,\n>\n> Please delete my RideNow account and all of my trip history. I no longer use the service.\n>\n> Thanks,\n> Kenji Larsen\n>\n> --\n> Kenji Larsen\n> Nurse (part-time) and parent of three"
+  },
+  {
+    "id": "em_130",
+    "thread_id": "th_096",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T07:15",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_131",
+    "thread_id": "th_097",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T09:00",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_132",
+    "thread_id": "th_098",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Rosa Nguyen",
+      "address": "rosa.nguyen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T16:31",
+    "subject": "Board game",
+    "body": "Bringing the new board game for the holiday. Prepare to lose."
+  },
+  {
+    "id": "em_133",
+    "thread_id": "th_099",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Malik Larsen",
+      "address": "malik.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T16:37",
+    "subject": "Checking in",
+    "body": "Just checking you're eating properly with all that work. Call me this weekend."
+  },
+  {
+    "id": "em_134",
+    "thread_id": "th_100",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ben Sato",
+      "address": "ben.sato@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T18:06",
+    "subject": "Training",
+    "body": "Hi Kenji,\n\nPlease complete the annual compliance training by Dec 15.\n\nBen\n\n--\nBen Sato\nManager"
+  },
+  {
+    "id": "em_135",
+    "thread_id": "th_099",
+    "in_reply_to": "em_133",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Malik Larsen",
+        "address": "malik.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T18:53",
+    "subject": "Re: Checking in",
+    "body": "Will call Sunday, love you.\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Sun, Nov 22 at 4:37pm, Malik Larsen <malik.larsen@mail.example.com> wrote:\n> Just checking you're eating properly with all that work. Call me this weekend."
+  },
+  {
+    "id": "em_136",
+    "thread_id": "th_101",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T08:55",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_137",
+    "thread_id": "th_102",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T09:44",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_138",
+    "thread_id": "th_103",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Moreau",
+      "address": "mateo.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      },
+      {
+        "name": "Anika Kim",
+        "address": "anika.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T16:02",
+    "subject": "Can we move the book fair table closer t",
+    "body": "Can we move the book fair table closer to the entrance?\n\n--\nMateo Moreau\nPTA parent"
+  },
+  {
+    "id": "em_139",
+    "thread_id": "th_103",
+    "in_reply_to": "em_138",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mateo Moreau",
+        "address": "mateo.moreau@mail.example.com"
+      },
+      {
+        "name": "Anika Kim",
+        "address": "anika.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T19:36",
+    "subject": "Re: Can we move the book fair table closer t",
+    "body": "Thanks, will take a look tonight.\n\nKenji\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Mon, Nov 23 at 4:02pm, Mateo Moreau <mateo.moreau@mail.example.com> wrote:\n> Can we move the book fair table closer to the entrance?\n>\n> --\n> Mateo Moreau\n> PTA parent"
+  },
+  {
+    "id": "em_140",
+    "thread_id": "th_104",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "RideNow",
+      "address": "receipts@ridenow.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T22:12",
+    "subject": "Your trip receipt",
+    "body": "Thanks for riding! Trip total: $14.20.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_141",
+    "thread_id": "th_105",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Meridian Airways",
+      "address": "bookings@mwair.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T08:30",
+    "subject": "Check-in is open: MW 4454",
+    "body": "Check-in is now open for flight MW 4454, Wed Nov 25, MSP 8:30am. Confirmation 2GKNHD.\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_142",
+    "thread_id": "th_106",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Victor Walsh",
+      "address": "victor.walsh@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T18:35",
+    "subject": "farmers market",
+    "body": "Farmers market on Sunday morning?"
+  },
+  {
+    "id": "em_143",
+    "thread_id": "th_106",
+    "in_reply_to": "em_142",
+    "folder": "sent",
+    "from": {
+      "name": "Kenji Larsen",
+      "address": "kenji.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Victor Walsh",
+        "address": "victor.walsh@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-25T07:18",
+    "subject": "Re: farmers market",
+    "body": "Sunday works, 10am?\n\n--\nKenji Larsen\nNurse (part-time) and parent of three\n\nOn Tue, Nov 24 at 6:35pm, Victor Walsh <victor.walsh@mail.example.com> wrote:\n> Farmers market on Sunday morning?"
+  },
+  {
+    "id": "em_144",
+    "thread_id": "th_107",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-25T08:54",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_145",
+    "thread_id": "th_108",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-25T17:23",
+    "subject": "Low balance alert",
+    "body": "Your checking balance is below your alert threshold.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_146",
+    "thread_id": "th_109",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-27T11:48",
+    "subject": "Direct deposit received",
+    "body": "A direct deposit was posted to your checking account.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_147",
+    "thread_id": "th_110",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-28T08:12",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_148",
+    "thread_id": "th_111",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-29T06:02",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_149",
+    "thread_id": "th_112",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-29T08:30",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_150",
+    "thread_id": "th_113",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Kenji Larsen",
+        "address": "kenji.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-30T08:15",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  }
+]

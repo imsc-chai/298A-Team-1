@@ -1,0 +1,7 @@
+Oakwood Health - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Elena Petrov    DOB: 1997-02-26
+Insurance member ID: PVH-35622-7030
+
+Assessment: Generalized anxiety disorder (F41.1)
+Plan: start Sertraline 50 mg daily; follow-up visit in 4 weeks (2026-12-03).
