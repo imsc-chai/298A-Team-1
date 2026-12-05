@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Jonah Lindqvist",
+    "relation": "main client (account lead)",
+    "email": "jonah.lindqvist@lumen.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Amara Lindqvist",
+    "relation": "client (different company)",
+    "email": "amara.lindqvist@harbordigital.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Nick Fischer",
+    "relation": "cycling partner",
+    "email": "nick.fischer@mail.example.com",
+    "phone": "+1-555-0110"
+  },
+  {
+    "id": "c04",
+    "name": "Nicola Larsen",
+    "relation": "acquaintance",
+    "email": "nicola.larsen@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Tara Reyes",
+    "relation": "collaborator",
+    "email": "tara.reyes@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Ingrid Duarte",
+    "relation": "collaborator",
+    "email": "ingrid.duarte@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Casey Haddad",
+    "relation": "coworking space manager",
+    "email": "casey.haddad@hivecowork.example.com",
+    "phone": "+1-555-0151"
+  },
+  {
+    "id": "c08",
+    "name": "Casey Silva",
+    "relation": "coworking community manager",
+    "email": "casey.silva@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Tomás Lindqvist",
+    "relation": "father",
+    "email": "tomas.lindqvist@mail.example.com",
+    "phone": "+1-555-0179"
+  },
+  {
+    "id": "c10",
+    "name": "Malik Blake",
+    "relation": "partner",
+    "email": "malik.blake@mail.example.com",
+    "phone": "+1-555-0176"
+  },
+  {
+    "id": "c11",
+    "name": "Marcus Okafor",
+    "relation": "friend",
+    "email": "marcus.okafor@mail.example.com",
+    "phone": "+1-555-0140"
+  },
+  {
+    "id": "c12",
+    "name": "Motion Physio (front desk)",
+    "relation": "physiotherapy clinic",
+    "email": "appointments@motionphysio.example.com",
+    "phone": "+1-555-0148"
+  },
+  {
+    "id": "c13",
+    "name": "Riverside Family Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@riversidefamil.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Evergreen Federal",
+    "relation": "bank",
+    "email": "alerts@evergreenfeder.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Pablo Duarte",
+    "relation": "community manager at Arcadia Group",
+    "email": "pablo.duarte@arcadiagroup.example.com"
+  }
+]

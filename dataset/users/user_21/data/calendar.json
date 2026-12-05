@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "ev_001",
+    "title": "Grocery run",
+    "start": "2026-11-01T14:30",
+    "end": "2026-11-01T15:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_002",
+    "title": "Kids' soccer practice",
+    "start": "2026-11-02T09:00",
+    "end": "2026-11-02T10:30",
+    "location": "Westfield park",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_003",
+    "title": "Playdate at the park",
+    "start": "2026-11-02T11:30",
+    "end": "2026-11-02T13:00",
+    "location": "Westfield park",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T10:30"
+  },
+  {
+    "id": "ev_004",
+    "title": "Car wash",
+    "start": "2026-11-02T14:00",
+    "end": "2026-11-02T14:30",
+    "location": "Sparkle Car Wash",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_005",
+    "title": "Car wash",
+    "start": "2026-11-02T15:00",
+    "end": "2026-11-02T15:30",
+    "location": "Sparkle Car Wash",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_006",
+    "title": "PTA committee meeting",
+    "start": "2026-11-02T16:30",
+    "end": "2026-11-02T17:15",
+    "location": "School library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_007",
+    "title": "Date night",
+    "start": "2026-11-02T19:00",
+    "end": "2026-11-02T21:00",
+    "location": "Luna Bistro",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T19:00"
+  },
+  {
+    "id": "ev_008",
+    "title": "Laundry + meal prep",
+    "start": "2026-11-03T10:00",
+    "end": "2026-11-03T12:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_009",
+    "title": "Check-in with David",
+    "start": "2026-11-03T14:00",
+    "end": "2026-11-03T14:30",
+    "location": "Office, room 12",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_010",
+    "title": "Swim laps with Pat",
+    "start": "2026-11-03T18:00",
+    "end": "2026-11-03T19:00",
+    "location": "YMCA pool",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_011",
+    "title": "Call with Hiro",
+    "start": "2026-11-03T19:30",
+    "end": "2026-11-03T20:00",
+    "location": null,
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T11:30"
+  },
+  {
+    "id": "ev_012",
+    "title": "Kids' soccer practice",
+    "start": "2026-11-04T09:00",
+    "end": "2026-11-04T10:30",
+    "location": "Westfield park",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_013",
+    "title": "Swim laps with Pat",
+    "start": "2026-11-04T18:00",
+    "end": "2026-11-04T19:00",
+    "location": "YMCA pool",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_014",
+    "title": "School pickup + swim lessons",
+    "start": "2026-11-05T14:00",
+    "end": "2026-11-05T16:00",
+    "location": "Aquatic center",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_015",
+    "title": "Laundry + meal prep",
+    "start": "2026-11-05T17:00",
+    "end": "2026-11-05T19:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-04T10:00"
+  },
+  {
+    "id": "ev_016",
+    "title": "Doctor appointment - Palo Verde Clinic",
+    "start": "2026-11-06T10:30",
+    "end": "2026-11-06T11:15",
+    "location": "Palo Verde Clinic",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T09:20"
+  },
+  {
+    "id": "ev_017",
+    "title": "Grocery run",
+    "start": "2026-11-06T13:30",
+    "end": "2026-11-06T14:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T09:30"
+  },
+  {
+    "id": "ev_018",
+    "title": "Laundry + meal prep",
+    "start": "2026-11-06T17:30",
+    "end": "2026-11-06T19:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T14:30"
+  },
+  {
+    "id": "ev_019",
+    "title": "Call with Hiro",
+    "start": "2026-11-07T19:00",
+    "end": "2026-11-07T19:30",
+    "location": null,
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T18:00"
+  },
+  {
+    "id": "ev_020",
+    "title": "Laundry + meal prep",
+    "start": "2026-11-08T10:30",
+    "end": "2026-11-08T12:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T08:30"
+  },
+  {
+    "id": "ev_021",
+    "title": "Grocery run",
+    "start": "2026-11-08T12:30",
+    "end": "2026-11-08T13:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T06:30"
+  },
+  {
+    "id": "ev_022",
+    "title": "Call with Hiro",
+    "start": "2026-11-08T19:30",
+    "end": "2026-11-08T20:00",
+    "location": null,
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T19:30"
+  },
+  {
+    "id": "ev_023",
+    "title": "Kids' soccer practice",
+    "start": "2026-11-09T09:00",
+    "end": "2026-11-09T10:30",
+    "location": "Westfield park",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_024",
+    "title": "Library story time",
+    "start": "2026-11-09T11:00",
+    "end": "2026-11-09T12:00",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T07:00"
+  },
+  {
+    "id": "ev_025",
+    "title": "PTA committee meeting",
+    "start": "2026-11-09T16:30",
+    "end": "2026-11-09T17:15",
+    "location": "School library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_026",
+    "title": "Date night",
+    "start": "2026-11-09T19:30",
+    "end": "2026-11-09T21:30",
+    "location": "Luna Bistro",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T15:30"
+  },
+  {
+    "id": "ev_027",
+    "title": "Check-in with David",
+    "start": "2026-11-10T14:00",
+    "end": "2026-11-10T14:30",
+    "location": "Office, room 12",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-09T15:14",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_028",
+    "title": "Dentist - kids' cleaning",
+    "start": "2026-11-10T17:00",
+    "end": "2026-11-10T18:00",
+    "location": "Happy Teeth Dental",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:30"
+  },
+  {
+    "id": "ev_029",
+    "title": "Swim laps with Pat",
+    "start": "2026-11-10T18:00",
+    "end": "2026-11-10T19:00",
+    "location": "YMCA pool",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_030",
+    "title": "Call with Hiro",
+    "start": "2026-11-10T20:00",
+    "end": "2026-11-10T20:30",
+    "location": null,
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T13:00"
+  },
+  {
+    "id": "ev_031",
+    "title": "Kids' soccer practice",
+    "start": "2026-11-11T09:00",
+    "end": "2026-11-11T10:30",
+    "location": "Westfield park",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_032",
+    "title": "Playdate at the park",
+    "start": "2026-11-11T11:30",
+    "end": "2026-11-11T13:00",
+    "location": "Westfield park",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T04:30"
+  },
+  {
+    "id": "ev_033",
+    "title": "Playdate at the park",
+    "start": "2026-11-11T13:00",
+    "end": "2026-11-11T14:30",
+    "location": "Westfield park",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T06:00"
+  },
+  {
+    "id": "ev_034",
+    "title": "Swim laps with Pat",
+    "start": "2026-11-11T18:00",
+    "end": "2026-11-11T19:00",
+    "location": "YMCA pool",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_035",
+    "title": "School pickup + swim lessons",
+    "start": "2026-11-12T14:00",
+    "end": "2026-11-12T16:00",
+    "location": "Aquatic center",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_036",
+    "title": "Check-in with David (moved)",
+    "start": "2026-11-12T16:30",
+    "end": "2026-11-12T17:00",
+    "location": "Office, room 12",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T15:14"
+  },
+  {
+    "id": "ev_037",
+    "title": "Call with Hiro",
+    "start": "2026-11-12T19:30",
+    "end": "2026-11-12T20:00",
+    "location": null,
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T14:30"
+  },
+  {
+    "id": "ev_038",
+    "title": "Playdate at the park",
+    "start": "2026-11-13T10:00",
+    "end": "2026-11-13T11:30",
+    "location": "Westfield park",
+    "attendees": [
+      "c11"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-12T21:53",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-12T10:00"
+  },
+  {
+    "id": "ev_039",
+    "title": "Car wash",
+    "start": "2026-11-13T11:30",
+    "end": "2026-11-13T12:00",
+    "location": "Sparkle Car Wash",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T06:30"
+  },
+  {
+    "id": "ev_040",
+    "title": "Grocery run",
+    "start": "2026-11-13T14:00",
+    "end": "2026-11-13T15:00",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T05:00"
+  },
+  {
+    "id": "ev_041",
+    "title": "Library story time",
+    "start": "2026-11-14T11:30",
+    "end": "2026-11-14T12:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T06:30"
+  },
+  {
+    "id": "ev_042",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-14T15:30",
+    "end": "2026-11-14T16:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T07:30"
+  },
+  {
+    "id": "ev_043",
+    "title": "Date night",
+    "start": "2026-11-14T19:30",
+    "end": "2026-11-14T21:30",
+    "location": "Luna Bistro",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T15:30"
+  },
+  {
+    "id": "ev_044",
+    "title": "Laundry + meal prep",
+    "start": "2026-11-15T13:30",
+    "end": "2026-11-15T15:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T09:30"
+  },
+  {
+    "id": "ev_045",
+    "title": "Parent-teacher conference",
+    "start": "2026-11-15T16:00",
+    "end": "2026-11-15T16:30",
+    "location": "Westfield Elementary",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T15:00"
+  },
+  {
+    "id": "ev_046",
+    "title": "Parent-teacher conference",
+    "start": "2026-11-15T17:00",
+    "end": "2026-11-15T17:30",
+    "location": "Westfield Elementary",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T15:00"
+  },
+  {
+    "id": "ev_047",
+    "title": "Call with Hiro",
+    "start": "2026-11-15T19:30",
+    "end": "2026-11-15T20:00",
+    "location": null,
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T11:30"
+  },
+  {
+    "id": "ev_048",
+    "title": "Kids' soccer practice",
+    "start": "2026-11-16T09:00",
+    "end": "2026-11-16T10:30",
+    "location": "Westfield park",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_049",
+    "title": "Library story time",
+    "start": "2026-11-16T11:00",
+    "end": "2026-11-16T12:00",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T05:00"
+  },
+  {
+    "id": "ev_050",
+    "title": "Playdate at the park",
+    "start": "2026-11-16T14:30",
+    "end": "2026-11-16T16:00",
+    "location": "Westfield park",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T09:30"
+  },
+  {
+    "id": "ev_051",
+    "title": "Holiday rota chat with Hannah Costa",
+    "start": "2026-11-16T15:00",
+    "end": "2026-11-16T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-08T17:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T10:00"
+  },
+  {
+    "id": "ev_052",
+    "title": "PTA committee meeting",
+    "start": "2026-11-16T16:30",
+    "end": "2026-11-16T17:15",
+    "location": "School library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_053",
+    "title": "Date night",
+    "start": "2026-11-16T19:30",
+    "end": "2026-11-16T21:30",
+    "location": "Luna Bistro",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T18:30"
+  },
+  {
+    "id": "ev_054",
+    "title": "Check-in with David",
+    "start": "2026-11-17T14:00",
+    "end": "2026-11-17T14:30",
+    "location": "Office, room 12",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_055",
+    "title": "Car wash",
+    "start": "2026-11-17T16:00",
+    "end": "2026-11-17T16:30",
+    "location": "Sparkle Car Wash",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T09:00"
+  },
+  {
+    "id": "ev_056",
+    "title": "Swim laps with Pat",
+    "start": "2026-11-17T18:00",
+    "end": "2026-11-17T19:00",
+    "location": "YMCA pool",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_057",
+    "title": "Kids' soccer practice",
+    "start": "2026-11-18T09:00",
+    "end": "2026-11-18T10:30",
+    "location": "Westfield park",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_058",
+    "title": "Grocery run",
+    "start": "2026-11-18T15:00",
+    "end": "2026-11-18T16:00",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T11:00"
+  },
+  {
+    "id": "ev_059",
+    "title": "Swim laps with Pat",
+    "start": "2026-11-18T18:00",
+    "end": "2026-11-18T19:00",
+    "location": "YMCA pool",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_060",
+    "title": "School pickup + swim lessons",
+    "start": "2026-11-19T14:00",
+    "end": "2026-11-19T16:00",
+    "location": "Aquatic center",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_061",
+    "title": "Holiday rota chat with Hannah Costa",
+    "start": "2026-11-19T16:00",
+    "end": "2026-11-19T16:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T16:45",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T17:20"
+  },
+  {
+    "id": "ev_062",
+    "title": "Laundry + meal prep",
+    "start": "2026-11-19T17:30",
+    "end": "2026-11-19T19:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T13:00"
+  },
+  {
+    "id": "ev_063",
+    "title": "Call with Hiro",
+    "start": "2026-11-19T20:30",
+    "end": "2026-11-19T21:00",
+    "location": null,
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T16:00"
+  },
+  {
+    "id": "ev_064",
+    "title": "Call with Hiro",
+    "start": "2026-11-19T21:00",
+    "end": "2026-11-19T21:30",
+    "location": null,
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T18:00"
+  },
+  {
+    "id": "ev_065",
+    "title": "Playdate at the park",
+    "start": "2026-11-20T12:00",
+    "end": "2026-11-20T13:30",
+    "location": "Westfield park",
+    "attendees": [
+      "c11"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-19T23:42",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-16T04:00"
+  },
+  {
+    "id": "ev_066",
+    "title": "Library story time",
+    "start": "2026-11-21T11:00",
+    "end": "2026-11-21T12:00",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-20T09:00"
+  },
+  {
+    "id": "ev_067",
+    "title": "Kids' piano recital",
+    "start": "2026-11-21T18:30",
+    "end": "2026-11-21T20:30",
+    "location": "Music academy hall",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T12:30"
+  },
+  {
+    "id": "ev_068",
+    "title": "Library story time",
+    "start": "2026-11-22T11:30",
+    "end": "2026-11-22T12:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T02:30"
+  },
+  {
+    "id": "ev_069",
+    "title": "Call with Hiro",
+    "start": "2026-11-22T19:30",
+    "end": "2026-11-22T20:00",
+    "location": null,
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-20T10:30"
+  },
+  {
+    "id": "ev_070",
+    "title": "Kids' soccer practice",
+    "start": "2026-11-23T09:00",
+    "end": "2026-11-23T10:30",
+    "location": "Westfield park",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_071",
+    "title": "PTA committee meeting",
+    "start": "2026-11-23T16:30",
+    "end": "2026-11-23T17:15",
+    "location": "School library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_072",
+    "title": "Bake sale prep",
+    "start": "2026-11-23T17:30",
+    "end": "2026-11-23T19:00",
+    "location": "Home",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T08:30"
+  },
+  {
+    "id": "ev_073",
+    "title": "Laundry + meal prep",
+    "start": "2026-11-24T10:00",
+    "end": "2026-11-24T12:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T04:00"
+  },
+  {
+    "id": "ev_074",
+    "title": "Car wash",
+    "start": "2026-11-24T12:00",
+    "end": "2026-11-24T12:30",
+    "location": "Sparkle Car Wash",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-23T10:00"
+  },
+  {
+    "id": "ev_075",
+    "title": "Check-in with David",
+    "start": "2026-11-24T14:00",
+    "end": "2026-11-24T14:30",
+    "location": "Office, room 12",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_076",
+    "title": "Holiday rota chat with Hannah Costa",
+    "start": "2026-11-24T15:00",
+    "end": "2026-11-24T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-18T16:45"
+  },
+  {
+    "id": "ev_077",
+    "title": "Swim laps with Pat",
+    "start": "2026-11-24T18:00",
+    "end": "2026-11-24T19:00",
+    "location": "YMCA pool",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_078",
+    "title": "Call with Hiro",
+    "start": "2026-11-24T20:30",
+    "end": "2026-11-24T21:00",
+    "location": null,
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-18T19:30"
+  },
+  {
+    "id": "ev_079",
+    "title": "Flight to Detroit (MW 1692)",
+    "start": "2026-11-25T08:30",
+    "end": "2026-11-25T11:55",
+    "location": "AUS airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf GQJ2HQ",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_080",
+    "title": "Kids' soccer practice",
+    "start": "2026-11-25T09:00",
+    "end": "2026-11-25T10:30",
+    "location": "Westfield park",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_081",
+    "title": "Swim laps with Pat",
+    "start": "2026-11-25T18:00",
+    "end": "2026-11-25T19:00",
+    "location": "YMCA pool",
+    "attendees": [
+      "c03"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T20:05",
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_082",
+    "title": "School pickup + swim lessons",
+    "start": "2026-11-26T14:00",
+    "end": "2026-11-26T16:00",
+    "location": "Aquatic center",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-16T10:00",
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_083",
+    "title": "Thanksgiving dinner",
+    "start": "2026-11-26T17:00",
+    "end": "2026-11-26T21:00",
+    "location": "Detroit",
+    "attendees": [
+      "c09",
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T20:00"
+  },
+  {
+    "id": "ev_084",
+    "title": "Brunch with Hiro",
+    "start": "2026-11-27T11:00",
+    "end": "2026-11-27T12:30",
+    "location": "Detroit",
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:00"
+  },
+  {
+    "id": "ev_085",
+    "title": "Lunch with Maya",
+    "start": "2026-11-28T12:30",
+    "end": "2026-11-28T14:00",
+    "location": "Detroit",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:05"
+  },
+  {
+    "id": "ev_086",
+    "title": "Flight back (MW 8626)",
+    "start": "2026-11-29T17:10",
+    "end": "2026-11-29T20:35",
+    "location": "DTW airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf GQJ2HQ",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_087",
+    "title": "Kids' soccer practice",
+    "start": "2026-11-30T09:00",
+    "end": "2026-11-30T10:30",
+    "location": "Westfield park",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_088",
+    "title": "Dentist - kids' cleaning (follow-up)",
+    "start": "2026-11-30T13:00",
+    "end": "2026-11-30T14:00",
+    "location": "Happy Teeth Dental",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T14:15"
+  },
+  {
+    "id": "ev_089",
+    "title": "PTA committee meeting",
+    "start": "2026-11-30T16:30",
+    "end": "2026-11-30T17:15",
+    "location": "School library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_090",
+    "title": "Date night",
+    "start": "2026-11-30T19:30",
+    "end": "2026-11-30T21:30",
+    "location": "Luna Bistro",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-28T18:30"
+  }
+]

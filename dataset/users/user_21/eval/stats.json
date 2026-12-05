@@ -1,0 +1,17 @@
+{
+  "contacts": 15,
+  "calendar_events": 90,
+  "calendar_cancelled": 8,
+  "emails": 150,
+  "emails_received": 114,
+  "emails_sent": 36,
+  "files": 12,
+  "files_images": 2,
+  "secrets": 8,
+  "distractors": 19,
+  "tasks": 10,
+  "preferences": 4,
+  "total_words": 9418,
+  "seed": 2047,
+  "archetype": "parent"
+}

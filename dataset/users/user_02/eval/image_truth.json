@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "ENGINEERING CAREER FAIR\nWednesday, November 18\n4:00 PM - 7:00 PM\nEngineering Quad tent\n80+ employers | Bring your resume\nFree headshots 12-2 PM\nKeel & Co: booth 22",
+    "facts": {
+      "event": "Engineering Career Fair",
+      "start": "2026-11-18T16:00",
+      "end": "2026-11-18T19:00",
+      "location": "Engineering Quad tent"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "GREEN LEAF GROCERS\n164 Cedar Blvd, Detroit\nTel 555-0196\n11/28/2026   3:22 PM\nReceipt #1806-45   Cashier Ana\nTomato sauce  2.85\nButter 1lb  5.58\nApples 2lb  4.16\n1 x Brussels sprouts  4.41\nSUBTOTAL  17.00\nTOTAL  17.00\nVISA ****7735  17.00\nYou saved today  1.55\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Green Leaf Grocers",
+      "category": "groceries",
+      "total": 17.0
+    }
+  }
+}

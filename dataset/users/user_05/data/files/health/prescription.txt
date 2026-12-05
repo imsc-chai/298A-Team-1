@@ -1,0 +1,4 @@
+Palo Verde Clinic Pharmacy - Prescription Label
+Patient: Mei Okafor   DOB: 2003-01-23
+Rx: Apixaban 5 mg, 1 tablet by mouth daily
+Qty: 30   Refills: 2   Filled: 2026-11-06

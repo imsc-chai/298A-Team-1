@@ -1,0 +1,7 @@
+Riverside Family Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Marcus Fischer    DOB: 1989-05-22
+Insurance member ID: PVH-43616-4949
+
+Assessment: Bipolar II disorder (F31.81)
+Plan: start Lamotrigine 100 mg daily; follow-up visit in 4 weeks (2026-12-03).

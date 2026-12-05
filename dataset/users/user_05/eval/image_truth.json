@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "ALUMNI NETWORKING NIGHT\nThursday, November 19\n4:00 PM - 7:00 PM\nAlumni Center ballroom\nMeet alumni from 40+ companies\nBusiness casual\nVantage Partners: booth 6",
+    "facts": {
+      "event": "Alumni Networking Night",
+      "start": "2026-11-19T16:00",
+      "end": "2026-11-19T19:00",
+      "location": "Alumni Center ballroom"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "CORNER FRESH\n1734 2nd Ave, Salt Lake City\n11/28/2026   1:31 PM\nReceipt #2235-86   Cashier Sam\nButter 1lb  5.64\nWhipped cream  3.72\nPie crust 2pk  5.08\nTomato sauce  2.76\n1 x Crackers  4.13\nCelery  2.50\nTOTAL  23.83\nVISA ****8601  23.83\nYou saved today  5.24\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Corner Fresh",
+      "category": "groceries",
+      "total": 23.83
+    }
+  }
+}

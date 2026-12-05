@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "ev_001",
+    "title": "Run",
+    "start": "2026-11-01T07:00",
+    "end": "2026-11-01T07:45",
+    "location": "River loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_002",
+    "title": "Run",
+    "start": "2026-11-01T08:30",
+    "end": "2026-11-01T09:15",
+    "location": "River loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_003",
+    "title": "Client work: landing page",
+    "start": "2026-11-02T12:00",
+    "end": "2026-11-02T14:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_004",
+    "title": "Invoicing + admin",
+    "start": "2026-11-02T17:00",
+    "end": "2026-11-02T18:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_005",
+    "title": "Portfolio update",
+    "start": "2026-11-02T18:30",
+    "end": "2026-11-02T20:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_006",
+    "title": "Deep work block",
+    "start": "2026-11-03T09:00",
+    "end": "2026-11-03T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_007",
+    "title": "Coffee with Malik",
+    "start": "2026-11-03T13:30",
+    "end": "2026-11-03T14:30",
+    "location": "Bean There Cafe",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_008",
+    "title": "Cycling with Alex",
+    "start": "2026-11-03T18:00",
+    "end": "2026-11-03T19:00",
+    "location": "River loop",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_009",
+    "title": "Call with Owen",
+    "start": "2026-11-03T20:00",
+    "end": "2026-11-03T20:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_010",
+    "title": "Client check-in with Kwame",
+    "start": "2026-11-04T14:00",
+    "end": "2026-11-04T14:30",
+    "location": "Video call",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_011",
+    "title": "Portfolio update",
+    "start": "2026-11-04T16:30",
+    "end": "2026-11-04T18:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_012",
+    "title": "Cycling with Alex",
+    "start": "2026-11-04T18:00",
+    "end": "2026-11-04T19:00",
+    "location": "River loop",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_013",
+    "title": "Deep work block",
+    "start": "2026-11-05T09:00",
+    "end": "2026-11-05T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_014",
+    "title": "Coffee with Malik",
+    "start": "2026-11-05T11:00",
+    "end": "2026-11-05T12:00",
+    "location": "Bean There Cafe",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_015",
+    "title": "Portfolio update",
+    "start": "2026-11-05T14:00",
+    "end": "2026-11-05T15:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T14:00"
+  },
+  {
+    "id": "ev_016",
+    "title": "Doctor appointment - Oakwood Health",
+    "start": "2026-11-06T10:30",
+    "end": "2026-11-06T11:15",
+    "location": "Oakwood Health",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T09:20"
+  },
+  {
+    "id": "ev_017",
+    "title": "Coworking desk hours",
+    "start": "2026-11-06T13:00",
+    "end": "2026-11-06T15:00",
+    "location": "Hive Coworking",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_018",
+    "title": "Collaborator sync",
+    "start": "2026-11-06T16:00",
+    "end": "2026-11-06T16:45",
+    "location": "Video call",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_019",
+    "title": "Call with Owen",
+    "start": "2026-11-06T18:30",
+    "end": "2026-11-06T19:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T13:30"
+  },
+  {
+    "id": "ev_020",
+    "title": "Client work: landing page",
+    "start": "2026-11-07T14:30",
+    "end": "2026-11-07T16:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:30"
+  },
+  {
+    "id": "ev_021",
+    "title": "Portfolio update",
+    "start": "2026-11-07T17:30",
+    "end": "2026-11-07T19:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T11:30"
+  },
+  {
+    "id": "ev_022",
+    "title": "Run",
+    "start": "2026-11-08T08:30",
+    "end": "2026-11-08T09:15",
+    "location": "River loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T01:30"
+  },
+  {
+    "id": "ev_023",
+    "title": "Portfolio update",
+    "start": "2026-11-08T10:00",
+    "end": "2026-11-08T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T02:00"
+  },
+  {
+    "id": "ev_024",
+    "title": "Client work: landing page",
+    "start": "2026-11-08T17:30",
+    "end": "2026-11-08T19:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T11:30"
+  },
+  {
+    "id": "ev_025",
+    "title": "Run",
+    "start": "2026-11-09T08:30",
+    "end": "2026-11-09T09:15",
+    "location": "River loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T07:30"
+  },
+  {
+    "id": "ev_026",
+    "title": "Run",
+    "start": "2026-11-10T07:00",
+    "end": "2026-11-10T07:45",
+    "location": "River loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T23:00"
+  },
+  {
+    "id": "ev_027",
+    "title": "Deep work block",
+    "start": "2026-11-10T09:00",
+    "end": "2026-11-10T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_028",
+    "title": "Client work: landing page",
+    "start": "2026-11-10T11:30",
+    "end": "2026-11-10T13:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T09:30"
+  },
+  {
+    "id": "ev_029",
+    "title": "Dentist - cleaning",
+    "start": "2026-11-10T13:00",
+    "end": "2026-11-10T14:00",
+    "location": "Gentle Dental",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-08T16:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:30"
+  },
+  {
+    "id": "ev_030",
+    "title": "Client work: landing page",
+    "start": "2026-11-10T14:30",
+    "end": "2026-11-10T16:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T08:30"
+  },
+  {
+    "id": "ev_031",
+    "title": "Cycling with Alex",
+    "start": "2026-11-10T18:00",
+    "end": "2026-11-10T19:00",
+    "location": "River loop",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_032",
+    "title": "Grocery run",
+    "start": "2026-11-11T12:00",
+    "end": "2026-11-11T12:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T11:00"
+  },
+  {
+    "id": "ev_033",
+    "title": "Client check-in with Kwame",
+    "start": "2026-11-11T14:00",
+    "end": "2026-11-11T14:30",
+    "location": "Video call",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-10T13:57",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_034",
+    "title": "Grocery run",
+    "start": "2026-11-11T17:00",
+    "end": "2026-11-11T17:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T11:00"
+  },
+  {
+    "id": "ev_035",
+    "title": "Cycling with Alex",
+    "start": "2026-11-11T18:00",
+    "end": "2026-11-11T19:00",
+    "location": "River loop",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_036",
+    "title": "Deep work block",
+    "start": "2026-11-12T09:00",
+    "end": "2026-11-12T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_037",
+    "title": "Call with Owen",
+    "start": "2026-11-12T18:30",
+    "end": "2026-11-12T19:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T10:30"
+  },
+  {
+    "id": "ev_038",
+    "title": "Run",
+    "start": "2026-11-13T07:30",
+    "end": "2026-11-13T08:15",
+    "location": "River loop",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-12T03:01",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-10T02:30"
+  },
+  {
+    "id": "ev_039",
+    "title": "Coworking desk hours",
+    "start": "2026-11-13T13:00",
+    "end": "2026-11-13T15:00",
+    "location": "Hive Coworking",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_040",
+    "title": "Client check-in with Kwame (moved)",
+    "start": "2026-11-13T15:30",
+    "end": "2026-11-13T16:00",
+    "location": "Video call",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T13:57"
+  },
+  {
+    "id": "ev_041",
+    "title": "Collaborator sync",
+    "start": "2026-11-13T16:00",
+    "end": "2026-11-13T16:45",
+    "location": "Video call",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_042",
+    "title": "Run",
+    "start": "2026-11-14T08:30",
+    "end": "2026-11-14T09:15",
+    "location": "River loop",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-12T16:33",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-12T03:30"
+  },
+  {
+    "id": "ev_043",
+    "title": "Tax receipts sorting",
+    "start": "2026-11-14T10:00",
+    "end": "2026-11-14T11:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T09:00"
+  },
+  {
+    "id": "ev_044",
+    "title": "Tax receipts sorting",
+    "start": "2026-11-15T11:30",
+    "end": "2026-11-15T12:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T07:30"
+  },
+  {
+    "id": "ev_045",
+    "title": "Client work: landing page",
+    "start": "2026-11-15T13:30",
+    "end": "2026-11-15T15:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T08:30"
+  },
+  {
+    "id": "ev_046",
+    "title": "Invoicing + admin",
+    "start": "2026-11-15T15:30",
+    "end": "2026-11-15T16:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T06:30"
+  },
+  {
+    "id": "ev_047",
+    "title": "Design critique group",
+    "start": "2026-11-16T13:00",
+    "end": "2026-11-16T14:30",
+    "location": "Hive Coworking",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T09:00"
+  },
+  {
+    "id": "ev_048",
+    "title": "Kickoff chat with Nadia Kim",
+    "start": "2026-11-16T15:00",
+    "end": "2026-11-16T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-09T17:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T10:00"
+  },
+  {
+    "id": "ev_049",
+    "title": "Run",
+    "start": "2026-11-17T08:00",
+    "end": "2026-11-17T08:45",
+    "location": "River loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T02:00"
+  },
+  {
+    "id": "ev_050",
+    "title": "Deep work block",
+    "start": "2026-11-17T09:00",
+    "end": "2026-11-17T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_051",
+    "title": "Cycling with Alex",
+    "start": "2026-11-17T18:00",
+    "end": "2026-11-17T19:00",
+    "location": "River loop",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_052",
+    "title": "Client check-in with Kwame",
+    "start": "2026-11-18T14:00",
+    "end": "2026-11-18T14:30",
+    "location": "Video call",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-17T14:00",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_053",
+    "title": "Client work: landing page",
+    "start": "2026-11-18T15:00",
+    "end": "2026-11-18T17:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T13:00"
+  },
+  {
+    "id": "ev_054",
+    "title": "Cycling with Alex",
+    "start": "2026-11-18T18:00",
+    "end": "2026-11-18T19:00",
+    "location": "River loop",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_055",
+    "title": "Run",
+    "start": "2026-11-19T07:00",
+    "end": "2026-11-19T07:45",
+    "location": "River loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T13:00"
+  },
+  {
+    "id": "ev_056",
+    "title": "Deep work block",
+    "start": "2026-11-19T09:00",
+    "end": "2026-11-19T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_057",
+    "title": "Grocery run",
+    "start": "2026-11-19T15:00",
+    "end": "2026-11-19T15:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T16:00"
+  },
+  {
+    "id": "ev_058",
+    "title": "Dentist - cleaning",
+    "start": "2026-11-19T17:00",
+    "end": "2026-11-19T18:00",
+    "location": "Gentle Dental",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T16:20"
+  },
+  {
+    "id": "ev_059",
+    "title": "Coworking desk hours",
+    "start": "2026-11-20T13:00",
+    "end": "2026-11-20T15:00",
+    "location": "Hive Coworking",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_060",
+    "title": "Kickoff chat with Nadia Kim",
+    "start": "2026-11-20T15:00",
+    "end": "2026-11-20T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-19T15:45",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T17:20"
+  },
+  {
+    "id": "ev_061",
+    "title": "Collaborator sync",
+    "start": "2026-11-20T16:00",
+    "end": "2026-11-20T16:45",
+    "location": "Video call",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_062",
+    "title": "Grocery run",
+    "start": "2026-11-20T17:00",
+    "end": "2026-11-20T17:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T17:00"
+  },
+  {
+    "id": "ev_063",
+    "title": "Run",
+    "start": "2026-11-21T08:00",
+    "end": "2026-11-21T08:45",
+    "location": "River loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-20T05:00"
+  },
+  {
+    "id": "ev_064",
+    "title": "Discovery call - new lead",
+    "start": "2026-11-21T13:30",
+    "end": "2026-11-21T14:00",
+    "location": "Video call",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-18T06:30"
+  },
+  {
+    "id": "ev_065",
+    "title": "Discovery call - new lead",
+    "start": "2026-11-21T15:00",
+    "end": "2026-11-21T15:30",
+    "location": "Video call",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-20T06:00"
+  },
+  {
+    "id": "ev_066",
+    "title": "Tax receipts sorting",
+    "start": "2026-11-21T16:00",
+    "end": "2026-11-21T17:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T09:00"
+  },
+  {
+    "id": "ev_067",
+    "title": "Call with Owen",
+    "start": "2026-11-21T18:00",
+    "end": "2026-11-21T18:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-18T16:00"
+  },
+  {
+    "id": "ev_068",
+    "title": "Portfolio review session",
+    "start": "2026-11-21T18:30",
+    "end": "2026-11-21T20:30",
+    "location": "Hive Coworking",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T12:30"
+  },
+  {
+    "id": "ev_069",
+    "title": "Call with Owen",
+    "start": "2026-11-21T21:30",
+    "end": "2026-11-21T22:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T12:30"
+  },
+  {
+    "id": "ev_070",
+    "title": "Grocery run",
+    "start": "2026-11-22T12:30",
+    "end": "2026-11-22T13:15",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T07:30"
+  },
+  {
+    "id": "ev_071",
+    "title": "Grocery run",
+    "start": "2026-11-22T14:00",
+    "end": "2026-11-22T14:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-18T10:00"
+  },
+  {
+    "id": "ev_072",
+    "title": "Portfolio update",
+    "start": "2026-11-22T15:00",
+    "end": "2026-11-22T16:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T13:00"
+  },
+  {
+    "id": "ev_073",
+    "title": "Run",
+    "start": "2026-11-23T08:30",
+    "end": "2026-11-23T09:15",
+    "location": "River loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T23:30"
+  },
+  {
+    "id": "ev_074",
+    "title": "Invoicing + admin",
+    "start": "2026-11-23T10:30",
+    "end": "2026-11-23T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T04:30"
+  },
+  {
+    "id": "ev_075",
+    "title": "Deep work block",
+    "start": "2026-11-24T09:00",
+    "end": "2026-11-24T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_076",
+    "title": "Kickoff chat with Nadia Kim",
+    "start": "2026-11-24T15:00",
+    "end": "2026-11-24T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T15:45"
+  },
+  {
+    "id": "ev_077",
+    "title": "Cycling with Alex",
+    "start": "2026-11-24T18:00",
+    "end": "2026-11-24T19:00",
+    "location": "River loop",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_078",
+    "title": "Flight to Raleigh (BB 4320)",
+    "start": "2026-11-25T09:15",
+    "end": "2026-11-25T11:30",
+    "location": "PHX airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf UUUYJY",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_079",
+    "title": "Client check-in with Kwame",
+    "start": "2026-11-25T14:00",
+    "end": "2026-11-25T14:30",
+    "location": "Video call",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_080",
+    "title": "Cycling with Alex",
+    "start": "2026-11-25T18:00",
+    "end": "2026-11-25T19:00",
+    "location": "River loop",
+    "attendees": [
+      "c03"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T20:05",
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_081",
+    "title": "Deep work block",
+    "start": "2026-11-26T09:00",
+    "end": "2026-11-26T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_082",
+    "title": "Thanksgiving dinner",
+    "start": "2026-11-26T17:00",
+    "end": "2026-11-26T21:00",
+    "location": "Raleigh",
+    "attendees": [
+      "c09",
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T20:00"
+  },
+  {
+    "id": "ev_083",
+    "title": "Brunch with Ethan",
+    "start": "2026-11-27T11:00",
+    "end": "2026-11-27T12:30",
+    "location": "Raleigh",
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:00"
+  },
+  {
+    "id": "ev_084",
+    "title": "Coworking desk hours",
+    "start": "2026-11-27T13:00",
+    "end": "2026-11-27T15:00",
+    "location": "Hive Coworking",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-16T10:00",
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_085",
+    "title": "Collaborator sync",
+    "start": "2026-11-27T16:00",
+    "end": "2026-11-27T16:45",
+    "location": "Video call",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_086",
+    "title": "Lunch with Owen",
+    "start": "2026-11-28T12:30",
+    "end": "2026-11-28T14:00",
+    "location": "Raleigh",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:05"
+  },
+  {
+    "id": "ev_087",
+    "title": "Flight back (BB 6717)",
+    "start": "2026-11-29T17:10",
+    "end": "2026-11-29T19:25",
+    "location": "RDU airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf UUUYJY",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_088",
+    "title": "Client work: landing page",
+    "start": "2026-11-30T12:00",
+    "end": "2026-11-30T14:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-25T07:00"
+  },
+  {
+    "id": "ev_089",
+    "title": "Coffee with Malik",
+    "start": "2026-11-30T16:30",
+    "end": "2026-11-30T17:30",
+    "location": "Bean There Cafe",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-27T13:30"
+  },
+  {
+    "id": "ev_090",
+    "title": "Call with Owen",
+    "start": "2026-11-30T21:30",
+    "end": "2026-11-30T22:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-29T19:30"
+  }
+]

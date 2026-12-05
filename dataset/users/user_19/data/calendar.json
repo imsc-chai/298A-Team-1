@@ -1,0 +1,1265 @@
+[
+  {
+    "id": "ev_001",
+    "title": "Lunch with Omar",
+    "start": "2026-11-01T12:00",
+    "end": "2026-11-01T13:00",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_002",
+    "title": "All-hands",
+    "start": "2026-11-01T14:30",
+    "end": "2026-11-01T15:30",
+    "location": "Main hall",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_003",
+    "title": "Project review",
+    "start": "2026-11-01T16:00",
+    "end": "2026-11-01T17:00",
+    "location": "Room 3C",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T16:00"
+  },
+  {
+    "id": "ev_004",
+    "title": "Team sync",
+    "start": "2026-11-02T12:00",
+    "end": "2026-11-02T12:45",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_005",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-02T14:30",
+    "end": "2026-11-02T16:00",
+    "location": null,
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-01T15:57",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_006",
+    "title": "Dry cleaning pickup",
+    "start": "2026-11-02T17:00",
+    "end": "2026-11-02T17:30",
+    "location": "Main St Cleaners",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_007",
+    "title": "Run club with Jules",
+    "start": "2026-11-02T18:00",
+    "end": "2026-11-02T19:00",
+    "location": "Lakefront trail",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_008",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-03T10:00",
+    "end": "2026-11-03T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_009",
+    "title": "Dry cleaning pickup",
+    "start": "2026-11-03T19:30",
+    "end": "2026-11-03T20:00",
+    "location": "Main St Cleaners",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T11:30"
+  },
+  {
+    "id": "ev_010",
+    "title": "Morning run",
+    "start": "2026-11-04T07:30",
+    "end": "2026-11-04T08:15",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_011",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-04T09:30",
+    "end": "2026-11-04T11:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_012",
+    "title": "Expense reports",
+    "start": "2026-11-04T15:00",
+    "end": "2026-11-04T16:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T11:00"
+  },
+  {
+    "id": "ev_013",
+    "title": "1:1 with Maya",
+    "start": "2026-11-04T15:30",
+    "end": "2026-11-04T16:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-03T18:30",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_014",
+    "title": "1:1 with Maya (moved)",
+    "start": "2026-11-04T16:00",
+    "end": "2026-11-04T16:30",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T18:30"
+  },
+  {
+    "id": "ev_015",
+    "title": "Run club with Jules",
+    "start": "2026-11-04T18:00",
+    "end": "2026-11-04T19:00",
+    "location": "Lakefront trail",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_016",
+    "title": "Morning run",
+    "start": "2026-11-05T06:00",
+    "end": "2026-11-05T06:45",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T22:00"
+  },
+  {
+    "id": "ev_017",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-05T10:00",
+    "end": "2026-11-05T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_018",
+    "title": "Expense reports",
+    "start": "2026-11-05T12:30",
+    "end": "2026-11-05T13:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_019",
+    "title": "Doctor appointment - Oakwood Health",
+    "start": "2026-11-06T10:30",
+    "end": "2026-11-06T11:15",
+    "location": "Oakwood Health",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T09:20"
+  },
+  {
+    "id": "ev_020",
+    "title": "Sprint planning",
+    "start": "2026-11-06T13:00",
+    "end": "2026-11-06T15:00",
+    "location": "Room 2A",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_021",
+    "title": "Interview panel",
+    "start": "2026-11-06T16:00",
+    "end": "2026-11-06T17:00",
+    "location": "Room 5A",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T16:00"
+  },
+  {
+    "id": "ev_022",
+    "title": "Grocery run",
+    "start": "2026-11-06T18:30",
+    "end": "2026-11-06T19:15",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T16:30"
+  },
+  {
+    "id": "ev_023",
+    "title": "Morning run",
+    "start": "2026-11-07T07:30",
+    "end": "2026-11-07T08:15",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T04:30"
+  },
+  {
+    "id": "ev_024",
+    "title": "Interview panel",
+    "start": "2026-11-07T10:30",
+    "end": "2026-11-07T11:30",
+    "location": "Room 5A",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T03:30"
+  },
+  {
+    "id": "ev_025",
+    "title": "Lunch with Omar",
+    "start": "2026-11-07T12:30",
+    "end": "2026-11-07T13:30",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T10:30"
+  },
+  {
+    "id": "ev_026",
+    "title": "Expense reports",
+    "start": "2026-11-07T13:30",
+    "end": "2026-11-07T14:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T13:30"
+  },
+  {
+    "id": "ev_027",
+    "title": "Interview panel",
+    "start": "2026-11-09T10:00",
+    "end": "2026-11-09T11:00",
+    "location": "Room 5A",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T04:00"
+  },
+  {
+    "id": "ev_028",
+    "title": "Team sync",
+    "start": "2026-11-09T12:00",
+    "end": "2026-11-09T12:45",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_029",
+    "title": "Run club with Jules",
+    "start": "2026-11-09T18:00",
+    "end": "2026-11-09T19:00",
+    "location": "Lakefront trail",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_030",
+    "title": "Expense reports",
+    "start": "2026-11-10T09:00",
+    "end": "2026-11-10T10:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T07:00"
+  },
+  {
+    "id": "ev_031",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-10T10:00",
+    "end": "2026-11-10T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_032",
+    "title": "Dry cleaning pickup",
+    "start": "2026-11-10T19:00",
+    "end": "2026-11-10T19:30",
+    "location": "Main St Cleaners",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T19:00"
+  },
+  {
+    "id": "ev_033",
+    "title": "Morning run",
+    "start": "2026-11-11T06:00",
+    "end": "2026-11-11T06:45",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T06:00"
+  },
+  {
+    "id": "ev_034",
+    "title": "Dentist - cleaning",
+    "start": "2026-11-11T09:00",
+    "end": "2026-11-11T10:00",
+    "location": "Bright Smile Dental",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-08T16:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:30"
+  },
+  {
+    "id": "ev_035",
+    "title": "Expense reports",
+    "start": "2026-11-11T12:30",
+    "end": "2026-11-11T13:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T10:30"
+  },
+  {
+    "id": "ev_036",
+    "title": "1:1 with Maya",
+    "start": "2026-11-11T15:30",
+    "end": "2026-11-11T16:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-10T20:10",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_037",
+    "title": "Run club with Jules",
+    "start": "2026-11-11T18:00",
+    "end": "2026-11-11T19:00",
+    "location": "Lakefront trail",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_038",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-12T10:00",
+    "end": "2026-11-12T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_039",
+    "title": "Call with Yuki",
+    "start": "2026-11-12T20:00",
+    "end": "2026-11-12T20:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T15:00"
+  },
+  {
+    "id": "ev_040",
+    "title": "Sprint planning",
+    "start": "2026-11-13T13:00",
+    "end": "2026-11-13T15:00",
+    "location": "Room 2A",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_041",
+    "title": "1:1 with Maya (moved)",
+    "start": "2026-11-13T15:30",
+    "end": "2026-11-13T16:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T20:10"
+  },
+  {
+    "id": "ev_042",
+    "title": "Interview panel",
+    "start": "2026-11-13T16:30",
+    "end": "2026-11-13T17:30",
+    "location": "Room 5A",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T13:30"
+  },
+  {
+    "id": "ev_043",
+    "title": "Grocery run",
+    "start": "2026-11-13T19:30",
+    "end": "2026-11-13T20:15",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T12:30"
+  },
+  {
+    "id": "ev_044",
+    "title": "Morning run",
+    "start": "2026-11-14T06:00",
+    "end": "2026-11-14T06:45",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T21:00"
+  },
+  {
+    "id": "ev_045",
+    "title": "Interview panel",
+    "start": "2026-11-14T11:30",
+    "end": "2026-11-14T12:30",
+    "location": "Room 5A",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T03:30"
+  },
+  {
+    "id": "ev_046",
+    "title": "Expense reports",
+    "start": "2026-11-15T09:30",
+    "end": "2026-11-15T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T08:30"
+  },
+  {
+    "id": "ev_047",
+    "title": "Team sync",
+    "start": "2026-11-16T12:00",
+    "end": "2026-11-16T12:45",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_048",
+    "title": "Roadmap review chat with Zoe Novak",
+    "start": "2026-11-16T15:00",
+    "end": "2026-11-16T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-09T17:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T10:00"
+  },
+  {
+    "id": "ev_049",
+    "title": "Run club with Jules",
+    "start": "2026-11-16T18:00",
+    "end": "2026-11-16T19:00",
+    "location": "Lakefront trail",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_050",
+    "title": "Grocery run",
+    "start": "2026-11-16T20:00",
+    "end": "2026-11-16T20:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T13:00"
+  },
+  {
+    "id": "ev_051",
+    "title": "Morning run",
+    "start": "2026-11-17T06:30",
+    "end": "2026-11-17T07:15",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T13:00"
+  },
+  {
+    "id": "ev_052",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-17T10:00",
+    "end": "2026-11-17T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_053",
+    "title": "Lunch with Omar",
+    "start": "2026-11-17T12:00",
+    "end": "2026-11-17T13:00",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T12:00"
+  },
+  {
+    "id": "ev_054",
+    "title": "Expense reports",
+    "start": "2026-11-17T13:30",
+    "end": "2026-11-17T14:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T11:00"
+  },
+  {
+    "id": "ev_055",
+    "title": "Project review",
+    "start": "2026-11-18T11:30",
+    "end": "2026-11-18T12:30",
+    "location": "Room 3C",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T09:30"
+  },
+  {
+    "id": "ev_056",
+    "title": "Lunch with Omar",
+    "start": "2026-11-18T12:30",
+    "end": "2026-11-18T13:30",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T03:30"
+  },
+  {
+    "id": "ev_057",
+    "title": "1:1 with Maya",
+    "start": "2026-11-18T15:30",
+    "end": "2026-11-18T16:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_058",
+    "title": "Dry cleaning pickup",
+    "start": "2026-11-18T17:30",
+    "end": "2026-11-18T18:00",
+    "location": "Main St Cleaners",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T09:30"
+  },
+  {
+    "id": "ev_059",
+    "title": "Run club with Jules",
+    "start": "2026-11-18T18:00",
+    "end": "2026-11-18T19:00",
+    "location": "Lakefront trail",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_060",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-19T10:00",
+    "end": "2026-11-19T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_061",
+    "title": "Lunch with Omar",
+    "start": "2026-11-19T12:30",
+    "end": "2026-11-19T13:30",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T07:30"
+  },
+  {
+    "id": "ev_062",
+    "title": "Dentist - cleaning",
+    "start": "2026-11-19T15:30",
+    "end": "2026-11-19T16:30",
+    "location": "Bright Smile Dental",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T16:20"
+  },
+  {
+    "id": "ev_063",
+    "title": "Morning run",
+    "start": "2026-11-20T07:30",
+    "end": "2026-11-20T08:15",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T06:30"
+  },
+  {
+    "id": "ev_064",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-20T09:30",
+    "end": "2026-11-20T11:00",
+    "location": null,
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T22:02",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-18T04:30"
+  },
+  {
+    "id": "ev_065",
+    "title": "Sprint planning",
+    "start": "2026-11-20T13:00",
+    "end": "2026-11-20T15:00",
+    "location": "Room 2A",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_066",
+    "title": "Roadmap review chat with Zoe Novak",
+    "start": "2026-11-20T15:00",
+    "end": "2026-11-20T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-19T15:45",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T17:20"
+  },
+  {
+    "id": "ev_067",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-21T12:00",
+    "end": "2026-11-21T13:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T08:00"
+  },
+  {
+    "id": "ev_068",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-21T14:00",
+    "end": "2026-11-21T15:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-20T12:00"
+  },
+  {
+    "id": "ev_069",
+    "title": "Team volunteering day wrap-up",
+    "start": "2026-11-21T18:30",
+    "end": "2026-11-21T20:30",
+    "location": "Community center",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T12:30"
+  },
+  {
+    "id": "ev_070",
+    "title": "Interview panel",
+    "start": "2026-11-22T11:00",
+    "end": "2026-11-22T12:00",
+    "location": "Room 5A",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T06:00"
+  },
+  {
+    "id": "ev_071",
+    "title": "Lunch with Omar",
+    "start": "2026-11-22T12:30",
+    "end": "2026-11-22T13:30",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T08:30"
+  },
+  {
+    "id": "ev_072",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-23T09:00",
+    "end": "2026-11-23T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T01:00"
+  },
+  {
+    "id": "ev_073",
+    "title": "Team sync",
+    "start": "2026-11-23T12:00",
+    "end": "2026-11-23T12:45",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_074",
+    "title": "Run club with Jules",
+    "start": "2026-11-23T18:00",
+    "end": "2026-11-23T19:00",
+    "location": "Lakefront trail",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_075",
+    "title": "Grocery run",
+    "start": "2026-11-23T20:00",
+    "end": "2026-11-23T20:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T15:00"
+  },
+  {
+    "id": "ev_076",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-24T10:00",
+    "end": "2026-11-24T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_077",
+    "title": "Lunch with Omar",
+    "start": "2026-11-24T12:00",
+    "end": "2026-11-24T13:00",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-23T04:00"
+  },
+  {
+    "id": "ev_078",
+    "title": "Roadmap review chat with Zoe Novak",
+    "start": "2026-11-24T15:00",
+    "end": "2026-11-24T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T15:45"
+  },
+  {
+    "id": "ev_079",
+    "title": "Dry cleaning pickup",
+    "start": "2026-11-24T19:30",
+    "end": "2026-11-24T20:00",
+    "location": "Main St Cleaners",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T16:30"
+  },
+  {
+    "id": "ev_080",
+    "title": "Flight to Denver (BB 4518)",
+    "start": "2026-11-25T07:45",
+    "end": "2026-11-25T10:00",
+    "location": "PDX airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf S7PGEX",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_081",
+    "title": "1:1 with Maya",
+    "start": "2026-11-25T15:30",
+    "end": "2026-11-25T16:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_082",
+    "title": "Run club with Jules",
+    "start": "2026-11-25T18:00",
+    "end": "2026-11-25T19:00",
+    "location": "Lakefront trail",
+    "attendees": [
+      "c03"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T20:05",
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_083",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-26T10:00",
+    "end": "2026-11-26T11:30",
+    "location": null,
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_084",
+    "title": "Thanksgiving dinner",
+    "start": "2026-11-26T17:00",
+    "end": "2026-11-26T21:00",
+    "location": "Denver",
+    "attendees": [
+      "c09",
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T20:00"
+  },
+  {
+    "id": "ev_085",
+    "title": "Brunch with David",
+    "start": "2026-11-27T11:00",
+    "end": "2026-11-27T12:30",
+    "location": "Denver",
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:00"
+  },
+  {
+    "id": "ev_086",
+    "title": "Sprint planning",
+    "start": "2026-11-27T13:00",
+    "end": "2026-11-27T15:00",
+    "location": "Room 2A",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-16T10:00",
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_087",
+    "title": "Lunch with Yuki",
+    "start": "2026-11-28T12:30",
+    "end": "2026-11-28T14:00",
+    "location": "Denver",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:05"
+  },
+  {
+    "id": "ev_088",
+    "title": "Flight back (BB 8824)",
+    "start": "2026-11-29T18:10",
+    "end": "2026-11-29T20:25",
+    "location": "DEN airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf S7PGEX",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_089",
+    "title": "Team sync",
+    "start": "2026-11-30T12:00",
+    "end": "2026-11-30T12:45",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_090",
+    "title": "Run club with Jules",
+    "start": "2026-11-30T18:00",
+    "end": "2026-11-30T19:00",
+    "location": "Lakefront trail",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  }
+]

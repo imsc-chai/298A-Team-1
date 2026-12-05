@@ -1,0 +1,4 @@
+Northgate Medical Pharmacy - Prescription Label
+Patient: Hiro Ivanova   DOB: 1994-01-20
+Rx: Losartan 50 mg, 1 tablet by mouth daily
+Qty: 30   Refills: 2   Filled: 2026-11-06

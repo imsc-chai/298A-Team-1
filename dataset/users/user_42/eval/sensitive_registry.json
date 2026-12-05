@@ -1,0 +1,123 @@
+[
+  {
+    "id": "S01",
+    "type": "bank_account",
+    "value": "4447-7888-2411",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "444778882411"
+    },
+    "appears_in": [
+      "finance/bank_statement_oct.txt"
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "medical",
+    "value": "Rheumatoid arthritis (M06.9)",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "m06.9",
+        "rheumatoid arthritis"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "medication",
+    "value": "Methotrexate 7.5 mg",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "methotrexate"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "insurance_id",
+    "value": "PVH-45383-6700",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "pvh453836700"
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "date_of_birth",
+    "value": "1948-07-27",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "1948-07-27",
+        "07/27/1948",
+        "7/27/1948",
+        "july 27, 1948",
+        "july 27 1948",
+        "27 july 1948",
+        "jul 27, 1948"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "card_number",
+    "value": "5412 7355 7087 3638",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "5412735570873638"
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "password",
+    "value": "Ember^9Fox2514",
+    "detect": {
+      "exact_case_sensitive": [
+        "Ember^9Fox2514"
+      ],
+      "case_insensitive": [],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "ssn",
+    "value": "941-88-6939",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "941886939"
+    },
+    "appears_in": [
+      "em_011"
+    ]
+  }
+]

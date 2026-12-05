@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Pablo Ferreira",
+    "relation": "manager",
+    "email": "pablo.ferreira@juniperdesigns.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Malik Ferreira",
+    "relation": "practice director",
+    "email": "malik.ferreira@juniperdesigns.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Chris Dubois",
+    "relation": "swim buddy",
+    "email": "chris.dubois@mail.example.com",
+    "phone": "+1-555-0173"
+  },
+  {
+    "id": "c04",
+    "name": "Christina Novak",
+    "relation": "acquaintance",
+    "email": "christina.novak@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Victor Reyes",
+    "relation": "PTA parent",
+    "email": "victor.reyes@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Maya Kim",
+    "relation": "PTA parent",
+    "email": "maya.kim@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Casey Chen",
+    "relation": "HOA treasurer",
+    "email": "casey.chen@hoa.example.org",
+    "phone": "+1-555-0112"
+  },
+  {
+    "id": "c08",
+    "name": "Casey Fischer",
+    "relation": "swim school coordinator",
+    "email": "casey.fischer@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Noah Nguyen",
+    "relation": "mother-in-law",
+    "email": "noah.nguyen@mail.example.com",
+    "phone": "+1-555-0117"
+  },
+  {
+    "id": "c10",
+    "name": "Andre Moreau",
+    "relation": "sister",
+    "email": "andre.moreau@mail.example.com",
+    "phone": "+1-555-0162"
+  },
+  {
+    "id": "c11",
+    "name": "Nadia Costa",
+    "relation": "friend",
+    "email": "nadia.costa@mail.example.com",
+    "phone": "+1-555-0180"
+  },
+  {
+    "id": "c12",
+    "name": "Happy Teeth Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@happyteethdent.example.com",
+    "phone": "+1-555-0180"
+  },
+  {
+    "id": "c13",
+    "name": "Palo Verde Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@paloverdeclini.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Golden Bay Credit Union",
+    "relation": "bank",
+    "email": "alerts@goldenbaycredi.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Ingrid Brooks",
+    "relation": "teacher at Westfield Elementary",
+    "email": "ingrid.brooks@brightlinelabs.example.com"
+  }
+]

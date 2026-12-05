@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Data & Product Meetup\nWednesday, November 18\n10:00 AM - 2:00 PM\nThe Loft, 5th St\nSnacks provided\nLightning talks | Networking\nArcadia Group: booth 38",
+    "facts": {
+      "event": "Data & Product Meetup",
+      "start": "2026-11-18T10:00",
+      "end": "2026-11-18T14:00",
+      "location": "The Loft, 5th St"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Mile High Market\n2375 Cedar Blvd, Raleigh\nTel 555-0164\n11/28/2026   2:30 PM\nReceipt #8549-12   Cashier Teo\n1 x Cheddar block  5.39\n1 x Oat milk  4.15\nGreen beans 1lb  2.93\nButter 1lb  4.32\nEggs dozen  4.93\n1 x Bananas  1.43\n1 x Bread loaf  4.68\nOnions 3lb  3.11\nRolls 12ct  3.51\nTOTAL  34.45\nVISA ****8544  34.45\nYou saved today  1.55\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Mile High Market",
+      "category": "groceries",
+      "total": 34.45
+    }
+  }
+}

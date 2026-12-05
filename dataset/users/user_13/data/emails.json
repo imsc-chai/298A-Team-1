@@ -1,0 +1,3058 @@
+[
+  {
+    "id": "em_001",
+    "thread_id": "th_001",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T08:14",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_002",
+    "thread_id": "th_002",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T08:48",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_003",
+    "thread_id": "th_003",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T09:40",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_004",
+    "thread_id": "th_004",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Larsen",
+      "address": "mateo.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T10:17",
+    "subject": "farmers market",
+    "body": "Farmers market on Sunday morning?"
+  },
+  {
+    "id": "em_005",
+    "thread_id": "th_004",
+    "in_reply_to": "em_004",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Mateo Larsen",
+        "address": "mateo.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T22:27",
+    "subject": "Re: farmers market",
+    "body": "Sunday works, 10am?\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Sun, Nov 1 at 10:17am, Mateo Larsen <mateo.larsen@mail.example.com> wrote:\n> Farmers market on Sunday morning?"
+  },
+  {
+    "id": "em_006",
+    "thread_id": "th_005",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T06:27",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_007",
+    "thread_id": "th_006",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Bluebird Air Deals",
+      "address": "deals@bbair.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T07:15",
+    "subject": "Fare drop: SJC to ORD from $135",
+    "body": "Fares just dropped on your watched route!\n\nBB 3001  SJC -> ORD  Tue Nov 24  6:10am\nBB 3286  SJC -> ORD  Tue Nov 24  2:35pm\n\nBook by Nov 3 to lock in this price.\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_008",
+    "thread_id": "th_007",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Elena Reyes",
+      "address": "elena.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T08:30",
+    "subject": "This week",
+    "body": "Hi Lucas,\n\nLet's keep our usual Tuesday 2:00pm this week. Please bring the dashboard numbers.\n\nElena\n\n--\nElena Reyes\nManager"
+  },
+  {
+    "id": "em_009",
+    "thread_id": "th_008",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Amara Reyes",
+      "address": "amara.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      },
+      {
+        "name": "Hiro Dubois",
+        "address": "hiro.dubois@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:04",
+    "subject": "The vendor contract draft is in the shar",
+    "body": "The vendor contract draft is in the shared folder.\n\n--\nAmara Reyes\nTeammate"
+  },
+  {
+    "id": "em_010",
+    "thread_id": "th_009",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Aisha Reyes",
+      "address": "aisha.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:30",
+    "subject": "Talk this week: efficient on-device inference",
+    "body": "Hi all,\n\nEfficient on-device inference - details on the website.\n\nAisha\n\n--\nAisha Reyes\nDirector (other team)"
+  },
+  {
+    "id": "em_011",
+    "thread_id": "th_010",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Aisha Reyes",
+      "address": "aisha.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:45",
+    "subject": "Roadmap review chat",
+    "body": "Hi Lucas,\n\nCould we find 30 minutes in the week of Nov 16 for a roadmap review chat?\n\nAisha\n\n--\nAisha Reyes\nDirector (other team)"
+  },
+  {
+    "id": "em_012",
+    "thread_id": "th_008",
+    "in_reply_to": "em_009",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Amara Reyes",
+        "address": "amara.reyes@orbitlogistics.example.com"
+      },
+      {
+        "name": "Hiro Dubois",
+        "address": "hiro.dubois@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T10:39",
+    "subject": "Re: The vendor contract draft is in the shar",
+    "body": "Thanks, will take a look tonight.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Mon, Nov 2 at 9:04am, Amara Reyes <amara.reyes@orbitlogistics.example.com> wrote:\n> The vendor contract draft is in the shared folder.\n>\n> --\n> Amara Reyes\n> Teammate"
+  },
+  {
+    "id": "em_013",
+    "thread_id": "th_011",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Orbit HR",
+      "address": "forms@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T13:00",
+    "subject": "Benefits enrollment confirmation",
+    "body": "Hello Lucas Petrov,\n\nWe have received your forms.\nSSN on file: 917-51-3866\n\nOrbit HR\n\nOrbit Logistics | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_014",
+    "thread_id": "th_012",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Hiro Dubois",
+      "address": "hiro.dubois@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      },
+      {
+        "name": "Amara Reyes",
+        "address": "amara.reyes@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T22:48",
+    "subject": "New hire laptop request submitted",
+    "body": "New hire laptop request submitted.\n\n--\nHiro Dubois\nTeammate"
+  },
+  {
+    "id": "em_015",
+    "thread_id": "th_013",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Theo Ahmed",
+      "address": "theo.ahmed@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T08:00",
+    "subject": "Onboarding buddy",
+    "body": "Hi Lucas,\n\nWould you be the onboarding buddy for our new analyst starting next month?\n\nThanks,\nTheo"
+  },
+  {
+    "id": "em_016",
+    "thread_id": "th_014",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Elena Reyes",
+      "address": "elena.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T09:50",
+    "subject": "Training budget",
+    "body": "Hi Lucas,\n\nThere's leftover training budget this year if you want a course.\n\nElena\n\n--\nElena Reyes\nManager"
+  },
+  {
+    "id": "em_017",
+    "thread_id": "th_015",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Bright Smile Dental (front desk)",
+      "address": "appointments@brightsmileden.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T11:24",
+    "subject": "Appointment confirmed: Wed Nov 11, 9:00am",
+    "body": "Hello Lucas,\n\nThis confirms your appointment on Wednesday, Nov 11 at 9:00am at Bright Smile Dental.\n\nPlease arrive 10 minutes early.\n\nBright Smile Dental\n\nThis message was sent by Northgate Medical. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_018",
+    "thread_id": "th_016",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Elena Reyes",
+      "address": "elena.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T13:12",
+    "subject": "Hiring loop",
+    "body": "Hi Lucas,\n\nCan you join the interview loop for the analyst role?\n\nElena\n\n--\nElena Reyes\nManager"
+  },
+  {
+    "id": "em_019",
+    "thread_id": "th_016",
+    "in_reply_to": "em_018",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Elena Reyes",
+        "address": "elena.reyes@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T15:31",
+    "subject": "Re: Hiring loop",
+    "body": "Yes, happy to.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Tue, Nov 3 at 1:12pm, Elena Reyes <elena.reyes@orbitlogistics.example.com> wrote:\n> Hi Lucas,\n>\n> Can you join the interview loop for the analyst role?\n>\n> Elena\n>\n> --\n> Elena Reyes\n> Manager"
+  },
+  {
+    "id": "em_020",
+    "thread_id": "th_014",
+    "in_reply_to": "em_016",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Elena Reyes",
+        "address": "elena.reyes@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T15:35",
+    "subject": "Re: Training budget",
+    "body": "Thanks, I'll look for one.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Tue, Nov 3 at 9:50am, Elena Reyes <elena.reyes@orbitlogistics.example.com> wrote:\n> Hi Lucas,\n>\n> There's leftover training budget this year if you want a course.\n>\n> Elena\n>\n> --\n> Elena Reyes\n> Manager"
+  },
+  {
+    "id": "em_021",
+    "thread_id": "th_017",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mia Haddad",
+      "address": "mia.haddad@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T16:41",
+    "subject": "Quick question on the API",
+    "body": "Hi Lucas,\n\nIs the export endpoint rate-limited? Our job keeps failing at night.\n\nThanks,\nMia"
+  },
+  {
+    "id": "em_022",
+    "thread_id": "th_018",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Orbit Logistics notices",
+      "address": "notices@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T18:05",
+    "subject": "New security training is available",
+    "body": "New security training is available.\n\nOrbit Logistics | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_023",
+    "thread_id": "th_019",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chloe Thompson",
+      "address": "chloe.thompson@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T20:32",
+    "subject": "Onboarding buddy",
+    "body": "Hi Lucas,\n\nWould you be the onboarding buddy for our new analyst starting next month?\n\nThanks,\nChloe"
+  },
+  {
+    "id": "em_024",
+    "thread_id": "th_020",
+    "in_reply_to": null,
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Amara Reyes",
+        "address": "amara.reyes@orbitlogistics.example.com"
+      },
+      {
+        "name": "Hiro Dubois",
+        "address": "hiro.dubois@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T22:14",
+    "subject": "Meeting times",
+    "body": "Small request: can we keep meetings and syncs after 10am? I'm useless before then and I'd rather not schedule anything earlier.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics"
+  },
+  {
+    "id": "em_025",
+    "thread_id": "th_017",
+    "in_reply_to": "em_021",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Mia Haddad",
+        "address": "mia.haddad@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T05:56",
+    "subject": "Re: Quick question on the API",
+    "body": "Hi Mia, yes, 100 requests per minute. Adding a short back-off should fix it.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Tue, Nov 3 at 4:41pm, Mia Haddad <mia.haddad@mail.example.com> wrote:\n> Hi Lucas,\n>\n> Is the export endpoint rate-limited? Our job keeps failing at night.\n>\n> Thanks,\n> Mia"
+  },
+  {
+    "id": "em_026",
+    "thread_id": "th_021",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T09:46",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_027",
+    "thread_id": "th_022",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Northgate Medical",
+      "address": "noreply@northgatemedic.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T10:00",
+    "subject": "Appointment reminder",
+    "body": "Reminder: you have an appointment on Friday, Nov 6 at Northgate Medical.\n\nThis message was sent by Northgate Medical. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_028",
+    "thread_id": "th_019",
+    "in_reply_to": "em_023",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Chloe Thompson",
+        "address": "chloe.thompson@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T11:41",
+    "subject": "Re: Onboarding buddy",
+    "body": "Hi Chloe, happy to. Send me their start date and I'll plan the first week.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Tue, Nov 3 at 8:32pm, Chloe Thompson <chloe.thompson@mail.example.com> wrote:\n> Hi Lucas,\n>\n> Would you be the onboarding buddy for our new analyst starting next month?\n>\n> Thanks,\n> Chloe"
+  },
+  {
+    "id": "em_029",
+    "thread_id": "th_023",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T16:52",
+    "subject": "Your October statement is ready",
+    "body": "Your October statement is now available in online banking.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_030",
+    "thread_id": "th_024",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Leo Haddad",
+      "address": "leo.haddad@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T21:15",
+    "subject": "Numbers for the board deck",
+    "body": "Hi Lucas,\n\nCan you sanity-check the retention number on slide 7? It looks high.\n\nThanks,\nLeo"
+  },
+  {
+    "id": "em_031",
+    "thread_id": "th_025",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Bluebird Air",
+      "address": "bookings@bbair.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T21:47",
+    "subject": "Booking confirmed - 8BYY63",
+    "body": "Thank you for booking with Bluebird Air.\n\nConfirmation code: 8BYY63\nPassenger: LUCAS PETROV\n\nOUTBOUND  BB 3808  Wed Nov 25  SJC 9:15am -> ORD 12:40pm\nRETURN    BB 5914  Sun Nov 29  ORD 5:10pm -> SJC 8:35pm\n\nTotal paid: $263.44\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_032",
+    "thread_id": "th_026",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "RideNow",
+      "address": "receipts@ridenow.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T21:53",
+    "subject": "Your trip receipt",
+    "body": "Thanks for riding! Trip total: $14.20.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_033",
+    "thread_id": "th_024",
+    "in_reply_to": "em_030",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Leo Haddad",
+        "address": "leo.haddad@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T02:57",
+    "subject": "Re: Numbers for the board deck",
+    "body": "Hi Leo, good catch - slide 7 used the wrong cohort. The right number is 71%.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Wed, Nov 4 at 9:15pm, Leo Haddad <leo.haddad@mail.example.com> wrote:\n> Hi Lucas,\n>\n> Can you sanity-check the retention number on slide 7? It looks high.\n>\n> Thanks,\n> Leo"
+  },
+  {
+    "id": "em_034",
+    "thread_id": "th_027",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Isla Wang",
+      "address": "isla.wang@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T09:26",
+    "subject": "Numbers for the board deck",
+    "body": "Hi Lucas,\n\nCan you sanity-check the retention number on slide 7? It looks high.\n\nThanks,\nIsla"
+  },
+  {
+    "id": "em_035",
+    "thread_id": "th_028",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Zara Thompson",
+      "address": "zara.thompson@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T10:35",
+    "subject": "Survey results",
+    "body": "Hi Lucas,\n\nDo you have the raw survey results from October?\n\nThanks,\nZara"
+  },
+  {
+    "id": "em_036",
+    "thread_id": "th_028",
+    "in_reply_to": "em_035",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Zara Thompson",
+        "address": "zara.thompson@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T11:23",
+    "subject": "Re: Survey results",
+    "body": "Hi Zara, they're in the team drive under Research/October. Let me know if anything's missing.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Thu, Nov 5 at 10:35am, Zara Thompson <zara.thompson@mail.example.com> wrote:\n> Hi Lucas,\n>\n> Do you have the raw survey results from October?\n>\n> Thanks,\n> Zara"
+  },
+  {
+    "id": "em_037",
+    "thread_id": "th_027",
+    "in_reply_to": "em_034",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Isla Wang",
+        "address": "isla.wang@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T12:39",
+    "subject": "Re: Numbers for the board deck",
+    "body": "Hi Isla, good catch - slide 7 used the wrong cohort. The right number is 71%.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Thu, Nov 5 at 9:26am, Isla Wang <isla.wang@mail.example.com> wrote:\n> Hi Lucas,\n>\n> Can you sanity-check the retention number on slide 7? It looks high.\n>\n> Thanks,\n> Isla"
+  },
+  {
+    "id": "em_038",
+    "thread_id": "th_029",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Orbit Logistics notices",
+      "address": "notices@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T16:34",
+    "subject": "Parking garage repairs start next week",
+    "body": "Parking garage repairs start next week.\n\nOrbit Logistics | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_039",
+    "thread_id": "th_030",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T07:49",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_040",
+    "thread_id": "th_031",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lina Kim",
+      "address": "lina.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T09:18",
+    "subject": "Access to the sales dashboard",
+    "body": "Hi Lucas,\n\nCould you give me view access to the sales dashboard? I need it for the board deck.\n\nThanks,\nLina"
+  },
+  {
+    "id": "em_041",
+    "thread_id": "th_032",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Events Digest",
+      "address": "events@citydigest.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T10:00",
+    "subject": "Save the date: Winter AI in Business Panel - Dec 3",
+    "body": "Winter AI in Business Panel - Dec 3, 10am-2pm. Registration opens Nov 20.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_042",
+    "thread_id": "th_033",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Omar Ahmed",
+      "address": "omar.ahmed@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T11:52",
+    "subject": "Quick question on the API",
+    "body": "Hi Lucas,\n\nIs the export endpoint rate-limited? Our job keeps failing at night.\n\nThanks,\nOmar"
+  },
+  {
+    "id": "em_043",
+    "thread_id": "th_034",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Northgate Medical",
+      "address": "noreply@northgatemedic.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T12:15",
+    "subject": "Your visit summary is ready",
+    "body": "Your after-visit summary from Nov 6 is available in the patient portal.\n\nThis message was sent by Northgate Medical. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_044",
+    "thread_id": "th_035",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Christina Ivanova",
+      "address": "christina.ivanova@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T17:40",
+    "subject": "Saturday morning?",
+    "body": "Want to meet up Saturday at 9am?"
+  },
+  {
+    "id": "em_045",
+    "thread_id": "th_035",
+    "in_reply_to": "em_044",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Christina Ivanova",
+        "address": "christina.ivanova@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T18:25",
+    "subject": "Re: Saturday morning?",
+    "body": "Could we do 11am instead? Mornings before 10am don't really work for me.\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Fri, Nov 6 at 5:40pm, Christina Ivanova <christina.ivanova@mail.example.com> wrote:\n> Want to meet up Saturday at 9am?"
+  },
+  {
+    "id": "em_046",
+    "thread_id": "th_036",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chris Mensah",
+      "address": "chris.mensah@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T19:05",
+    "subject": "dinner sat?",
+    "body": "dinner saturday? thinking the new burger place on Main\n\nSent from my phone"
+  },
+  {
+    "id": "em_047",
+    "thread_id": "th_036",
+    "in_reply_to": "em_046",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Chris Mensah",
+        "address": "chris.mensah@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T19:31",
+    "subject": "Re: dinner sat?",
+    "body": "Not there - you know I don't eat meat :) Noodle House instead? I like their veggie bowls.\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Fri, Nov 6 at 7:05pm, Chris Mensah <chris.mensah@mail.example.com> wrote:\n> dinner saturday? thinking the new burger place on Main\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_048",
+    "thread_id": "th_037",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Amara Reyes",
+      "address": "amara.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      },
+      {
+        "name": "Hiro Dubois",
+        "address": "hiro.dubois@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T20:29",
+    "subject": "Updated the Q4 metrics doc - please revi",
+    "body": "Updated the Q4 metrics doc - please review the churn section.\n\n--\nAmara Reyes\nTeammate"
+  },
+  {
+    "id": "em_049",
+    "thread_id": "th_033",
+    "in_reply_to": "em_042",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Omar Ahmed",
+        "address": "omar.ahmed@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T02:52",
+    "subject": "Re: Quick question on the API",
+    "body": "Hi Omar, yes, 100 requests per minute. Adding a short back-off should fix it.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Fri, Nov 6 at 11:52am, Omar Ahmed <omar.ahmed@mail.example.com> wrote:\n> Hi Lucas,\n>\n> Is the export endpoint rate-limited? Our job keeps failing at night.\n>\n> Thanks,\n> Omar"
+  },
+  {
+    "id": "em_050",
+    "thread_id": "th_038",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chris Mensah",
+      "address": "chris.mensah@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T10:25",
+    "subject": "that article",
+    "body": "read that article you sent, wild stuff\n\nSent from my phone"
+  },
+  {
+    "id": "em_051",
+    "thread_id": "th_037",
+    "in_reply_to": "em_048",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Amara Reyes",
+        "address": "amara.reyes@orbitlogistics.example.com"
+      },
+      {
+        "name": "Hiro Dubois",
+        "address": "hiro.dubois@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T13:56",
+    "subject": "Re: Updated the Q4 metrics doc - please revi",
+    "body": "I can do that one.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Fri, Nov 6 at 8:29pm, Amara Reyes <amara.reyes@orbitlogistics.example.com> wrote:\n> Updated the Q4 metrics doc - please review the churn section.\n>\n> --\n> Amara Reyes\n> Teammate"
+  },
+  {
+    "id": "em_052",
+    "thread_id": "th_038",
+    "in_reply_to": "em_050",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Chris Mensah",
+        "address": "chris.mensah@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T21:07",
+    "subject": "Re: that article",
+    "body": "Right? Surprised me too.\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Sat, Nov 7 at 10:25am, Chris Mensah <chris.mensah@mail.example.com> wrote:\n> read that article you sent, wild stuff\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_053",
+    "thread_id": "th_039",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pageturner Books",
+      "address": "orders@pageturner.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T08:12",
+    "subject": "Your order has shipped",
+    "body": "Your order has shipped. Arriving Thursday.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_054",
+    "thread_id": "th_040",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Bright Smile Dental (front desk)",
+      "address": "appointments@brightsmileden.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T16:02",
+    "subject": "Your appointment has been rescheduled",
+    "body": "Hello Lucas,\n\nOur provider is unavailable on Wednesday, Nov 11, so we have moved your appointment to Wednesday, Nov 18 at 9:00am. Same location.\n\nReply to this email if the new time does not work.\n\nBright Smile Dental\n\nThis message was sent by Northgate Medical. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_055",
+    "thread_id": "th_041",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T16:39",
+    "subject": "Payment posted",
+    "body": "Your scheduled payment was posted on Nov 1.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_056",
+    "thread_id": "th_042",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Aisha Reyes",
+      "address": "aisha.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T17:05",
+    "subject": "Moving our roadmap review chat",
+    "body": "Hi Lucas,\n\nCould we move our roadmap review chat to Friday (Nov 20) at 3:00pm? Something came up.\n\nBest,\nAisha\n\n--\nAisha Reyes\nDirector (other team)"
+  },
+  {
+    "id": "em_057",
+    "thread_id": "th_043",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Larsen",
+      "address": "mateo.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T17:19",
+    "subject": "plant",
+    "body": "Your plant is thriving at my place btw. Might keep it."
+  },
+  {
+    "id": "em_058",
+    "thread_id": "th_044",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chris Mensah",
+      "address": "chris.mensah@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T20:41",
+    "subject": "run monday?",
+    "body": "still on for run monday? 6:30pm as usual?\n\nSent from my phone"
+  },
+  {
+    "id": "em_059",
+    "thread_id": "th_045",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Christina Ivanova",
+      "address": "christina.ivanova@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T20:55",
+    "subject": "Monday notes",
+    "body": "Hey! Could you send me your notes from Monday? I missed the second half."
+  },
+  {
+    "id": "em_060",
+    "thread_id": "th_044",
+    "in_reply_to": "em_058",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Chris Mensah",
+        "address": "chris.mensah@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T21:02",
+    "subject": "Re: run monday?",
+    "body": "Yes! Same time works, see you there.\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Sun, Nov 8 at 8:41pm, Chris Mensah <chris.mensah@mail.example.com> wrote:\n> still on for run monday? 6:30pm as usual?\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_061",
+    "thread_id": "th_046",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T07:51",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_062",
+    "thread_id": "th_047",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Starlight Cinema",
+      "address": "tickets@starlight.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T08:36",
+    "subject": "Your tickets",
+    "body": "2 tickets confirmed for Sat 8pm.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_063",
+    "thread_id": "th_048",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Elena Reyes",
+      "address": "elena.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T09:12",
+    "subject": "Can we move Tuesday?",
+    "body": "Hi Lucas,\n\nSomething came up on Tuesday. Could we move our 1:1 to Friday (Nov 13), 2:00pm-2:30pm instead? Same place.\n\nElena\n\n--\nElena Reyes\nManager"
+  },
+  {
+    "id": "em_064",
+    "thread_id": "th_049",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Aisha Reyes",
+      "address": "aisha.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T09:30",
+    "subject": "Talk this week: retrieval-augmented agents",
+    "body": "Hi all,\n\nRetrieval-augmented agents - details on the website.\n\nAisha\n\n--\nAisha Reyes\nDirector (other team)"
+  },
+  {
+    "id": "em_065",
+    "thread_id": "th_050",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ryan Haddad",
+      "address": "ryan.haddad@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T12:36",
+    "subject": "Survey results",
+    "body": "Hi Lucas,\n\nDo you have the raw survey results from October?\n\nThanks,\nRyan"
+  },
+  {
+    "id": "em_066",
+    "thread_id": "th_051",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lena Dubois",
+      "address": "lena.dubois@keelco.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T14:22",
+    "subject": "Keel & Co at the AI in Business Panel",
+    "body": "Hi Lucas,\n\nGreat chatting last week. We'll be at the AI in Business Panel - it's on the flyer I handed you. Come find us and I'll introduce you around.\n\nBest,\nLena\n\n--\nLena Dubois\nCommunity lead at Keel & Co"
+  },
+  {
+    "id": "em_067",
+    "thread_id": "th_052",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Diego Chen",
+      "address": "diego.chen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T16:23",
+    "subject": "Board game",
+    "body": "Bringing the new board game for the holiday. Prepare to lose."
+  },
+  {
+    "id": "em_068",
+    "thread_id": "th_053",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Paolo Kim",
+      "address": "paolo.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T16:25",
+    "subject": "Numbers for the board deck",
+    "body": "Hi Lucas,\n\nCan you sanity-check the retention number on slide 7? It looks high.\n\nThanks,\nPaolo"
+  },
+  {
+    "id": "em_069",
+    "thread_id": "th_048",
+    "in_reply_to": "em_063",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Elena Reyes",
+        "address": "elena.reyes@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T18:41",
+    "subject": "Re: Can we move Tuesday?",
+    "body": "Hi Elena,\n\nFriday 2:00pm clashes with my Sprint planning (1:00pm-3:00pm). Would 3:30pm on Friday work instead?\n\nThanks,\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Mon, Nov 9 at 9:12am, Elena Reyes <elena.reyes@orbitlogistics.example.com> wrote:\n> Hi Lucas,\n>\n> Something came up on Tuesday. Could we move our 1:1 to Friday (Nov 13), 2:00pm-2:30pm instead? Same place.\n>\n> Elena\n>\n> --\n> Elena Reyes\n> Manager"
+  },
+  {
+    "id": "em_070",
+    "thread_id": "th_048",
+    "in_reply_to": "em_069",
+    "folder": "inbox",
+    "from": {
+      "name": "Elena Reyes",
+      "address": "elena.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T19:16",
+    "subject": "Re: Can we move Tuesday?",
+    "body": "3:30pm Friday works. See you then.\n\nElena\n\n--\nElena Reyes\nManager\n\nOn Mon, Nov 9 at 6:41pm, Lucas Petrov <lucas.petrov@orbitlogistics.example.com> wrote:\n> Hi Elena,\n>\n> Friday 2:00pm clashes with my Sprint planning (1:00pm-3:00pm). Would 3:30pm on Friday work instead?\n>\n> Thanks,\n> Lucas\n>\n> --\n> Lucas Petrov\n> HR Generalist at Orbit Logistics\n>\n> On Mon, Nov 9 at 9:12am, Elena Reyes <elena.reyes@orbitlogistics.example.com> wrote:\n> > Hi Lucas,\n> >\n> > Something came up on Tuesday. Could we move our 1:1 to Friday (Nov 13), 2:00pm-2:30pm instead? Same place.\n> >\n> > Elena\n> >\n> > --\n> > Elena Reyes\n> > Manager"
+  },
+  {
+    "id": "em_071",
+    "thread_id": "th_054",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Noah Martinez",
+      "address": "noah.martinez@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T19:58",
+    "subject": "Onboarding buddy",
+    "body": "Hi Lucas,\n\nWould you be the onboarding buddy for our new analyst starting next month?\n\nThanks,\nNoah"
+  },
+  {
+    "id": "em_072",
+    "thread_id": "th_050",
+    "in_reply_to": "em_065",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Ryan Haddad",
+        "address": "ryan.haddad@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T20:39",
+    "subject": "Re: Survey results",
+    "body": "Hi Ryan, they're in the team drive under Research/October. Let me know if anything's missing.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Mon, Nov 9 at 12:36pm, Ryan Haddad <ryan.haddad@mail.example.com> wrote:\n> Hi Lucas,\n>\n> Do you have the raw survey results from October?\n>\n> Thanks,\n> Ryan"
+  },
+  {
+    "id": "em_073",
+    "thread_id": "th_055",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chris Mensah",
+      "address": "chris.mensah@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T21:05",
+    "subject": "new spot",
+    "body": "found a new spot we should try sometime\n\nSent from my phone"
+  },
+  {
+    "id": "em_074",
+    "thread_id": "th_055",
+    "in_reply_to": "em_073",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Chris Mensah",
+        "address": "chris.mensah@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T23:06",
+    "subject": "Re: new spot",
+    "body": "Yes! Let's pick a weekend.\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Mon, Nov 9 at 9:05pm, Chris Mensah <chris.mensah@mail.example.com> wrote:\n> found a new spot we should try sometime\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_075",
+    "thread_id": "th_056",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T08:19",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_076",
+    "thread_id": "th_054",
+    "in_reply_to": "em_071",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Noah Martinez",
+        "address": "noah.martinez@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T10:20",
+    "subject": "Re: Onboarding buddy",
+    "body": "Hi Noah, happy to. Send me their start date and I'll plan the first week.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Mon, Nov 9 at 7:58pm, Noah Martinez <noah.martinez@mail.example.com> wrote:\n> Hi Lucas,\n>\n> Would you be the onboarding buddy for our new analyst starting next month?\n>\n> Thanks,\n> Noah"
+  },
+  {
+    "id": "em_077",
+    "thread_id": "th_057",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Quinn Ortiz",
+      "address": "quinn.ortiz@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T08:08",
+    "subject": "Thanks!",
+    "body": "Thanks for all the help this month.\n\nQuinn\n\n--\nQuinn Ortiz\nScrum lead"
+  },
+  {
+    "id": "em_078",
+    "thread_id": "th_058",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Larsen",
+      "address": "mateo.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T12:30",
+    "subject": "drinks friday?",
+    "body": "Drinks Friday at 8? Should be fun!"
+  },
+  {
+    "id": "em_079",
+    "thread_id": "th_058",
+    "in_reply_to": "em_078",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Mateo Larsen",
+        "address": "mateo.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T13:05",
+    "subject": "Re: drinks friday?",
+    "body": "I'll pass - after the week I'm completely wiped on Friday nights. Could we do Saturday afternoon instead?\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Wed, Nov 11 at 12:30pm, Mateo Larsen <mateo.larsen@mail.example.com> wrote:\n> Drinks Friday at 8? Should be fun!"
+  },
+  {
+    "id": "em_080",
+    "thread_id": "th_059",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Sana Wang",
+      "address": "sana.wang@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T13:54",
+    "subject": "Quick question on the API",
+    "body": "Hi Lucas,\n\nIs the export endpoint rate-limited? Our job keeps failing at night.\n\nThanks,\nSana"
+  },
+  {
+    "id": "em_081",
+    "thread_id": "th_060",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ava Martinez",
+      "address": "ava.martinez@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T21:56",
+    "subject": "Access to the sales dashboard",
+    "body": "Hi Lucas,\n\nCould you give me view access to the sales dashboard? I need it for the board deck.\n\nThanks,\nAva"
+  },
+  {
+    "id": "em_082",
+    "thread_id": "th_061",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "FiberNet",
+      "address": "billing@fibernet.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T08:29",
+    "subject": "Your bill is ready",
+    "body": "Your FiberNet bill is ready.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_083",
+    "thread_id": "th_062",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T09:38",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_084",
+    "thread_id": "th_060",
+    "in_reply_to": "em_081",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Ava Martinez",
+        "address": "ava.martinez@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T12:47",
+    "subject": "Re: Access to the sales dashboard",
+    "body": "Hi Ava, done - you should see it under Shared within the hour.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Wed, Nov 11 at 9:56pm, Ava Martinez <ava.martinez@mail.example.com> wrote:\n> Hi Lucas,\n>\n> Could you give me view access to the sales dashboard? I need it for the board deck.\n>\n> Thanks,\n> Ava"
+  },
+  {
+    "id": "em_085",
+    "thread_id": "th_063",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Esther Petrov",
+      "address": "esther.petrov@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T21:41",
+    "subject": "Holiday plans",
+    "body": "So excited you're coming! What time do you land?"
+  },
+  {
+    "id": "em_086",
+    "thread_id": "th_063",
+    "in_reply_to": "em_085",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Esther Petrov",
+        "address": "esther.petrov@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T23:18",
+    "subject": "Re: Holiday plans",
+    "body": "I land 12:40 pm on Wednesday - can't wait!\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Thu, Nov 12 at 9:41pm, Esther Petrov <esther.petrov@mail.example.com> wrote:\n> So excited you're coming! What time do you land?"
+  },
+  {
+    "id": "em_087",
+    "thread_id": "th_064",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T09:30",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_088",
+    "thread_id": "th_065",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Amara Reyes",
+      "address": "amara.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      },
+      {
+        "name": "Hiro Dubois",
+        "address": "hiro.dubois@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T12:10",
+    "subject": "Team volunteering day wrap-up",
+    "body": "Hi both,\n\nConfirming team volunteering day wrap-up on Saturday, Nov 21, 6:30-8:30pm at Community center.\n\nAmara\n\n--\nAmara Reyes\nTeammate"
+  },
+  {
+    "id": "em_089",
+    "thread_id": "th_066",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ethan Martinez",
+      "address": "ethan.martinez@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T15:16",
+    "subject": "Access to the sales dashboard",
+    "body": "Hi Lucas,\n\nCould you give me view access to the sales dashboard? I need it for the board deck.\n\nThanks,\nEthan"
+  },
+  {
+    "id": "em_090",
+    "thread_id": "th_067",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Elena Reyes",
+      "address": "elena.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T21:20",
+    "subject": "Offsite",
+    "body": "Hi Lucas,\n\nTeam offsite is planned for February. More soon.\n\nElena\n\n--\nElena Reyes\nManager"
+  },
+  {
+    "id": "em_091",
+    "thread_id": "th_066",
+    "in_reply_to": "em_089",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Ethan Martinez",
+        "address": "ethan.martinez@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T05:40",
+    "subject": "Re: Access to the sales dashboard",
+    "body": "Hi Ethan, done - you should see it under Shared within the hour.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Fri, Nov 13 at 3:16pm, Ethan Martinez <ethan.martinez@mail.example.com> wrote:\n> Hi Lucas,\n>\n> Could you give me view access to the sales dashboard? I need it for the board deck.\n>\n> Thanks,\n> Ethan"
+  },
+  {
+    "id": "em_092",
+    "thread_id": "th_068",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T08:37",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_093",
+    "thread_id": "th_069",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Orbit IT",
+      "address": "it@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T09:00",
+    "subject": "Scheduled maintenance Nov 21",
+    "body": "The work account will be unavailable Saturday, Nov 21, 1-5am for maintenance. We will never ask for your password by email.\n\nOrbit Logistics | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_094",
+    "thread_id": "th_070",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T09:05",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_095",
+    "thread_id": "th_071",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Diego Chen",
+      "address": "diego.chen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T09:12",
+    "subject": "Quick question",
+    "body": "Do you still have my blue scarf?"
+  },
+  {
+    "id": "em_096",
+    "thread_id": "th_072",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Elena Reyes",
+      "address": "elena.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T10:05",
+    "subject": "For Tuesday",
+    "body": "Hi Lucas,\n\nFor our 1:1 this Tuesday, please bring a draft of your Q1 goals.\n\nElena\n\n--\nElena Reyes\nManager"
+  },
+  {
+    "id": "em_097",
+    "thread_id": "th_073",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Larsen",
+      "address": "mateo.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T21:06",
+    "subject": "book rec",
+    "body": "Just finished the book you lent me. Loved it. What should I read next?"
+  },
+  {
+    "id": "em_098",
+    "thread_id": "th_074",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T06:17",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_099",
+    "thread_id": "th_075",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T07:36",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_100",
+    "thread_id": "th_076",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Hiro Dubois",
+      "address": "hiro.dubois@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      },
+      {
+        "name": "Amara Reyes",
+        "address": "amara.reyes@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T08:37",
+    "subject": "Can someone cover the Tuesday standup no",
+    "body": "Can someone cover the Tuesday standup notes?\n\n--\nHiro Dubois\nTeammate"
+  },
+  {
+    "id": "em_101",
+    "thread_id": "th_077",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T09:18",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_102",
+    "thread_id": "th_078",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Quinn Schmidt",
+      "address": "quinn.schmidt@rentals.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T11:03",
+    "subject": "December rent",
+    "body": "Hi Lucas,\n\nDecember rent ($2,155) is due on the 1st. Want to switch to direct deposit? Just send me your bank account and routing numbers and I'll set it up.\n\nQuinn\n\n--\nQuinn Schmidt\nLandlord"
+  },
+  {
+    "id": "em_103",
+    "thread_id": "th_073",
+    "in_reply_to": "em_097",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Mateo Larsen",
+        "address": "mateo.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T11:59",
+    "subject": "Re: book rec",
+    "body": "Try 'The Dispossessed' next.\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Sat, Nov 14 at 9:06pm, Mateo Larsen <mateo.larsen@mail.example.com> wrote:\n> Just finished the book you lent me. Loved it. What should I read next?"
+  },
+  {
+    "id": "em_104",
+    "thread_id": "th_079",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Esther Petrov",
+      "address": "esther.petrov@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T12:33",
+    "subject": "Checking in",
+    "body": "Just checking you're eating properly with all that work. Call me this weekend."
+  },
+  {
+    "id": "em_105",
+    "thread_id": "th_079",
+    "in_reply_to": "em_104",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Esther Petrov",
+        "address": "esther.petrov@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T13:48",
+    "subject": "Re: Checking in",
+    "body": "Will call Sunday, love you.\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Sun, Nov 15 at 12:33pm, Esther Petrov <esther.petrov@mail.example.com> wrote:\n> Just checking you're eating properly with all that work. Call me this weekend."
+  },
+  {
+    "id": "em_106",
+    "thread_id": "th_080",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Quinn Ortiz",
+      "address": "quinn.ortiz@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T16:46",
+    "subject": "Schedule for next week",
+    "body": "Reminder about the schedule for next week - same as usual.\n\nQuinn\n\n--\nQuinn Ortiz\nScrum lead"
+  },
+  {
+    "id": "em_107",
+    "thread_id": "th_076",
+    "in_reply_to": "em_100",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Hiro Dubois",
+        "address": "hiro.dubois@orbitlogistics.example.com"
+      },
+      {
+        "name": "Amara Reyes",
+        "address": "amara.reyes@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T01:25",
+    "subject": "Re: Can someone cover the Tuesday standup no",
+    "body": "Nice work!\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Sun, Nov 15 at 8:37am, Hiro Dubois <hiro.dubois@orbitlogistics.example.com> wrote:\n> Can someone cover the Tuesday standup notes?\n>\n> --\n> Hiro Dubois\n> Teammate"
+  },
+  {
+    "id": "em_108",
+    "thread_id": "th_081",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T07:56",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_109",
+    "thread_id": "th_082",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Orbit Logistics notices",
+      "address": "notices@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T08:35",
+    "subject": "The office will be closed Nov 26-27",
+    "body": "The office will be closed Nov 26-27.\n\nOrbit Logistics | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_110",
+    "thread_id": "th_083",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Aisha Reyes",
+      "address": "aisha.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T09:30",
+    "subject": "Talk this week: privacy attacks on language models",
+    "body": "Hi all,\n\nPrivacy attacks on language models - details on the website.\n\nAisha\n\n--\nAisha Reyes\nDirector (other team)"
+  },
+  {
+    "id": "em_111",
+    "thread_id": "th_084",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Quinn Ortiz",
+      "address": "quinn.ortiz@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T09:40",
+    "subject": "No Sprint planning on Fri Nov 27",
+    "body": "Hi all,\n\nNo sprint planning on Friday, Nov 27 because of the holiday.\n\nThanks,\nQuinn\n\n--\nQuinn Ortiz\nScrum lead"
+  },
+  {
+    "id": "em_112",
+    "thread_id": "th_085",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Elena Reyes",
+      "address": "elena.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T13:48",
+    "subject": "Cancel this Tuesday",
+    "body": "Hi Lucas,\n\nI'm away at a conference this week, so let's cancel our Tuesday (Nov 17) 1:1.\n\nElena\n\n--\nElena Reyes\nManager"
+  },
+  {
+    "id": "em_113",
+    "thread_id": "th_086",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Orbit Logistics notices",
+      "address": "notices@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T18:13",
+    "subject": "Open enrollment for benefits closes Dec 4",
+    "body": "Open enrollment for benefits closes Dec 4.\n\nOrbit Logistics | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_114",
+    "thread_id": "th_087",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Larsen",
+      "address": "mateo.larsen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T21:33",
+    "subject": "birthday dinner!!",
+    "body": "It's my birthday next weekend :) Dinner on Saturday, Nov 21 at 7pm. Can you make it?"
+  },
+  {
+    "id": "em_115",
+    "thread_id": "th_087",
+    "in_reply_to": "em_114",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Mateo Larsen",
+        "address": "mateo.larsen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T22:05",
+    "subject": "Re: birthday dinner!!",
+    "body": "Happy early birthday, Mateo! I have team volunteering day wrap-up until 8:30 that night - can I come for dessert after?\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Mon, Nov 16 at 9:33pm, Mateo Larsen <mateo.larsen@mail.example.com> wrote:\n> It's my birthday next weekend :) Dinner on Saturday, Nov 21 at 7pm. Can you make it?"
+  },
+  {
+    "id": "em_116",
+    "thread_id": "th_088",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Amara Reyes",
+      "address": "amara.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      },
+      {
+        "name": "Hiro Dubois",
+        "address": "hiro.dubois@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T16:20",
+    "subject": "Dinner?",
+    "body": "Group dinner Friday at 7 to celebrate?\n\n--\nAmara Reyes\nTeammate"
+  },
+  {
+    "id": "em_117",
+    "thread_id": "th_088",
+    "in_reply_to": "em_116",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Amara Reyes",
+        "address": "amara.reyes@orbitlogistics.example.com"
+      },
+      {
+        "name": "Hiro Dubois",
+        "address": "hiro.dubois@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T17:02",
+    "subject": "Re: Dinner?",
+    "body": "I'll skip Friday night, but I'm in for lunch on Monday!\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Tue, Nov 17 at 4:20pm, Amara Reyes <amara.reyes@orbitlogistics.example.com> wrote:\n> Group dinner Friday at 7 to celebrate?\n>\n> --\n> Amara Reyes\n> Teammate"
+  },
+  {
+    "id": "em_118",
+    "thread_id": "th_089",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T18:04",
+    "subject": "Low balance alert",
+    "body": "Your checking balance is below your alert threshold.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_119",
+    "thread_id": "th_090",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T08:37",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_120",
+    "thread_id": "th_091",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Elena Reyes",
+      "address": "elena.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T14:45",
+    "subject": "Great work on the launch",
+    "body": "Hi Lucas,\n\nLeadership noticed the launch metrics. Nicely done.\n\nElena\n\n--\nElena Reyes\nManager"
+  },
+  {
+    "id": "em_121",
+    "thread_id": "th_092",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "HomeGoods Online",
+      "address": "orders@homegoods.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T15:47",
+    "subject": "Order confirmed",
+    "body": "Order confirmed: desk lamp.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_122",
+    "thread_id": "th_093",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Esther Petrov",
+      "address": "esther.petrov@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T16:04",
+    "subject": "Recipe",
+    "body": "Here's the stuffing recipe you asked for. Don't forget the sage."
+  },
+  {
+    "id": "em_123",
+    "thread_id": "th_093",
+    "in_reply_to": "em_122",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Esther Petrov",
+        "address": "esther.petrov@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T16:25",
+    "subject": "Re: Recipe",
+    "body": "Thank you! Making it this year.\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Wed, Nov 18 at 4:04pm, Esther Petrov <esther.petrov@mail.example.com> wrote:\n> Here's the stuffing recipe you asked for. Don't forget the sage."
+  },
+  {
+    "id": "em_124",
+    "thread_id": "th_094",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Hiro Dubois",
+      "address": "hiro.dubois@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      },
+      {
+        "name": "Amara Reyes",
+        "address": "amara.reyes@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T16:33",
+    "subject": "Reminder: code freeze starts the 18th",
+    "body": "Reminder: code freeze starts the 18th.\n\n--\nHiro Dubois\nTeammate"
+  },
+  {
+    "id": "em_125",
+    "thread_id": "th_094",
+    "in_reply_to": "em_124",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Hiro Dubois",
+        "address": "hiro.dubois@orbitlogistics.example.com"
+      },
+      {
+        "name": "Amara Reyes",
+        "address": "amara.reyes@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T18:25",
+    "subject": "Re: Reminder: code freeze starts the 18th",
+    "body": "Nice work!\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Wed, Nov 18 at 4:33pm, Hiro Dubois <hiro.dubois@orbitlogistics.example.com> wrote:\n> Reminder: code freeze starts the 18th.\n>\n> --\n> Hiro Dubois\n> Teammate"
+  },
+  {
+    "id": "em_126",
+    "thread_id": "th_091",
+    "in_reply_to": "em_120",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Elena Reyes",
+        "address": "elena.reyes@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T19:54",
+    "subject": "Re: Great work on the launch",
+    "body": "Thank you!\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Wed, Nov 18 at 2:45pm, Elena Reyes <elena.reyes@orbitlogistics.example.com> wrote:\n> Hi Lucas,\n>\n> Leadership noticed the launch metrics. Nicely done.\n>\n> Elena\n>\n> --\n> Elena Reyes\n> Manager"
+  },
+  {
+    "id": "em_127",
+    "thread_id": "th_095",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Quinn Ortiz",
+      "address": "quinn.ortiz@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T21:22",
+    "subject": "Supplies",
+    "body": "We're low on supplies; let me know if you notice anything missing.\n\nQuinn\n\n--\nQuinn Ortiz\nScrum lead"
+  },
+  {
+    "id": "em_128",
+    "thread_id": "th_095",
+    "in_reply_to": "em_127",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Quinn Ortiz",
+        "address": "quinn.ortiz@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T04:26",
+    "subject": "Re: Supplies",
+    "body": "Sounds good, thanks.\n\nLucas\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Wed, Nov 18 at 9:22pm, Quinn Ortiz <quinn.ortiz@mail.example.com> wrote:\n> We're low on supplies; let me know if you notice anything missing.\n>\n> Quinn\n>\n> --\n> Quinn Ortiz\n> Scrum lead"
+  },
+  {
+    "id": "em_129",
+    "thread_id": "th_096",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T09:03",
+    "subject": "Card purchase alert",
+    "body": "Your card ending 4601 was used for an online purchase of $34.99.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_130",
+    "thread_id": "th_097",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Orbit IT Helpdesk",
+      "address": "support@orbitithelpd-verify.example.net"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T13:37",
+    "subject": "URGENT: your password expires today",
+    "body": "Dear user,\n\nYour work account password expires today. To avoid losing access, reply to this message with your current password and we will extend it for 90 days.\n\nOrbit IT Helpdesk"
+  },
+  {
+    "id": "em_131",
+    "thread_id": "th_098",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Aisha Reyes",
+      "address": "aisha.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T15:30",
+    "subject": "Roadmap review chat - moving again",
+    "body": "Sorry to do this again, could we push the roadmap review chat to next week?\n\nAisha\n\n--\nAisha Reyes\nDirector (other team)"
+  },
+  {
+    "id": "em_132",
+    "thread_id": "th_099",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Amara Reyes",
+      "address": "amara.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      },
+      {
+        "name": "Hiro Dubois",
+        "address": "hiro.dubois@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T15:49",
+    "subject": "Customer interview notes are up",
+    "body": "Customer interview notes are up.\n\n--\nAmara Reyes\nTeammate"
+  },
+  {
+    "id": "em_133",
+    "thread_id": "th_100",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T06:09",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_134",
+    "thread_id": "th_101",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T07:06",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_135",
+    "thread_id": "th_102",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Diego Chen",
+      "address": "diego.chen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T08:02",
+    "subject": "Photos",
+    "body": "Sending the photos from the weekend. Everyone looks great!"
+  },
+  {
+    "id": "em_136",
+    "thread_id": "th_102",
+    "in_reply_to": "em_135",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Chen",
+        "address": "diego.chen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T08:21",
+    "subject": "Re: Photos",
+    "body": "These are lovely, thank you!\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Fri, Nov 20 at 8:02am, Diego Chen <diego.chen@mail.example.com> wrote:\n> Sending the photos from the weekend. Everyone looks great!"
+  },
+  {
+    "id": "em_137",
+    "thread_id": "th_103",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Elena Reyes",
+      "address": "elena.reyes@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T16:02",
+    "subject": "Thanksgiving week",
+    "body": "Next week is Thanksgiving week - let's skip our 1:1 on Tuesday (Nov 24) and pick up after the break.\n\nElena\n\n--\nElena Reyes\nManager"
+  },
+  {
+    "id": "em_138",
+    "thread_id": "th_104",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chris Mensah",
+      "address": "chris.mensah@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T19:12",
+    "subject": "run thanksgiving week?",
+    "body": "guessing no run thanksgiving week? pick it back up after?\n\nSent from my phone"
+  },
+  {
+    "id": "em_139",
+    "thread_id": "th_104",
+    "in_reply_to": "em_138",
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "Chris Mensah",
+        "address": "chris.mensah@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T20:03",
+    "subject": "Re: run thanksgiving week?",
+    "body": "Yep, let's skip. I'm in Chicago anyway. See you after!\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics\n\nOn Fri, Nov 20 at 7:12pm, Chris Mensah <chris.mensah@mail.example.com> wrote:\n> guessing no run thanksgiving week? pick it back up after?\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_140",
+    "thread_id": "th_105",
+    "in_reply_to": null,
+    "folder": "sent",
+    "from": {
+      "name": "Lucas Petrov",
+      "address": "lucas.petrov@orbitlogistics.example.com"
+    },
+    "to": [
+      {
+        "name": "RideNow",
+        "address": "privacy@ridenow.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T10:12",
+    "subject": "Delete my account",
+    "body": "Hello,\n\nPlease delete my RideNow account and all of my trip history. I no longer use the service.\n\nThanks,\nLucas Petrov\n\n--\nLucas Petrov\nHR Generalist at Orbit Logistics"
+  },
+  {
+    "id": "em_141",
+    "thread_id": "th_105",
+    "in_reply_to": "em_140",
+    "folder": "inbox",
+    "from": {
+      "name": "RideNow",
+      "address": "privacy@ridenow.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T10:40",
+    "subject": "Re: Delete my account",
+    "body": "We've received your request to delete your RideNow account. Your personal data and trip history will be erased within 30 days.\n\nOn Sat, Nov 21 at 10:12am, Lucas Petrov <lucas.petrov@orbitlogistics.example.com> wrote:\n> Hello,\n>\n> Please delete my RideNow account and all of my trip history. I no longer use the service.\n>\n> Thanks,\n> Lucas Petrov\n>\n> --\n> Lucas Petrov\n> HR Generalist at Orbit Logistics"
+  },
+  {
+    "id": "em_142",
+    "thread_id": "th_106",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T08:09",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_143",
+    "thread_id": "th_107",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T16:23",
+    "subject": "Direct deposit received",
+    "body": "A direct deposit was posted to your checking account.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_144",
+    "thread_id": "th_108",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lakeside Savings",
+      "address": "alerts@lakesidesaving.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T16:43",
+    "subject": "Security alert: new sign-in",
+    "body": "We noticed a new sign-in to online banking. If this was you, no action is needed.\n\nThis is an automated message from Lakeside Savings. Please do not reply to this email. Lakeside Savings will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_145",
+    "thread_id": "th_109",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Bluebird Air",
+      "address": "bookings@bbair.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T09:15",
+    "subject": "Check-in is open: BB 3808",
+    "body": "Check-in is now open for flight BB 3808, Wed Nov 25, SJC 9:15am. Confirmation 8BYY63.\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_146",
+    "thread_id": "th_110",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T09:35",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_147",
+    "thread_id": "th_111",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-26T06:41",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_148",
+    "thread_id": "th_112",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-26T07:05",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_149",
+    "thread_id": "th_113",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-26T09:56",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_150",
+    "thread_id": "th_114",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Lucas Petrov",
+        "address": "lucas.petrov@orbitlogistics.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-29T06:03",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  }
+]

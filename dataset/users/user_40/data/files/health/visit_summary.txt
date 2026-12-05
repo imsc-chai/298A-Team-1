@@ -1,0 +1,7 @@
+Northgate Medical - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Anika Patel    DOB: 1995-12-10
+Insurance member ID: RFC-89475-7678
+
+Assessment: Chronic kidney disease (N18.3)
+Plan: start Losartan 50 mg daily; follow-up visit in 4 weeks (2026-12-03).

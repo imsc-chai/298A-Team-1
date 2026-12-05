@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Prof. Hiro Chen",
+    "relation": "thesis advisor",
+    "email": "hiro.chen@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c02",
+    "name": "Prof. Maya Chen",
+    "relation": "professor (seminar organiser)",
+    "email": "maya.chen@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c03",
+    "name": "Chris Sato",
+    "relation": "gym buddy",
+    "email": "chris.sato@mail.example.com",
+    "phone": "+1-555-0160"
+  },
+  {
+    "id": "c04",
+    "name": "Christina Rossi",
+    "relation": "ME 530 Robotics project teammate",
+    "email": "christina.rossi@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c05",
+    "name": "Laila Silva",
+    "relation": "ME 530 Robotics project teammate",
+    "email": "laila.silva@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c06",
+    "name": "Leila Morgan",
+    "relation": "ME 530 Robotics project teammate",
+    "email": "leila.morgan@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c07",
+    "name": "Avery Kowalski",
+    "relation": "HOA treasurer",
+    "email": "avery.kowalski@hoa.example.org",
+    "phone": "+1-555-0197"
+  },
+  {
+    "id": "c08",
+    "name": "Avery Haddad",
+    "relation": "head TA",
+    "email": "avery.haddad@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c09",
+    "name": "Rosa Chen",
+    "relation": "father",
+    "email": "rosa.chen@mail.example.com",
+    "phone": "+1-555-0125"
+  },
+  {
+    "id": "c10",
+    "name": "Iris Chen",
+    "relation": "sister",
+    "email": "iris.chen@mail.example.com",
+    "phone": "+1-555-0111"
+  },
+  {
+    "id": "c11",
+    "name": "Ingrid Brooks",
+    "relation": "friend",
+    "email": "ingrid.brooks@mail.example.com",
+    "phone": "+1-555-0132"
+  },
+  {
+    "id": "c12",
+    "name": "Smile Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@smiledental.example.com",
+    "phone": "+1-555-0119"
+  },
+  {
+    "id": "c13",
+    "name": "Northgate Medical",
+    "relation": "doctor's office",
+    "email": "noreply@northgatemedic.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Keystone Credit Union",
+    "relation": "bank",
+    "email": "alerts@keystonecredit.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Nina Brooks",
+    "relation": "recruiter at Keel & Co",
+    "email": "nina.brooks@keelco.example.com"
+  }
+]

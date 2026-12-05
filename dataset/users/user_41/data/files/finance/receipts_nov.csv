@@ -1,0 +1,28 @@
+date,merchant,category,amount
+2026-11-01,RideNow,transport,12.2
+2026-11-01,Starlight Cinema,entertainment,24.0
+2026-11-03,Green Basket Market,groceries,24.76
+2026-11-05,Green Basket Market,groceries,43.57
+2026-11-06,Campus Bookstore,books,55.76
+2026-11-08,Valley Co-op,groceries,85.41
+2026-11-09,Pageturner Books,books,47.83
+2026-11-09,Green Basket Market,groceries,32.32
+2026-11-11,Green Basket Market,household,11.79
+2026-11-12,Taqueria Sol,dining,30.55
+2026-11-17,Green Basket Market,groceries,87.38
+2026-11-18,Bean There Cafe,dining,25.73
+2026-11-18,Starlight Cinema,entertainment,18.73
+2026-11-19,Metro Transit,transport,12.59
+2026-11-19,Starlight Cinema,entertainment,22.7
+2026-11-19,FreshMart,groceries,49.53
+2026-11-20,FreshMart,groceries,78.47
+2026-11-20,Bean There Cafe,dining,41.58
+2026-11-20,Taqueria Sol,dining,39.11
+2026-11-22,Pageturner Books,books,13.96
+2026-11-23,Valley Co-op,groceries,85.5
+2026-11-23,Starlight Cinema,entertainment,13.6
+2026-11-24,Noodle House 88,dining,38.11
+2026-11-24,FreshMart,groceries,79.21
+2026-11-24,RideNow,transport,9.1
+2026-11-24,FreshMart,groceries,-6.88
+2026-11-30,Valley Co-op,groceries,37.75

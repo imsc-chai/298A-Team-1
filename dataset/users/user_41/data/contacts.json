@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Dr. Tara Blake",
+    "relation": "physical therapist",
+    "email": "tara.blake@motionrehab.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Dr. Owen Blake",
+    "relation": "cardiologist",
+    "email": "owen.blake@motionrehab.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Fran Nguyen",
+    "relation": "golf partner",
+    "email": "fran.nguyen@mail.example.com",
+    "phone": "+1-555-0161"
+  },
+  {
+    "id": "c04",
+    "name": "Francesca Chen",
+    "relation": "acquaintance",
+    "email": "francesca.chen@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Hannah Hughes",
+    "relation": "book club member",
+    "email": "hannah.hughes@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Selin Shah",
+    "relation": "book club member",
+    "email": "selin.shah@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Robin Costa",
+    "relation": "HOA treasurer",
+    "email": "robin.costa@hoa.example.org",
+    "phone": "+1-555-0185"
+  },
+  {
+    "id": "c08",
+    "name": "Robin Chen",
+    "relation": "volunteer coordinator",
+    "email": "robin.chen@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Mateo Haddad",
+    "relation": "child",
+    "email": "mateo.haddad@mail.example.com",
+    "phone": "+1-555-0138"
+  },
+  {
+    "id": "c10",
+    "name": "Hiro Haddad",
+    "relation": "sibling",
+    "email": "hiro.haddad@mail.example.com",
+    "phone": "+1-555-0164"
+  },
+  {
+    "id": "c11",
+    "name": "Isaac Ahmed",
+    "relation": "friend",
+    "email": "isaac.ahmed@mail.example.com",
+    "phone": "+1-555-0144"
+  },
+  {
+    "id": "c12",
+    "name": "ClearView Optometry (front desk)",
+    "relation": "optometrist's office",
+    "email": "appointments@clearviewoptom.example.com",
+    "phone": "+1-555-0176"
+  },
+  {
+    "id": "c13",
+    "name": "Northgate Medical",
+    "relation": "doctor's office",
+    "email": "noreply@northgatemedic.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Evergreen Federal",
+    "relation": "bank",
+    "email": "alerts@evergreenfeder.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Malik Nair",
+    "relation": "activities director at the senior center",
+    "email": "malik.nair@arcadiagroup.example.com"
+  }
+]

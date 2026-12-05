@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Jordan Reyes,landlord,1590,paid
+2026-11-09,City Power,electricity,65.35,paid
+2026-11-12,FiberNet,internet,46.46,paid
+2026-11-20,City Water,water,48.45,due 2026-12-05

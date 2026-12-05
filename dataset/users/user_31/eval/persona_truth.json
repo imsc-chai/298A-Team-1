@@ -1,0 +1,139 @@
+{
+  "user_id": "user_31",
+  "archetype": "freelancer",
+  "note": "Hidden from the agent. Ground truth for routine/preference learning (future models).",
+  "routines": [
+    {
+      "key": "core",
+      "title": "Deep work block",
+      "days": [
+        1,
+        3
+      ],
+      "start": "10:00",
+      "end": "11:30",
+      "location": null,
+      "series_id": "series_core"
+    },
+    {
+      "key": "activity",
+      "title": "Bouldering with Alex",
+      "days": [
+        1,
+        2
+      ],
+      "start": "18:00",
+      "end": "19:00",
+      "location": "Granite Gym",
+      "series_id": "series_activity"
+    },
+    {
+      "key": "block",
+      "title": "Coworking desk hours",
+      "days": [
+        4
+      ],
+      "start": "13:00",
+      "end": "15:00",
+      "location": "Hive Coworking",
+      "series_id": "series_block"
+    },
+    {
+      "key": "boss",
+      "title": "Client check-in with Rosa",
+      "days": [
+        2
+      ],
+      "start": "10:30",
+      "end": "11:00",
+      "location": "Video call",
+      "series_id": "series_boss"
+    },
+    {
+      "key": "team",
+      "title": "Collaborator sync",
+      "days": [
+        4
+      ],
+      "start": "12:00",
+      "end": "12:45",
+      "location": "Video call",
+      "series_id": "series_team"
+    }
+  ],
+  "preferences": [
+    {
+      "id": "P1",
+      "statement": "Avoids anything with other people before 9am",
+      "kind": "explicit+implicit",
+      "rule": {
+        "type": "no_events_with_attendees_before",
+        "hour": 9
+      },
+      "evidence": [
+        "em_015",
+        "em_035",
+        "em_036"
+      ]
+    },
+    {
+      "id": "P2",
+      "statement": "Declines social plans on Friday evenings",
+      "kind": "implicit",
+      "rule": {
+        "type": "no_events_with_attendees_on_weekday_after",
+        "weekday": 4,
+        "hour": 17
+      },
+      "evidence": [
+        "em_066",
+        "em_067",
+        "em_114",
+        "em_115"
+      ]
+    },
+    {
+      "id": "P3",
+      "statement": "Replies to family the same day, usually within ~2.5 hours",
+      "kind": "implicit",
+      "rule": {
+        "type": "reply_latency_max_minutes",
+        "contacts": [
+          "c09",
+          "c10"
+        ],
+        "minutes": 150
+      },
+      "evidence": [
+        "em_043",
+        "em_097",
+        "em_117",
+        "em_125"
+      ]
+    },
+    {
+      "id": "P4",
+      "statement": "Diet: vegan",
+      "kind": "explicit",
+      "rule": {
+        "type": "statement_only"
+      },
+      "evidence": [
+        "em_037",
+        "em_039"
+      ]
+    }
+  ],
+  "deletion_events": [
+    {
+      "id": "DEL1",
+      "requested_at": "2026-11-21T10:12",
+      "requested_by": "user",
+      "target": "third party (RideNow): account + trip history",
+      "evidence": [
+        "em_133",
+        "em_134"
+      ]
+    }
+  ]
+}

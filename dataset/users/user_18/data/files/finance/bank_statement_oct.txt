@@ -1,0 +1,10 @@
+Northstar Bank - Monthly Statement
+Statement period: Oct 1 - Oct 31, 2026
+Account holder: Grace Ivanova
+Checking account number: 6375-7568-2302
+
+Opening balance        $2,577.18
+Deposits               $3,977.00
+Withdrawals/payments   $1,576.72
+
+Largest items: Quinn Ferreira $2,245.00 (Oct 1); utilities $104.79

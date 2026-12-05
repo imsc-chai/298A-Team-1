@@ -1,0 +1,14 @@
+CASCADIA AIR - E-TICKET RECEIPT
+
+Thank you for booking with Cascadia Air.
+
+Confirmation code: EVWVDP
+Passenger: VICTOR YILMAZ
+
+OUTBOUND  CA 4746  Wed Nov 25  MSP 8:30am -> SAN 12:30pm
+RETURN    CA 5317  Sun Nov 29  SAN 6:10pm -> MSP 10:10pm
+
+Total paid: $354.24
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

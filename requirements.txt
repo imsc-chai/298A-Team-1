@@ -1,0 +1,5 @@
+# Project environment (datagen, harness, Model A, demo, scoring). Python 3.14.
+# OpenJarvis (Parts 1 and 2) has its own environment: see baseline/SETUP.md.
+jsonschema==4.26.0
+pillow==13.0.0
+numpy==2.5.5

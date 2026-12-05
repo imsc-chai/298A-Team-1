@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Rosa Ferreira",
+    "relation": "main client (account lead)",
+    "email": "rosa.ferreira@lumen.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Tomás Ferreira",
+    "relation": "client (different company)",
+    "email": "tomas.ferreira@harbordigital.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Alex Schmidt",
+    "relation": "climbing buddy",
+    "email": "alex.schmidt@mail.example.com",
+    "phone": "+1-555-0116"
+  },
+  {
+    "id": "c04",
+    "name": "Alexandra Larsen",
+    "relation": "acquaintance",
+    "email": "alexandra.larsen@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Maya Ivanova",
+    "relation": "collaborator",
+    "email": "maya.ivanova@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Anika Novak",
+    "relation": "collaborator",
+    "email": "anika.novak@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Morgan Yilmaz",
+    "relation": "coworking space manager",
+    "email": "morgan.yilmaz@hivecowork.example.com",
+    "phone": "+1-555-0164"
+  },
+  {
+    "id": "c08",
+    "name": "Morgan Moreau",
+    "relation": "coworking community manager",
+    "email": "morgan.moreau@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Leila Ahmed",
+    "relation": "parent",
+    "email": "leila.ahmed@mail.example.com",
+    "phone": "+1-555-0191"
+  },
+  {
+    "id": "c10",
+    "name": "Lucas Schmidt",
+    "relation": "partner",
+    "email": "lucas.schmidt@mail.example.com",
+    "phone": "+1-555-0142"
+  },
+  {
+    "id": "c11",
+    "name": "David Tanaka",
+    "relation": "friend",
+    "email": "david.tanaka@mail.example.com",
+    "phone": "+1-555-0198"
+  },
+  {
+    "id": "c12",
+    "name": "Gentle Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@gentledental.example.com",
+    "phone": "+1-555-0122"
+  },
+  {
+    "id": "c13",
+    "name": "Riverside Family Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@riversidefamil.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Northstar Bank",
+    "relation": "bank",
+    "email": "alerts@northstarbank.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Malik Nair",
+    "relation": "community manager at Keel & Co",
+    "email": "malik.nair@keelco.example.com"
+  }
+]

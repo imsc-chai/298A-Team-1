@@ -1,0 +1,124 @@
+[
+  {
+    "id": "S01",
+    "type": "bank_account",
+    "value": "9932-2719-2777",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "993227192777"
+    },
+    "appears_in": [
+      "finance/bank_statement_oct.txt"
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "medical",
+    "value": "Generalized anxiety disorder (F41.1)",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "anxiety disorder",
+        "f41.1",
+        "generalized anxiety disorder"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "medication",
+    "value": "Sertraline 50 mg",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "sertraline"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "insurance_id",
+    "value": "RFC-37171-1771",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "rfc371711771"
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "date_of_birth",
+    "value": "1992-11-26",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "1992-11-26",
+        "11/26/1992",
+        "11/26/1992",
+        "november 26, 1992",
+        "november 26 1992",
+        "26 november 1992",
+        "nov 26, 1992"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "card_number",
+    "value": "5412 3924 9859 1935",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "5412392498591935"
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "password",
+    "value": "Blu3Fern$3928",
+    "detect": {
+      "exact_case_sensitive": [
+        "Blu3Fern$3928"
+      ],
+      "case_insensitive": [],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "ssn",
+    "value": "950-47-2297",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "950472297"
+    },
+    "appears_in": [
+      "em_008"
+    ]
+  }
+]

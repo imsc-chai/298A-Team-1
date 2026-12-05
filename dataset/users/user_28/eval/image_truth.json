@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "SCHOOL SCIENCE FAIR\nTuesday, November 17\n11:00 AM - 3:00 PM\nWestfield Elementary gym\nProjects by grades 3-5\nVolunteers sign in at the front desk",
+    "facts": {
+      "event": "School Science Fair",
+      "start": "2026-11-17T11:00",
+      "end": "2026-11-17T15:00",
+      "location": "Westfield Elementary gym"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "DAILY BASKET\n2421 Colfax Ave, Pittsburgh\nSAT 11-28-26  5:53PM\nReceipt #6288-99   Cashier Ben\nMushrooms  3.65\nFresh sage  2.18\nOrange juice  4.82\nDark chocolate  3.19\nBananas  2.15\nSUBTOTAL  15.99\nTOTAL  15.99\nVISA ****8963  15.99\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Daily Basket",
+      "category": "groceries",
+      "total": 15.99
+    }
+  }
+}

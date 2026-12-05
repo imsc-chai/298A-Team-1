@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Fall Craft Fair\nThursday, November 19\n4:00 PM - 7:00 PM\nCommunity center hall\nFree entry\nLocal makers | kids' corner",
+    "facts": {
+      "event": "Fall Craft Fair",
+      "start": "2026-11-19T16:00",
+      "end": "2026-11-19T19:00",
+      "location": "Community center hall"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Pantry Plus\n939 Colfax Ave, Salt Lake City\nTel 555-0165\nNov 28, 2026  17:28\nReceipt #3223-59   Cashier Sam\nBrussels sprouts  4.21\nPumpkin puree  3.06\nGreen beans 1lb  2.93\nSparkling water  5.85\nCoffee beans  10.60\nTOTAL  26.65\nVISA ****2816  26.65\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Pantry Plus",
+      "category": "groceries",
+      "total": 26.65
+    }
+  }
+}

@@ -1,0 +1,10 @@
+Northstar Bank - Monthly Statement
+Statement period: Oct 1 - Oct 31, 2026
+Account holder: Diego Shah
+Checking account number: 3962-6281-7379
+
+Opening balance        $1,896.60
+Deposits               $2,035.00
+Withdrawals/payments   $3,318.79
+
+Largest items: Riley Larsen $1,706.00 (Oct 1); utilities $89.63

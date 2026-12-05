@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Jamie Yilmaz,landlord,1488,paid
+2026-11-09,City Power,electricity,139.01,paid
+2026-11-12,FiberNet,internet,55.11,paid
+2026-11-20,City Water,water,26.7,due 2026-12-05

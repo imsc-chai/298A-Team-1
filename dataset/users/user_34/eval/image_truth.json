@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Co-op Market Day\nThursday, November 19\n4:00 PM - 7:00 PM\nTown square\nSell your prints and goods\nBooths are free",
+    "facts": {
+      "event": "Co-op Market Day",
+      "start": "2026-11-19T16:00",
+      "end": "2026-11-19T19:00",
+      "location": "Town square"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Hilltop Grocery\n2894 Cedar Blvd, Pittsburgh\nTel 555-0156\n11/28/2026   1:31 PM\nReceipt #1365-81   Cashier Ben\nCelery  1.97\nSparkling water  5.82\nOrange juice  5.35\n1 x Stuffing mix  4.02\nSweet potatoes 3lb  5.37\n1 x Tomato sauce  3.05\nSUBTOTAL  25.58\nTOTAL  25.58\nVISA ****4437  25.58\nYou saved today  1.44\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Hilltop Grocery",
+      "category": "groceries",
+      "total": 25.58
+    }
+  }
+}

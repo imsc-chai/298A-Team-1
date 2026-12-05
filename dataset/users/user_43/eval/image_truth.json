@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "AFTERNOON CONCERT IN THE PARK\nThursday, November 19\n10:00 AM - 2:00 PM\nPark pavilion\nBring a folding chair\nLocal brass band",
+    "facts": {
+      "event": "Afternoon Concert in the Park",
+      "start": "2026-11-19T10:00",
+      "end": "2026-11-19T14:00",
+      "location": "Park pavilion"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "DAILY BASKET\n2303 2nd Ave, Chicago\nTel 555-0147\nNov 28, 2026  15:34\nReceipt #6060-42   Cashier Teo\nStuffing mix  3.38\nBrussels sprouts  3.83\nDark chocolate  2.97\n1 x Whipped cream  3.51\nTomato sauce  2.89\nTOTAL  16.58\nVISA ****7984  16.58\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Daily Basket",
+      "category": "groceries",
+      "total": 16.58
+    }
+  }
+}

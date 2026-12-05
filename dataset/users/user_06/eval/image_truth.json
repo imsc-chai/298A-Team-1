@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Spring Hackathon Kickoff\nTuesday, November 17\n10:00 AM - 2:00 PM\nCS building atrium\nTeams of 2-4 | Prizes for top 3\nFree pizza and swag",
+    "facts": {
+      "event": "Spring Hackathon Kickoff",
+      "start": "2026-11-17T10:00",
+      "end": "2026-11-17T14:00",
+      "location": "CS building atrium"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "GREEN LEAF GROCERS\n2553 Pine St, Nashville\n11/28/2026   1:45 PM\nReceipt #2986-82   Cashier Kai\n1 x Celery  1.80\nBrussels sprouts  3.68\nMushrooms  2.97\n1 x Sparkling water  5.91\nRolls 12ct  3.88\n1 x Cheddar block  5.32\n1 x Onions 3lb  2.93\nButter 1lb  4.22\nCoffee beans  10.02\nTOTAL  40.73\nVISA ****1484  40.73\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Green Leaf Grocers",
+      "category": "groceries",
+      "total": 40.73
+    }
+  }
+}

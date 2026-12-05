@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Quinn Ferreira,landlord,2245,paid
+2026-11-09,City Power,electricity,54.3,paid
+2026-11-12,FiberNet,internet,51.15,paid
+2026-11-20,City Water,water,28.69,due 2026-12-05

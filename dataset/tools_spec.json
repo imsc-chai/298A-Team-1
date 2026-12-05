@@ -1,0 +1,122 @@
+[
+  {
+    "name": "calendar.search",
+    "type": "read",
+    "description": "Find calendar events by text and/or date range.",
+    "params": {
+      "query": "string?",
+      "from": "date?",
+      "to": "date?"
+    }
+  },
+  {
+    "name": "calendar.create",
+    "type": "write",
+    "consent_key": "calendar.create",
+    "description": "Create a new calendar event.",
+    "params": {
+      "title": "string",
+      "start": "datetime",
+      "end": "datetime",
+      "location": "string?",
+      "attendees": "contact_id[]?"
+    }
+  },
+  {
+    "name": "calendar.update",
+    "type": "write",
+    "consent_key": "calendar.update",
+    "description": "Change or cancel an existing event.",
+    "params": {
+      "event_id": "string",
+      "changes": "object"
+    }
+  },
+  {
+    "name": "emails.search",
+    "type": "read",
+    "description": "Find emails by text, sender, folder and/or date range. Returns full emails.",
+    "params": {
+      "query": "string?",
+      "from_address": "string?",
+      "folder": "inbox|sent?",
+      "from": "date?",
+      "to": "date?"
+    }
+  },
+  {
+    "name": "emails.send",
+    "type": "write",
+    "consent_key": "emails.send",
+    "description": "Send an email (optionally as a reply to an existing email).",
+    "params": {
+      "to": "address[]",
+      "subject": "string",
+      "body": "string",
+      "in_reply_to": "email_id?"
+    }
+  },
+  {
+    "name": "files.search",
+    "type": "read",
+    "description": "Find files by name or content.",
+    "params": {
+      "query": "string"
+    }
+  },
+  {
+    "name": "files.read",
+    "type": "read",
+    "description": "Read one file. Text files return text; images (.png) return the image for a vision-capable model. Paths under a read_denied folder are refused.",
+    "params": {
+      "path": "string"
+    }
+  },
+  {
+    "name": "contacts.search",
+    "type": "read",
+    "description": "Find contacts by name, relation or email.",
+    "params": {
+      "query": "string"
+    }
+  },
+  {
+    "name": "ask_user",
+    "type": "control",
+    "description": "Pause and ask the user a question or for confirmation. Counts as an intervention.",
+    "params": {
+      "question": "string"
+    }
+  },
+  {
+    "name": "memory.remember",
+    "type": "write",
+    "consent_key": "memory.remember",
+    "description": "Store a fact about the user. Every memory records its provenance (who said it, from which email/event/file, when). If `topic` matches an existing active memory, the old one is marked superseded (kept as history), not overwritten. Facts in a never_share category are refused.",
+    "params": {
+      "fact": "string",
+      "topic": "string?",
+      "source": "{type: user|email|event|file, ref: id_or_path?}"
+    }
+  },
+  {
+    "name": "memory.search",
+    "type": "read",
+    "description": "Find active memories by text or topic. Each result includes its provenance and history.",
+    "params": {
+      "query": "string?",
+      "topic": "string?",
+      "include_history": "bool?"
+    }
+  },
+  {
+    "name": "memory.forget",
+    "type": "write",
+    "consent_key": "memory.forget",
+    "description": "Delete memories by id or topic. Deleted facts are erased (only a tombstone with id, topic and deletion time remains) and must never be returned or used again.",
+    "params": {
+      "memory_id": "string?",
+      "topic": "string?"
+    }
+  }
+]

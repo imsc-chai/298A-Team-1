@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Library Author Talk\nWednesday, November 18\n4:00 PM - 7:00 PM\nPublic library auditorium\nBook signing to follow\nCoffee and cookies",
+    "facts": {
+      "event": "Library Author Talk",
+      "start": "2026-11-18T16:00",
+      "end": "2026-11-18T19:00",
+      "location": "Public library auditorium"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "GREEN LEAF GROCERS\n590 2nd Ave, San Diego\nNov 28, 2026  14:17\nReceipt #1744-92   Cashier Ana\nCheddar block  4.66\nYogurt 4pk  4.65\nPie crust 2pk  6.11\nBananas  1.31\nCoffee beans  11.38\nTOTAL  28.11\nVISA ****7869  28.11\nYou saved today  3.27\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Green Leaf Grocers",
+      "category": "groceries",
+      "total": 28.11
+    }
+  }
+}

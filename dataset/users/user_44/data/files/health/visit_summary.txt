@@ -1,0 +1,7 @@
+Oakwood Health - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Tara Sato    DOB: 1956-06-15
+Insurance member ID: RFC-52288-6107
+
+Assessment: Major depressive disorder (F32.1)
+Plan: start Escitalopram 10 mg daily; follow-up visit in 4 weeks (2026-12-03).

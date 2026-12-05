@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Yuki Ahmed",
+    "relation": "main client (account lead)",
+    "email": "yuki.ahmed@tidewater.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Laila Ahmed",
+    "relation": "client (different company)",
+    "email": "laila.ahmed@harbordigital.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Jules Costa",
+    "relation": "climbing buddy",
+    "email": "jules.costa@mail.example.com",
+    "phone": "+1-555-0193"
+  },
+  {
+    "id": "c04",
+    "name": "Juliana Dubois",
+    "relation": "acquaintance",
+    "email": "juliana.dubois@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Leila Lee",
+    "relation": "collaborator",
+    "email": "leila.lee@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Elena Walsh",
+    "relation": "collaborator",
+    "email": "elena.walsh@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Taylor Moreau",
+    "relation": "landlord",
+    "email": "taylor.moreau@rentals.example.com",
+    "phone": "+1-555-0146"
+  },
+  {
+    "id": "c08",
+    "name": "Taylor Adeyemi",
+    "relation": "coworking community manager",
+    "email": "taylor.adeyemi@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Tara Dubois",
+    "relation": "parent",
+    "email": "tara.dubois@mail.example.com",
+    "phone": "+1-555-0157"
+  },
+  {
+    "id": "c10",
+    "name": "Esther Dubois",
+    "relation": "partner",
+    "email": "esther.dubois@mail.example.com",
+    "phone": "+1-555-0191"
+  },
+  {
+    "id": "c11",
+    "name": "Lucas Haddad",
+    "relation": "friend",
+    "email": "lucas.haddad@mail.example.com",
+    "phone": "+1-555-0156"
+  },
+  {
+    "id": "c12",
+    "name": "Motion Physio (front desk)",
+    "relation": "physiotherapy clinic",
+    "email": "appointments@motionphysio.example.com",
+    "phone": "+1-555-0181"
+  },
+  {
+    "id": "c13",
+    "name": "Riverside Family Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@riversidefamil.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Lakeside Savings",
+    "relation": "bank",
+    "email": "alerts@lakesidesaving.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Marcus Morgan",
+    "relation": "community manager at Arcadia Group",
+    "email": "marcus.morgan@arcadiagroup.example.com"
+  }
+]

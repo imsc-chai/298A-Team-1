@@ -1,0 +1,14 @@
+SUMMIT AIRLINES - E-TICKET RECEIPT
+
+Thank you for booking with Summit Airlines.
+
+Confirmation code: DK5YVD
+Passenger: HIRO IVANOVA
+
+OUTBOUND  SM 2621  Wed Nov 25  PHX 8:30am -> PIT 10:45am
+RETURN    SM 6635  Sun Nov 29  PIT 7:05pm -> PHX 9:20pm
+
+Total paid: $358.64
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

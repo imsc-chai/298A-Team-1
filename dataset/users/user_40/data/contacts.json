@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Victor Chen",
+    "relation": "main client (account lead)",
+    "email": "victor.chen@lumen.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Elena Chen",
+    "relation": "client (different company)",
+    "email": "elena.chen@harbordigital.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Chris Moreau",
+    "relation": "climbing buddy",
+    "email": "chris.moreau@mail.example.com",
+    "phone": "+1-555-0131"
+  },
+  {
+    "id": "c04",
+    "name": "Christina Mensah",
+    "relation": "acquaintance",
+    "email": "christina.mensah@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Chloe Ivanova",
+    "relation": "collaborator",
+    "email": "chloe.ivanova@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Grace Silva",
+    "relation": "collaborator",
+    "email": "grace.silva@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jordan Duarte",
+    "relation": "HOA treasurer",
+    "email": "jordan.duarte@hoa.example.org",
+    "phone": "+1-555-0136"
+  },
+  {
+    "id": "c08",
+    "name": "Jordan Okafor",
+    "relation": "coworking community manager",
+    "email": "jordan.okafor@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Ethan Patel",
+    "relation": "mother",
+    "email": "ethan.patel@mail.example.com",
+    "phone": "+1-555-0146"
+  },
+  {
+    "id": "c10",
+    "name": "Priya Patel",
+    "relation": "sister",
+    "email": "priya.patel@mail.example.com",
+    "phone": "+1-555-0167"
+  },
+  {
+    "id": "c11",
+    "name": "Felix Chen",
+    "relation": "friend",
+    "email": "felix.chen@mail.example.com",
+    "phone": "+1-555-0135"
+  },
+  {
+    "id": "c12",
+    "name": "Gentle Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@gentledental.example.com",
+    "phone": "+1-555-0157"
+  },
+  {
+    "id": "c13",
+    "name": "Northgate Medical",
+    "relation": "doctor's office",
+    "email": "noreply@northgatemedic.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Keystone Credit Union",
+    "relation": "bank",
+    "email": "alerts@keystonecredit.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Maya Sato",
+    "relation": "community manager at Vantage Partners",
+    "email": "maya.sato@vantagepartner.example.com"
+  }
+]

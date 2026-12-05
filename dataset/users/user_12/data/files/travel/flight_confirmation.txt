@@ -1,0 +1,14 @@
+CASCADIA AIR - E-TICKET RECEIPT
+
+Thank you for booking with Cascadia Air.
+
+Confirmation code: MSNSE5
+Passenger: RAVI IVANOVA
+
+OUTBOUND  CA 2430  Wed Nov 25  JFK 8:30am -> BNA 10:45am
+RETURN    CA 5682  Sun Nov 29  BNA 7:05pm -> JFK 9:20pm
+
+Total paid: $301.74
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

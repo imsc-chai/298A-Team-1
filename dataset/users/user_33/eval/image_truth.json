@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "LOCAL DESIGN MEETUP\nWednesday, November 18\n10:00 AM - 2:00 PM\nCoffee Lab back room\nShow & tell | Feedback circles\nAll levels welcome\nArcadia Group: booth 22",
+    "facts": {
+      "event": "Local Design Meetup",
+      "start": "2026-11-18T10:00",
+      "end": "2026-11-18T14:00",
+      "location": "Coffee Lab back room"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "HILLTOP GROCERY\n229 Cedar Blvd, Pittsburgh\nNov 28, 2026  17:56\nReceipt #4727-74   Cashier Sam\nRolls 12ct  3.86\nTomato sauce  3.23\nPumpkin puree  3.20\nBananas  1.64\nApples 2lb  4.19\nBread loaf  3.85\nStuffing mix  3.90\nTOTAL  23.87\nVISA ****1935  23.87\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Hilltop Grocery",
+      "category": "groceries",
+      "total": 23.87
+    }
+  }
+}

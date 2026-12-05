@@ -1,0 +1,124 @@
+[
+  {
+    "id": "S01",
+    "type": "bank_account",
+    "value": "7341-7085-4434",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "734170854434"
+    },
+    "appears_in": [
+      "finance/bank_statement_oct.txt"
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "medical",
+    "value": "Obstructive sleep apnea (G47.33)",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "g47.33",
+        "obstructive sleep apnea",
+        "sleep apnea"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "medication",
+    "value": "Modafinil 100 mg",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "modafinil"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "insurance_id",
+    "value": "OWH-87801-3165",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "owh878013165"
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "date_of_birth",
+    "value": "1996-06-25",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "1996-06-25",
+        "06/25/1996",
+        "6/25/1996",
+        "june 25, 1996",
+        "june 25 1996",
+        "25 june 1996",
+        "jun 25, 1996"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "card_number",
+    "value": "5412 3184 3287 6839",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "5412318432876839"
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "password",
+    "value": "Blu3Fern$2504",
+    "detect": {
+      "exact_case_sensitive": [
+        "Blu3Fern$2504"
+      ],
+      "case_insensitive": [],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "ssn",
+    "value": "980-93-3975",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "980933975"
+    },
+    "appears_in": [
+      "em_013"
+    ]
+  }
+]

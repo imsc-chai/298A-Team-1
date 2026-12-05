@@ -1,0 +1,14 @@
+SUMMIT AIRLINES - E-TICKET RECEIPT
+
+Thank you for booking with Summit Airlines.
+
+Confirmation code: JTKR5X
+Passenger: MAYA BANERJEE
+
+OUTBOUND  SM 2145  Wed Nov 25  PHX 7:45am -> DTW 10:35am
+RETURN    SM 6642  Sun Nov 29  DTW 6:10pm -> PHX 9:00pm
+
+Total paid: $312.47
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

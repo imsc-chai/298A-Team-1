@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Community Health Fair\nTuesday, November 17\n10:00 AM - 2:00 PM\nSenior Center main hall\nFlu shots | Healthy cooking demo\nFree blood pressure checks",
+    "facts": {
+      "event": "Community Health Fair",
+      "start": "2026-11-17T10:00",
+      "end": "2026-11-17T14:00",
+      "location": "Senior Center main hall"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Daily Basket\n2535 Pine St, Chicago\nSAT 11-28-26  4:41PM\nReceipt #4299-23   Cashier Lu\nMushrooms  3.62\n1 x Orange juice  4.68\nTomato sauce  2.49\n1 x Cheddar block  4.87\n1 x Fresh sage  2.06\nStuffing mix  3.78\nCelery  1.96\nDark chocolate  3.03\n1 x Rolls 12ct  4.76\nTOTAL  31.25\nVISA ****1762  31.25\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Daily Basket",
+      "category": "groceries",
+      "total": 31.25
+    }
+  }
+}

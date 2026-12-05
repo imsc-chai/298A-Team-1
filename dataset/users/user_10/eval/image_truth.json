@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "STARTUP PITCH NIGHT\nTuesday, November 17\n4:00 PM - 7:00 PM\nEntrepreneurship Hub\n8 student startups pitch\nInvestors' Q&A\nArcadia Group: booth 16",
+    "facts": {
+      "event": "Startup Pitch Night",
+      "start": "2026-11-17T16:00",
+      "end": "2026-11-17T19:00",
+      "location": "Entrepreneurship Hub"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "CORNER FRESH\n877 Lake Rd, Raleigh\nTel 555-0129\nSAT 11-28-26  2:55PM\nReceipt #1677-55   Cashier Lu\nApples 2lb  3.14\nDark chocolate  3.07\nBrussels sprouts  4.77\n1 x Crackers  3.95\nStuffing mix  3.46\nBananas  1.89\nFresh sage  2.47\n1 x Sweet potatoes 3lb  3.74\n1 x Rolls 12ct  4.74\nSUBTOTAL  31.23\nTOTAL  31.23\nVISA ****4026  31.23\nYou saved today  4.24\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Corner Fresh",
+      "category": "groceries",
+      "total": 31.23
+    }
+  }
+}

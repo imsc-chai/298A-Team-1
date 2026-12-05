@@ -1,0 +1,7 @@
+Riverside Family Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Zoe Nair    DOB: 2001-12-03
+Insurance member ID: NGM-46531-7204
+
+Assessment: Chronic kidney disease (N18.3)
+Plan: start Losartan 50 mg daily; follow-up visit in 4 weeks (2026-12-03).

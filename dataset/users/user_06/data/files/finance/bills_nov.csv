@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Casey Yilmaz,landlord,1833,paid
+2026-11-09,City Power,electricity,102.24,paid
+2026-11-12,FiberNet,internet,49.86,paid
+2026-11-20,City Water,water,22.03,due 2026-12-05

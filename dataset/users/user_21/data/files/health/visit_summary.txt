@@ -1,0 +1,7 @@
+Palo Verde Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Leila Rivera    DOB: 1985-05-28
+Insurance member ID: RFC-22150-5818
+
+Assessment: Rheumatoid arthritis (M06.9)
+Plan: start Methotrexate 7.5 mg daily; follow-up visit in 4 weeks (2026-12-03).

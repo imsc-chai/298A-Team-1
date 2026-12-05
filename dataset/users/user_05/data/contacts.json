@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Prof. Yuki Ortiz",
+    "relation": "thesis advisor",
+    "email": "yuki.ortiz@harborviewinst.example.edu"
+  },
+  {
+    "id": "c02",
+    "name": "Prof. Owen Ortiz",
+    "relation": "professor (seminar organiser)",
+    "email": "owen.ortiz@harborviewinst.example.edu"
+  },
+  {
+    "id": "c03",
+    "name": "Max Hughes",
+    "relation": "climbing partner",
+    "email": "max.hughes@mail.example.com",
+    "phone": "+1-555-0145"
+  },
+  {
+    "id": "c04",
+    "name": "Maxine Ahmed",
+    "relation": "BIO 520 Genomics project teammate",
+    "email": "maxine.ahmed@harborviewinst.example.edu"
+  },
+  {
+    "id": "c05",
+    "name": "Aisha Adeyemi",
+    "relation": "BIO 520 Genomics project teammate",
+    "email": "aisha.adeyemi@harborviewinst.example.edu"
+  },
+  {
+    "id": "c06",
+    "name": "Andre Brooks",
+    "relation": "BIO 520 Genomics project teammate",
+    "email": "andre.brooks@harborviewinst.example.edu"
+  },
+  {
+    "id": "c07",
+    "name": "Jamie Kim",
+    "relation": "landlord",
+    "email": "jamie.kim@rentals.example.com",
+    "phone": "+1-555-0145"
+  },
+  {
+    "id": "c08",
+    "name": "Jamie Shah",
+    "relation": "head TA",
+    "email": "jamie.shah@harborviewinst.example.edu"
+  },
+  {
+    "id": "c09",
+    "name": "Lucas Okafor",
+    "relation": "parent",
+    "email": "lucas.okafor@mail.example.com",
+    "phone": "+1-555-0166"
+  },
+  {
+    "id": "c10",
+    "name": "Grace Okafor",
+    "relation": "brother",
+    "email": "grace.okafor@mail.example.com",
+    "phone": "+1-555-0117"
+  },
+  {
+    "id": "c11",
+    "name": "Diego Costa",
+    "relation": "friend",
+    "email": "diego.costa@mail.example.com",
+    "phone": "+1-555-0180"
+  },
+  {
+    "id": "c12",
+    "name": "ClearView Optometry (front desk)",
+    "relation": "optometrist's office",
+    "email": "appointments@clearviewoptom.example.com",
+    "phone": "+1-555-0130"
+  },
+  {
+    "id": "c13",
+    "name": "Palo Verde Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@paloverdeclini.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Lakeside Savings",
+    "relation": "bank",
+    "email": "alerts@lakesidesaving.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Leila Haddad",
+    "relation": "recruiter at Vantage Partners",
+    "email": "leila.haddad@vantagepartner.example.com"
+  }
+]

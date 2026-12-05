@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Casey Haddad,coworking,286,paid
+2026-11-09,City Power,electricity,139.22,paid
+2026-11-12,FiberNet,internet,73.13,paid
+2026-11-20,City Water,water,24.22,due 2026-12-05

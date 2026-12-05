@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "relation",
+    "email"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^c\\d{2}$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "relation": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    }
+  }
+}

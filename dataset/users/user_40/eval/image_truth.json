@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "CREATIVE PORTFOLIO NIGHT\nThursday, November 19\n4:00 PM - 7:00 PM\nHive Coworking event room\nBring printed work\n5-minute portfolio reviews",
+    "facts": {
+      "event": "Creative Portfolio Night",
+      "start": "2026-11-19T16:00",
+      "end": "2026-11-19T19:00",
+      "location": "Hive Coworking event room"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "CORNER FRESH\n2474 Colfax Ave, Detroit\nTel 555-0137\nNov 28, 2026  15:14\nReceipt #3474-48   Cashier Ana\nPie crust 2pk  5.97\nSweet potatoes 3lb  4.07\nTomato sauce  3.07\n1 x Green beans 1lb  2.83\nPumpkin puree  3.54\nSparkling water  5.14\n1 x Fresh sage  2.26\n1 x Oat milk  4.05\n1 x Stuffing mix  3.78\nTOTAL  34.71\nVISA ****5161  34.71\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Corner Fresh",
+      "category": "groceries",
+      "total": 34.71
+    }
+  }
+}

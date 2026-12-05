@@ -1,0 +1,37 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "user_id",
+    "contact_id",
+    "name",
+    "email",
+    "role",
+    "timezone",
+    "city"
+  ],
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "pattern": "^user_\\d{2}$"
+    },
+    "contact_id": {
+      "const": "me"
+    },
+    "name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "timezone": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    }
+  }
+}

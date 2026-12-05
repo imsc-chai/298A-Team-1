@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "FALL CRAFT FAIR\nWednesday, November 18\n11:00 AM - 3:00 PM\nCommunity center hall\nLocal makers | kids' corner\nFree entry",
+    "facts": {
+      "event": "Fall Craft Fair",
+      "start": "2026-11-18T11:00",
+      "end": "2026-11-18T15:00",
+      "location": "Community center hall"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Daily Basket\n2842 Cedar Blvd, Atlanta\nSAT 11-28-26  4:45PM\nReceipt #9907-27   Cashier Ben\nBananas  1.66\nCranberries  3.88\nPie crust 2pk  4.78\nCrackers  2.83\nStuffing mix  3.17\nOnions 3lb  3.78\n1 x Green beans 1lb  2.35\n1 x Rolls 12ct  4.88\nSUBTOTAL  27.33\nTOTAL  27.33\nVISA ****6459  27.33\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Daily Basket",
+      "category": "groceries",
+      "total": 27.33
+    }
+  }
+}

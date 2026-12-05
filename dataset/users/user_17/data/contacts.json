@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Selin Silva",
+    "relation": "manager",
+    "email": "selin.silva@harborfinchcon.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Diego Silva",
+    "relation": "director (other team)",
+    "email": "diego.silva@harborfinchcon.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Theo Reyes",
+    "relation": "running partner",
+    "email": "theo.reyes@mail.example.com",
+    "phone": "+1-555-0150"
+  },
+  {
+    "id": "c04",
+    "name": "Theodora Ivanova",
+    "relation": "acquaintance",
+    "email": "theodora.ivanova@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Elena Hughes",
+    "relation": "teammate",
+    "email": "elena.hughes@harborfinchcon.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Iris Haddad",
+    "relation": "teammate",
+    "email": "iris.haddad@harborfinchcon.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jordan Shah",
+    "relation": "HOA treasurer",
+    "email": "jordan.shah@hoa.example.org",
+    "phone": "+1-555-0159"
+  },
+  {
+    "id": "c08",
+    "name": "Jordan Costa",
+    "relation": "scrum lead",
+    "email": "jordan.costa@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Zoe Kim",
+    "relation": "father",
+    "email": "zoe.kim@mail.example.com",
+    "phone": "+1-555-0159"
+  },
+  {
+    "id": "c10",
+    "name": "Yuki Blake",
+    "relation": "partner",
+    "email": "yuki.blake@mail.example.com",
+    "phone": "+1-555-0128"
+  },
+  {
+    "id": "c11",
+    "name": "Victor Morgan",
+    "relation": "friend",
+    "email": "victor.morgan@mail.example.com",
+    "phone": "+1-555-0135"
+  },
+  {
+    "id": "c12",
+    "name": "Bright Smile Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@brightsmileden.example.com",
+    "phone": "+1-555-0149"
+  },
+  {
+    "id": "c13",
+    "name": "Palo Verde Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@paloverdeclini.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Lakeside Savings",
+    "relation": "bank",
+    "email": "alerts@lakesidesaving.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Ethan Kim",
+    "relation": "community lead at Vantage Partners",
+    "email": "ethan.kim@vantagepartner.example.com"
+  }
+]

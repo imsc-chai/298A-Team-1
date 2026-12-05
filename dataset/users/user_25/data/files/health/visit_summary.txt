@@ -1,0 +1,7 @@
+Oakwood Health - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Iris Reyes    DOB: 1990-12-13
+Insurance member ID: RFC-31354-3448
+
+Assessment: Obstructive sleep apnea (G47.33)
+Plan: start Modafinil 100 mg daily; follow-up visit in 4 weeks (2026-12-03).

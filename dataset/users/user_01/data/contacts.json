@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Prof. Ben Duarte",
+    "relation": "thesis advisor",
+    "email": "ben.duarte@harborviewinst.example.edu"
+  },
+  {
+    "id": "c02",
+    "name": "Prof. Laila Duarte",
+    "relation": "professor (seminar organiser)",
+    "email": "laila.duarte@harborviewinst.example.edu"
+  },
+  {
+    "id": "c03",
+    "name": "Fran Yilmaz",
+    "relation": "gym buddy",
+    "email": "fran.yilmaz@mail.example.com",
+    "phone": "+1-555-0144"
+  },
+  {
+    "id": "c04",
+    "name": "Francesca Hughes",
+    "relation": "ECON 610 Econometrics project teammate",
+    "email": "francesca.hughes@harborviewinst.example.edu"
+  },
+  {
+    "id": "c05",
+    "name": "Lena Sato",
+    "relation": "ECON 610 Econometrics project teammate",
+    "email": "lena.sato@harborviewinst.example.edu"
+  },
+  {
+    "id": "c06",
+    "name": "Selin Novak",
+    "relation": "ECON 610 Econometrics project teammate",
+    "email": "selin.novak@harborviewinst.example.edu"
+  },
+  {
+    "id": "c07",
+    "name": "Quinn Sato",
+    "relation": "HOA treasurer",
+    "email": "quinn.sato@hoa.example.org",
+    "phone": "+1-555-0168"
+  },
+  {
+    "id": "c08",
+    "name": "Quinn Silva",
+    "relation": "head TA",
+    "email": "quinn.silva@harborviewinst.example.edu"
+  },
+  {
+    "id": "c09",
+    "name": "Rosa Nair",
+    "relation": "father",
+    "email": "rosa.nair@mail.example.com",
+    "phone": "+1-555-0118"
+  },
+  {
+    "id": "c10",
+    "name": "Ingrid Nair",
+    "relation": "brother",
+    "email": "ingrid.nair@mail.example.com",
+    "phone": "+1-555-0160"
+  },
+  {
+    "id": "c11",
+    "name": "Owen Silva",
+    "relation": "friend",
+    "email": "owen.silva@mail.example.com",
+    "phone": "+1-555-0160"
+  },
+  {
+    "id": "c12",
+    "name": "Smile Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@smiledental.example.com",
+    "phone": "+1-555-0186"
+  },
+  {
+    "id": "c13",
+    "name": "Riverside Family Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@riversidefamil.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Keystone Credit Union",
+    "relation": "bank",
+    "email": "alerts@keystonecredit.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Jonah Adeyemi",
+    "relation": "recruiter at Keel & Co",
+    "email": "jonah.adeyemi@keelco.example.com"
+  }
+]

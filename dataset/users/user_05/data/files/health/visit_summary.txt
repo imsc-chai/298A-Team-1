@@ -1,0 +1,7 @@
+Palo Verde Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Mei Okafor    DOB: 2003-01-23
+Insurance member ID: OWH-82409-7834
+
+Assessment: Atrial fibrillation (I48.91)
+Plan: start Apixaban 5 mg daily; follow-up visit in 4 weeks (2026-12-03).

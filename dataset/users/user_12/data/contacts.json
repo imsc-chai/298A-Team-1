@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Noah Okafor",
+    "relation": "manager",
+    "email": "noah.okafor@orbitlogistics.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Hiro Okafor",
+    "relation": "director (other team)",
+    "email": "hiro.okafor@orbitlogistics.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Alex Walsh",
+    "relation": "tennis partner",
+    "email": "alex.walsh@mail.example.com",
+    "phone": "+1-555-0184"
+  },
+  {
+    "id": "c04",
+    "name": "Alexandra Ivanova",
+    "relation": "acquaintance",
+    "email": "alexandra.ivanova@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Maya Yilmaz",
+    "relation": "teammate",
+    "email": "maya.yilmaz@orbitlogistics.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Laila Fischer",
+    "relation": "teammate",
+    "email": "laila.fischer@orbitlogistics.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Robin Ferreira",
+    "relation": "landlord",
+    "email": "robin.ferreira@rentals.example.com",
+    "phone": "+1-555-0160"
+  },
+  {
+    "id": "c08",
+    "name": "Robin Brooks",
+    "relation": "scrum lead",
+    "email": "robin.brooks@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Marcus Ivanova",
+    "relation": "mother",
+    "email": "marcus.ivanova@mail.example.com",
+    "phone": "+1-555-0189"
+  },
+  {
+    "id": "c10",
+    "name": "Rosa Ivanova",
+    "relation": "brother",
+    "email": "rosa.ivanova@mail.example.com",
+    "phone": "+1-555-0167"
+  },
+  {
+    "id": "c11",
+    "name": "Owen Duarte",
+    "relation": "friend",
+    "email": "owen.duarte@mail.example.com",
+    "phone": "+1-555-0165"
+  },
+  {
+    "id": "c12",
+    "name": "Bright Smile Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@brightsmileden.example.com",
+    "phone": "+1-555-0128"
+  },
+  {
+    "id": "c13",
+    "name": "Riverside Family Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@riversidefamil.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Keystone Credit Union",
+    "relation": "bank",
+    "email": "alerts@keystonecredit.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Victor Okafor",
+    "relation": "community lead at Keel & Co",
+    "email": "victor.okafor@keelco.example.com"
+  }
+]

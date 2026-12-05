@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Rosa Kim",
+    "relation": "manager",
+    "email": "rosa.kim@cedargrovemedi.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Felix Kim",
+    "relation": "practice director",
+    "email": "felix.kim@cedargrovemedi.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Alex Morgan",
+    "relation": "yoga friend",
+    "email": "alex.morgan@mail.example.com",
+    "phone": "+1-555-0192"
+  },
+  {
+    "id": "c04",
+    "name": "Alexandra Silva",
+    "relation": "acquaintance",
+    "email": "alexandra.silva@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Lena Kim",
+    "relation": "PTA parent",
+    "email": "lena.kim@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Arjun Petrov",
+    "relation": "PTA parent",
+    "email": "arjun.petrov@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jordan Reyes",
+    "relation": "landlord",
+    "email": "jordan.reyes@rentals.example.com",
+    "phone": "+1-555-0110"
+  },
+  {
+    "id": "c08",
+    "name": "Jordan Mensah",
+    "relation": "swim school coordinator",
+    "email": "jordan.mensah@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Aisha Ivanova",
+    "relation": "mother-in-law",
+    "email": "aisha.ivanova@mail.example.com",
+    "phone": "+1-555-0139"
+  },
+  {
+    "id": "c10",
+    "name": "Hannah Fischer",
+    "relation": "partner",
+    "email": "hannah.fischer@mail.example.com",
+    "phone": "+1-555-0195"
+  },
+  {
+    "id": "c11",
+    "name": "Kenji Nair",
+    "relation": "friend",
+    "email": "kenji.nair@mail.example.com",
+    "phone": "+1-555-0184"
+  },
+  {
+    "id": "c12",
+    "name": "Happy Teeth Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@happyteethdent.example.com",
+    "phone": "+1-555-0160"
+  },
+  {
+    "id": "c13",
+    "name": "Oakwood Health",
+    "relation": "doctor's office",
+    "email": "noreply@oakwoodhealth.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Evergreen Federal",
+    "relation": "bank",
+    "email": "alerts@evergreenfeder.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Priya Moreau",
+    "relation": "teacher at Westfield Elementary",
+    "email": "priya.moreau@vantagepartner.example.com"
+  }
+]

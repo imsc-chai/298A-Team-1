@@ -1,0 +1,7 @@
+Riverside Family Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Andre Sato    DOB: 1999-12-13
+Insurance member ID: RFC-37892-8154
+
+Assessment: Chronic kidney disease (N18.3)
+Plan: start Losartan 50 mg daily; follow-up visit in 4 weeks (2026-12-03).

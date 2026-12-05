@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Co-op Market Day\nTuesday, November 17\n11:00 AM - 3:00 PM\nOld Mill courtyard\nBooths are free\nSell your prints and goods\nVantage Partners: booth 7",
+    "facts": {
+      "event": "Co-op Market Day",
+      "start": "2026-11-17T11:00",
+      "end": "2026-11-17T15:00",
+      "location": "Old Mill courtyard"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Hilltop Grocery\n2515 Elm St, San Diego\nSAT 11-28-26  5:58PM\nReceipt #7967-41   Cashier Ben\nEggs dozen  4.11\nSpinach  3.52\nApples 2lb  4.11\nCelery  2.48\nYogurt 4pk  4.26\nTomato sauce  2.59\nWhipped cream  3.87\n1 x Brussels sprouts  4.11\nPasta  2.54\nStuffing mix  3.03\nTOTAL  34.62\nVISA ****7853  34.62\nYou saved today  3.88\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Hilltop Grocery",
+      "category": "groceries",
+      "total": 34.62
+    }
+  }
+}

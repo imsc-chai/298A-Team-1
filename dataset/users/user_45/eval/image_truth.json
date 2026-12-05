@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Senior Tech Help Day\nTuesday, November 17\n11:00 AM - 3:00 PM\nSenior Center room B\nOne-on-one help\nBring your phone or tablet",
+    "facts": {
+      "event": "Senior Tech Help Day",
+      "start": "2026-11-17T11:00",
+      "end": "2026-11-17T15:00",
+      "location": "Senior Center room B"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "HILLTOP GROCERY\n1928 2nd Ave, Pittsburgh\nTel 555-0137\n11/28/2026   4:22 PM\nReceipt #5862-20   Cashier Lu\nDark chocolate  3.08\nBananas  2.07\nCelery  2.55\n1 x Rolls 12ct  4.28\nSpinach  3.15\nBread loaf  4.10\nSUBTOTAL  19.23\nTOTAL  19.23\nVISA ****6765  19.23\nTHANK YOU - COME AGAIN",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Hilltop Grocery",
+      "category": "groceries",
+      "total": 19.23
+    }
+  }
+}

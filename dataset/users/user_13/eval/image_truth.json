@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "AI IN BUSINESS PANEL\nThursday, November 19\n10:00 AM - 2:00 PM\nConvention Center room 204\n4 speakers | live Q&A\nRegister at the door\nKeel & Co: booth 27",
+    "facts": {
+      "event": "AI in Business Panel",
+      "start": "2026-11-19T10:00",
+      "end": "2026-11-19T14:00",
+      "location": "Convention Center room 204"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "MARKET SQUARE FOODS\n2600 Elm St, Chicago\nTel 555-0132\n11/28/2026   5:38 PM\nReceipt #5486-34   Cashier Teo\nCranberries  3.24\nSparkling water  4.98\nYogurt 4pk  5.30\nGreen beans 1lb  2.76\n1 x Eggs dozen  4.97\nSUBTOTAL  21.25\nTOTAL  21.25\nVISA ****4601  21.25\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Market Square Foods",
+      "category": "groceries",
+      "total": 21.25
+    }
+  }
+}

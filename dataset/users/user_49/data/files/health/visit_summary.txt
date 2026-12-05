@@ -1,0 +1,7 @@
+Northgate Medical - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Zoe Tanaka    DOB: 1962-06-26
+Insurance member ID: NGM-90279-5232
+
+Assessment: Bipolar II disorder (F31.81)
+Plan: start Lamotrigine 100 mg daily; follow-up visit in 4 weeks (2026-12-03).

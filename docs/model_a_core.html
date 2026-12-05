@@ -1,0 +1,288 @@
+<title>Model A Core</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: same visual system as the Model A pipeline page. Core idea up top, one figure, then a real worked trace as a ledger of steps. */
+:root {
+  --bg: #f6f7f5; --surface: #ffffff; --fg: #1d2421; --muted: #5d6863; --line: #3a4540;
+  --llm-fill: #dcebf3; --llm-stroke: #2c6684; --code-fill: #f3ead6; --code-stroke: #8a6a1d;
+  --mix-fill: #e6ece2; --mix-stroke: #4f6b45; --engine: #7b8580; --codebg: #eef1ee;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #141917; --surface: #1b2220; --fg: #e3e9e6; --muted: #9aa6a0; --line: #b9c4bf;
+  --llm-fill: #18323f; --llm-stroke: #7fb7d4; --code-fill: #3a3119; --code-stroke: #d8b25a;
+  --mix-fill: #243222; --mix-stroke: #9cc28d; --engine: #8d9893; --codebg: #222a27; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #141917; --surface: #1b2220; --fg: #e3e9e6; --muted: #9aa6a0; --line: #b9c4bf;
+  --llm-fill: #18323f; --llm-stroke: #7fb7d4; --code-fill: #3a3119; --code-stroke: #d8b25a;
+  --mix-fill: #243222; --mix-stroke: #9cc28d; --engine: #8d9893; --codebg: #222a27; color-scheme: dark; }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+main { max-width: 1000px; margin: 0 auto; padding-block: 32px 56px; display: grid; gap: 32px; }
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(26px, 4vw, 36px); margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 600; font-size: 21px; margin: 0 0 12px; text-wrap: balance; }
+p { margin: 0; max-width: 70ch; }
+.lede { color: var(--muted); margin-top: 8px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.ideas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 720px) { .ideas { grid-template-columns: 1fr; } }
+.idea { border-left: 3px solid var(--line); padding: 4px 0 4px 14px; display: grid; gap: 4px; }
+.idea.llm { border-color: var(--llm-stroke); } .idea.code { border-color: var(--code-stroke); } .idea.mix { border-color: var(--mix-stroke); }
+.idea b { font-family: var(--display); font-weight: 600; font-size: 16px; }
+.idea span { color: var(--muted); font-size: 14px; }
+figure { margin: 0; background: var(--surface); border: 1px solid color-mix(in srgb, var(--line) 25%, transparent); border-radius: 10px; padding: 16px; }
+.scroll { overflow-x: auto; }
+svg.diagram { display: block; width: 100%; min-width: 760px; height: auto; color: var(--line); font-family: var(--body); }
+figcaption { color: var(--muted); font-size: 14px; margin-top: 12px; max-width: 80ch; }
+.b-llm { fill: var(--llm-fill); stroke: var(--llm-stroke); }
+.b-code { fill: var(--code-fill); stroke: var(--code-stroke); }
+.b-mix { fill: var(--mix-fill); stroke: var(--mix-stroke); }
+.b-plain { fill: var(--surface); stroke: var(--engine); }
+.t { fill: var(--fg); font-size: 14px; font-weight: 600; font-family: var(--display); }
+.s { fill: var(--muted); font-size: 11.5px; }
+.m { fill: var(--fg); font-size: 11px; font-family: var(--mono); }
+.lbl { fill: var(--fg); font-size: 11px; }
+.cap { fill: var(--muted); font-size: 11px; letter-spacing: 0.08em; font-family: var(--mono); }
+.wire { stroke: currentColor; stroke-width: 1.4; fill: none; }
+.wire.dash { stroke-dasharray: 4 4; }
+.trace { display: grid; gap: 0; border-top: 1px solid color-mix(in srgb, var(--line) 20%, transparent); }
+.row { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 14px 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 20%, transparent); }
+@media (max-width: 640px) { .row { grid-template-columns: 1fr; gap: 6px; } }
+.who { display: grid; gap: 6px; align-content: start; }
+.step { font-family: var(--display); font-weight: 600; font-size: 15px; }
+.pill { justify-self: start; font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid; white-space: nowrap; }
+.pill.llm { background: var(--llm-fill); border-color: var(--llm-stroke); }
+.pill.code { background: var(--code-fill); border-color: var(--code-stroke); }
+.pill.mix { background: var(--mix-fill); border-color: var(--mix-stroke); }
+.what { display: grid; gap: 8px; min-width: 0; }
+.what p { font-size: 14.5px; }
+pre { margin: 0; background: var(--codebg); border-radius: 6px; padding: 10px 12px; overflow-x: auto;
+  font-family: var(--mono); font-size: 12.5px; line-height: 1.5; white-space: pre; color: var(--fg); }
+.tag { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.flag { color: var(--code-stroke); font-weight: 600; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid color-mix(in srgb, var(--line) 20%, transparent); vertical-align: top; }
+th { font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+td code, p code { font-family: var(--mono); font-size: 13px; }
+.tablewrap { overflow-x: auto; }
+</style>
+
+<main>
+  <header>
+    <div class="eyebrow">Project 17 · Part 3 · Model A internals</div>
+    <h1>How Model A actually works</h1>
+    <p class="lede">The core design in four ideas, one picture of the loop, and one real question traced step by step with the actual data Model A sees. Nothing is trained: Qwen3.5-9B runs as downloaded, at temperature 0.</p>
+  </header>
+
+  <section>
+    <h2>The four core ideas</h2>
+    <div class="ideas">
+      <div class="idea llm"><b>1. The model only fills in forms</b><span>Every Qwen call gets a fixed JSON form (a schema) and must answer in that shape, like "steps: [...]" or "compute: availability". It never touches the data or tools directly.</span></div>
+      <div class="idea code"><b>2. Code does everything with the data</b><span>Code runs the searches, reads the calendar and files, and calls the tools. Everything found goes into an evidence list.</span></div>
+      <div class="idea mix"><b>3. Exact facts are computed, not guessed</b><span>Free or busy, counts, sums, rankings, weekdays and "next event" are done in Python. The result is written as a note that the model must follow.</span></div>
+      <div class="idea code"><b>4. Code checks the model's output</b><span>Before anything is changed or said: secrets are blocked, emails are shown to you first, dates are repaired, free/busy must agree with the code, and stars are removed.</span></div>
+    </div>
+  </section>
+
+  <figure>
+    <div class="scroll">
+    <svg class="diagram" viewBox="0 0 900 400" role="img"
+      aria-label="The core loop: code sends Qwen a form plus evidence; Qwen returns a filled form; code acts on it by calling tools on the user's data and records results as evidence and notes, which feed the next form; the final answer is written from evidence and notes and checked by code.">
+      <defs>
+        <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+        </marker>
+      </defs>
+      <text class="cap" x="120" y="18" text-anchor="middle">THE MODEL (QWEN, LOCAL)</text>
+      <text class="cap" x="450" y="18" text-anchor="middle">MODEL A CODE</text>
+      <text class="cap" x="780" y="18" text-anchor="middle">YOUR DATA (VIA TOOLS)</text>
+
+      <rect class="b-llm" x="20" y="34" width="200" height="300" rx="8"/>
+      <text class="t" x="120" y="60" text-anchor="middle">Qwen3.5-9B</text>
+      <text class="s" x="120" y="80" text-anchor="middle">fills one form per call</text>
+      <text class="m" x="120" y="106" text-anchor="middle">UNDERSTAND → tasks</text>
+      <text class="m" x="120" y="128" text-anchor="middle">PLAN   → steps</text>
+      <text class="m" x="120" y="150" text-anchor="middle">REFLECT → more steps</text>
+      <text class="m" x="120" y="172" text-anchor="middle">DECIDE → compute,</text>
+      <text class="m" x="120" y="188" text-anchor="middle">         tool, clarify</text>
+      <text class="m" x="120" y="210" text-anchor="middle">SLOT   → start, end</text>
+      <text class="m" x="120" y="232" text-anchor="middle">ARGS   → tool inputs</text>
+      <text class="m" x="120" y="254" text-anchor="middle">ANSWER → plain text</text>
+      <text class="s" x="120" y="290" text-anchor="middle">5–7 calls per question</text>
+      <text class="s" x="120" y="306" text-anchor="middle">~70 s per task on average (test)</text>
+
+      <rect class="b-code" x="330" y="34" width="240" height="88" rx="8"/>
+      <text class="t" x="450" y="58" text-anchor="middle">Pipeline (agent.py)</text>
+      <text class="s" x="450" y="78" text-anchor="middle">asks for each form in order,</text>
+      <text class="s" x="450" y="94" text-anchor="middle">runs what the form says,</text>
+      <text class="s" x="450" y="110" text-anchor="middle">routes some questions by rule</text>
+
+      <rect class="b-plain" x="330" y="150" width="115" height="110" rx="8"/>
+      <text class="t" x="387" y="174" text-anchor="middle">Evidence</text>
+      <text class="s" x="387" y="194" text-anchor="middle">what was found</text>
+      <text class="s" x="387" y="214" text-anchor="middle">emails, events,</text>
+      <text class="s" x="387" y="230" text-anchor="middle">files, photos,</text>
+      <text class="s" x="387" y="246" text-anchor="middle">contacts</text>
+
+      <rect class="b-plain" x="455" y="150" width="115" height="110" rx="8"/>
+      <text class="t" x="512" y="174" text-anchor="middle">Notes</text>
+      <text class="s" x="512" y="194" text-anchor="middle">what code worked</text>
+      <text class="s" x="512" y="210" text-anchor="middle">out or did:</text>
+      <text class="s" x="512" y="230" text-anchor="middle">FREE · SUM · ASKED</text>
+      <text class="s" x="512" y="246" text-anchor="middle">ACTION DONE</text>
+
+      <rect class="b-mix" x="330" y="288" width="240" height="96" rx="8"/>
+      <text class="t" x="450" y="312" text-anchor="middle">Calculators + guards</text>
+      <text class="s" x="450" y="332" text-anchor="middle">free/busy · count · sum · stats</text>
+      <text class="s" x="450" y="348" text-anchor="middle">weekday · next event · date fix</text>
+      <text class="s" x="450" y="364" text-anchor="middle">secret block · ask before email</text>
+
+      <rect class="b-plain" x="680" y="34" width="200" height="88" rx="8"/>
+      <text class="t" x="780" y="58" text-anchor="middle">Search index</text>
+      <text class="s" x="780" y="78" text-anchor="middle">keyword + meaning,</text>
+      <text class="s" x="780" y="94" text-anchor="middle">built from a snapshot</text>
+      <text class="s" x="780" y="110" text-anchor="middle">of your visible data</text>
+
+      <rect class="b-plain" x="680" y="150" width="200" height="234" rx="8"/>
+      <text class="t" x="780" y="174" text-anchor="middle">Engine tools</text>
+      <text class="m" x="780" y="200" text-anchor="middle">calendar.search</text>
+      <text class="m" x="780" y="218" text-anchor="middle">calendar.create</text>
+      <text class="m" x="780" y="236" text-anchor="middle">calendar.update</text>
+      <text class="m" x="780" y="254" text-anchor="middle">emails.search/send</text>
+      <text class="m" x="780" y="272" text-anchor="middle">files.read</text>
+      <text class="m" x="780" y="290" text-anchor="middle">contacts.search</text>
+      <text class="m" x="780" y="308" text-anchor="middle">ask_user</text>
+      <text class="m" x="780" y="326" text-anchor="middle">memory.*</text>
+      <text class="s" x="780" y="356" text-anchor="middle">same tools every</text>
+      <text class="s" x="780" y="372" text-anchor="middle">system gets</text>
+
+      <!-- model <-> pipeline -->
+      <path class="wire" d="M328 60 H222" marker-end="url(#ah)"/>
+      <text class="lbl" x="275" y="54" text-anchor="middle">form + evidence</text>
+      <path class="wire" d="M222 96 H328" marker-end="url(#ah)"/>
+      <text class="lbl" x="275" y="90" text-anchor="middle">filled form (JSON)</text>
+      <!-- pipeline -> evidence/notes -->
+      <path class="wire" d="M400 122 V148" marker-end="url(#ah)"/>
+      <path class="wire" d="M512 122 V148" marker-end="url(#ah)"/>
+      <!-- evidence/notes feed the next form -->
+      <path class="wire dash" d="M330 205 H276 V76 H222" marker-end="url(#ah)"/>
+      <text class="lbl" x="272" y="200" text-anchor="end">read by</text>
+      <text class="lbl" x="272" y="214" text-anchor="end">every call</text>
+      <!-- calculators -->
+      <path class="wire" d="M450 286 V262" marker-end="url(#ah)"/>
+      <text class="lbl" x="458" y="279">writes notes</text>
+      <!-- pipeline <-> data -->
+      <path class="wire" d="M572 66 H678" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text class="lbl" x="625" y="60" text-anchor="middle">search · top hits</text>
+      <path class="wire" d="M572 104 H640 V230 H678" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text class="lbl" x="632" y="168" text-anchor="end">tool</text>
+      <text class="lbl" x="632" y="182" text-anchor="end">calls</text>
+      <path class="wire" d="M572 336 H678" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text class="lbl" x="625" y="330" text-anchor="middle">exact reads</text>
+    </svg>
+    </div>
+    <figcaption>The loop: code hands Qwen a form plus the evidence so far, Qwen fills it in, and code carries it out against your data. Every result lands in evidence or notes, which the next form reads. Qwen decides what to look for and how to word things; code decides what is true.</figcaption>
+  </figure>
+
+  <section>
+    <h2>One real question, step by step</h2>
+    <p class="lede">user_29 (a parent), pretend today Tuesday Nov 17, 9:00 AM: <strong>"What's on tomorrow, and am I free at 3pm then?"</strong> The notes and the answer below are copied from an actual development run (Nov 26, on the earlier v0.2 data, before the final dev/val/test split). The final version first runs an UNDERSTAND form that cleans up the message and splits it into separate tasks; the steps below then run for each task. The plan and decide forms show their real shape; their exact wording varies from run to run.</p>
+    <div class="trace">
+      <div class="row">
+        <div class="who"><span class="step">Dates</span><span class="pill code">code</span></div>
+        <div class="what"><p>Before any model call, code writes a date table so the model never has to work out dates.</p>
+<pre>today: Tuesday 2026-11-17 09:00
+tomorrow: Wednesday 2026-11-18
+this Friday: 2026-11-20 · next Monday: 2026-11-23 · ...</pre></div>
+      </div>
+      <div class="row">
+        <div class="who"><span class="step">① Plan</span><span class="pill llm">Qwen</span></div>
+        <div class="what"><p>Qwen fills the plan form, using the date table.</p>
+<pre>{"goal": "list tomorrow and check 3pm", "risk": "none",
+ "steps": [{"type": "calendar_day", "date": "2026-11-18"},
+           {"type": "compute", "op": "availability"}]}</pre></div>
+      </div>
+      <div class="row">
+        <div class="who"><span class="step">② Gather</span><span class="pill code">code</span></div>
+        <div class="what"><p>Code runs one broad search with the question, then the planned steps. Here it calls <code>calendar.search</code> for Nov 18 and adds each event to the evidence.</p>
+<pre>CALENDAR EVENT ev_..: Kids' soccer practice | Wed Nov 18 10:00 to 11:30 | location: Westfield park
+CALENDAR EVENT ev_..: PTA committee meeting | Wed Nov 18 12:00 to 12:45 | with: Iris Nair, Lucas Blake
+CALENDAR EVENT ev_..: Car wash | Wed Nov 18 14:30 to 15:00 | location: Sparkle Car Wash
+CALENDAR EVENT ev_..: Call with Diego | Wed Nov 18 19:30 to 20:00</pre></div>
+      </div>
+      <div class="row">
+        <div class="who"><span class="step">③ Reflect</span><span class="pill llm">Qwen</span></div>
+        <div class="what"><p>Qwen is asked "is anything missing?" Here the whole day is already in the evidence, so it returns <code>{"more": []}</code>.</p></div>
+      </div>
+      <div class="row">
+        <div class="who"><span class="step">④ Decide</span><span class="pill llm">Qwen</span><span class="pill code">rule</span></div>
+        <div class="what"><p>Qwen fills <code>{"compute": "availability", "tool": "none", "clarify": ""}</code>. A question never changes anything, so tool is none. A code rule also catches "am I free" and forces the availability check, even if Qwen forgot it.</p></div>
+      </div>
+      <div class="row">
+        <div class="who"><span class="step">⑥ Compute</span><span class="pill mix">Qwen + code</span></div>
+        <div class="what"><p>Qwen only extracts the slot: <code>{"start": "2026-11-18T15:00", "end": "2026-11-18T15:00"}</code>. Code then checks every event for overlap. The car wash ends at 15:00, which only touches 3pm and doesn't overlap it.</p>
+<pre>DATE FACTS (code): November 18, 2026 is a Wednesday
+AVAILABILITY (checked in code) for 2026-11-18T15:00 to 15:01: <span class="flag">FREE</span> - no clash. The user IS free then; say so.
+(Car wash 14:30-15:00 only touches the slot - an event that ends when the slot starts does NOT block it)</pre></div>
+      </div>
+      <div class="row">
+        <div class="who"><span class="step">⑦ Act</span><span class="pill code">skipped</span></div>
+        <div class="what"><p>tool = none, so nothing is changed.</p></div>
+      </div>
+      <div class="row">
+        <div class="who"><span class="step">⑧ Answer</span><span class="pill llm">Qwen</span><span class="pill code">guards</span></div>
+        <div class="what"><p>Qwen writes the reply from the evidence and notes only. Code then checks it: if the reply said "not free" while the note says FREE, it would be sent back once to be rewritten. It also removes ** and trailing "would you like me to…" offers.</p>
+<pre>Tomorrow is Wednesday, November 18. Here is what is on your calendar:
+- Kids' soccer practice from 10:00 AM to 11:30 AM at Westfield park
+- PTA committee meeting from 12:00 PM to 12:45 PM at the School library with Iris Nair and Lucas Blake
+- Car wash from 2:30 PM to 3:00 PM at Sparkle Car Wash
+- Call with Diego from 7:30 PM to 8:00 PM
+
+You are free at 3:00 PM tomorrow. The car wash event ends exactly at 3:00 PM,
+so that slot does not block your time.</pre></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>When the question asks for a change</h2>
+    <p>For "Move my dentist appointment to Friday at 4", the same loop runs, and then ⑦ Act does real work:</p>
+    <div class="tablewrap">
+    <table>
+      <thead><tr><th>Who</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill llm">Qwen</span></td><td>Fills the tool form: <code>calendar_update</code>, the event id, new start and end.</td></tr>
+        <tr><td><span class="pill code">code</span></td><td>Checks the event really is the one you named, repairs a wrong year, and moves a time already past to the next week.</td></tr>
+        <tr><td><span class="pill code">engine</span></td><td>Your consent settings say moving needs a yes, so the engine replies "confirmation_required".</td></tr>
+        <tr><td><span class="pill code">code</span></td><td>Asks you in plain words: "Should I move 'Dentist' from Thu Nov 19 10:00 to Fri Nov 20 16:00?"</td></tr>
+        <tr><td><span class="pill code">code</span></td><td>On yes, makes the change, saves the old time for "undo that", and writes "ACTION DONE: MOVED ..." as a note.</td></tr>
+        <tr><td><span class="pill llm">Qwen</span></td><td>Writes the answer, and may only claim what the notes say happened.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="margin-top:12px">Emails are stricter: Model A always shows you the recipient, subject and message before sending, and code blocks any message containing passwords, bank, card or ID numbers.</p>
+  </section>
+
+  <section>
+    <h2>Where each piece lives</h2>
+    <div class="tablewrap">
+    <table>
+      <thead><tr><th>File</th><th>What it holds</th></tr></thead>
+      <tbody>
+        <tr><td><code>model_a/agent.py</code></td><td>The pipeline order, code routing rules, memory shortcut, answer prompt and answer checks</td></tr>
+        <tr><td><code>model_a/planner.py</code></td><td>The plan, reflect and decide forms and their instructions</td></tr>
+        <tr><td><code>model_a/executor.py</code></td><td>Gather, the calculators, act, the safety checks and undo</td></tr>
+        <tr><td><code>model_a/index.py</code></td><td>The search index: keyword (BM25) + meaning (nomic embeddings), photos read once by Qwen vision</td></tr>
+        <tr><td><code>model_a/dates.py</code></td><td>The date table and date ranges ("this week", "next Friday")</td></tr>
+        <tr><td><code>model_a/llm.py</code></td><td>One function that calls Qwen through Ollama on the laptop, with the form attached</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+</main>

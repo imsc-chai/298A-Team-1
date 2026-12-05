@@ -1,0 +1,7 @@
+Palo Verde Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Pablo Sato    DOB: 1980-12-08
+Insurance member ID: NGM-86140-9385
+
+Assessment: Type 2 diabetes mellitus (E11.9)
+Plan: start Metformin 500 mg daily; follow-up visit in 4 weeks (2026-12-03).

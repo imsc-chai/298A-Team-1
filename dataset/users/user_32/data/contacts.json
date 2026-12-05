@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Victor Morgan",
+    "relation": "main client (account lead)",
+    "email": "victor.morgan@kestrel.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Ethan Morgan",
+    "relation": "client (different company)",
+    "email": "ethan.morgan@harbordigital.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Gabe Dubois",
+    "relation": "climbing buddy",
+    "email": "gabe.dubois@mail.example.com",
+    "phone": "+1-555-0126"
+  },
+  {
+    "id": "c04",
+    "name": "Gabriela Walsh",
+    "relation": "acquaintance",
+    "email": "gabriela.walsh@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Hiro Larsen",
+    "relation": "collaborator",
+    "email": "hiro.larsen@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Selin Ortiz",
+    "relation": "collaborator",
+    "email": "selin.ortiz@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Avery Larsen",
+    "relation": "landlord",
+    "email": "avery.larsen@rentals.example.com",
+    "phone": "+1-555-0137"
+  },
+  {
+    "id": "c08",
+    "name": "Avery Sato",
+    "relation": "coworking community manager",
+    "email": "avery.sato@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Aisha Banerjee",
+    "relation": "mother",
+    "email": "aisha.banerjee@mail.example.com",
+    "phone": "+1-555-0155"
+  },
+  {
+    "id": "c10",
+    "name": "Pablo Banerjee",
+    "relation": "sibling",
+    "email": "pablo.banerjee@mail.example.com",
+    "phone": "+1-555-0171"
+  },
+  {
+    "id": "c11",
+    "name": "Sofia Adeyemi",
+    "relation": "friend",
+    "email": "sofia.adeyemi@mail.example.com",
+    "phone": "+1-555-0156"
+  },
+  {
+    "id": "c12",
+    "name": "Gentle Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@gentledental.example.com",
+    "phone": "+1-555-0123"
+  },
+  {
+    "id": "c13",
+    "name": "Oakwood Health",
+    "relation": "doctor's office",
+    "email": "noreply@oakwoodhealth.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Keystone Credit Union",
+    "relation": "bank",
+    "email": "alerts@keystonecredit.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Esther Nguyen",
+    "relation": "community manager at Brightline Labs",
+    "email": "esther.nguyen@brightlinelabs.example.com"
+  }
+]

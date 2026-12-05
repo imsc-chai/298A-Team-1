@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Quinn Ortiz,HOA,271,paid
+2026-11-09,City Power,electricity,58.87,paid
+2026-11-12,FiberNet,internet,62.31,paid
+2026-11-20,City Water,water,33.78,due 2026-12-05

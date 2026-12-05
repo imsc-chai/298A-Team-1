@@ -1,0 +1,7 @@
+Oakwood Health - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Owen Fischer    DOB: 1978-03-28
+Insurance member ID: PVH-42776-8220
+
+Assessment: Generalized anxiety disorder (F41.1)
+Plan: start Sertraline 50 mg daily; follow-up visit in 4 weeks (2026-12-03).

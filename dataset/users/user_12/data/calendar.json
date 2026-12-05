@@ -1,0 +1,1276 @@
+[
+  {
+    "id": "ev_001",
+    "title": "Lunch with Owen",
+    "start": "2026-11-01T12:30",
+    "end": "2026-11-01T13:30",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_002",
+    "title": "Project review",
+    "start": "2026-11-02T15:30",
+    "end": "2026-11-02T16:30",
+    "location": "Room 3C",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_003",
+    "title": "Tennis with Alex",
+    "start": "2026-11-02T18:30",
+    "end": "2026-11-02T19:30",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_004",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-03T09:00",
+    "end": "2026-11-03T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_005",
+    "title": "1:1 with Noah",
+    "start": "2026-11-03T10:30",
+    "end": "2026-11-03T11:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_006",
+    "title": "Interview panel",
+    "start": "2026-11-03T12:00",
+    "end": "2026-11-03T13:00",
+    "location": "Room 5A",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T11:00"
+  },
+  {
+    "id": "ev_007",
+    "title": "Call with Marcus",
+    "start": "2026-11-03T18:30",
+    "end": "2026-11-03T19:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_008",
+    "title": "Team sync",
+    "start": "2026-11-04T12:00",
+    "end": "2026-11-04T12:45",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_009",
+    "title": "Expense reports",
+    "start": "2026-11-04T14:30",
+    "end": "2026-11-04T15:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T11:30"
+  },
+  {
+    "id": "ev_010",
+    "title": "Project review",
+    "start": "2026-11-04T16:30",
+    "end": "2026-11-04T17:30",
+    "location": "Room 3C",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T13:30"
+  },
+  {
+    "id": "ev_011",
+    "title": "Grocery run",
+    "start": "2026-11-04T20:00",
+    "end": "2026-11-04T20:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T20:00"
+  },
+  {
+    "id": "ev_012",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-05T09:00",
+    "end": "2026-11-05T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_013",
+    "title": "Project review",
+    "start": "2026-11-05T13:00",
+    "end": "2026-11-05T14:00",
+    "location": "Room 3C",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T09:00"
+  },
+  {
+    "id": "ev_014",
+    "title": "Tennis with Alex",
+    "start": "2026-11-05T18:30",
+    "end": "2026-11-05T19:30",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_015",
+    "title": "Doctor appointment - Riverside Family Clinic",
+    "start": "2026-11-06T10:30",
+    "end": "2026-11-06T11:15",
+    "location": "Riverside Family Clinic",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T09:20"
+  },
+  {
+    "id": "ev_016",
+    "title": "Sprint planning",
+    "start": "2026-11-06T13:00",
+    "end": "2026-11-06T15:00",
+    "location": "Room 2A",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_017",
+    "title": "Morning run",
+    "start": "2026-11-07T07:00",
+    "end": "2026-11-07T07:45",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T00:00"
+  },
+  {
+    "id": "ev_018",
+    "title": "Interview panel",
+    "start": "2026-11-07T12:30",
+    "end": "2026-11-07T13:30",
+    "location": "Room 5A",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T07:30"
+  },
+  {
+    "id": "ev_019",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-07T16:00",
+    "end": "2026-11-07T17:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-04T10:00"
+  },
+  {
+    "id": "ev_020",
+    "title": "Morning run",
+    "start": "2026-11-08T07:30",
+    "end": "2026-11-08T08:15",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T23:30"
+  },
+  {
+    "id": "ev_021",
+    "title": "Project review",
+    "start": "2026-11-08T15:00",
+    "end": "2026-11-08T16:00",
+    "location": "Room 3C",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T12:00"
+  },
+  {
+    "id": "ev_022",
+    "title": "Lunch with Owen",
+    "start": "2026-11-09T12:00",
+    "end": "2026-11-09T13:00",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T12:00"
+  },
+  {
+    "id": "ev_023",
+    "title": "Tennis with Alex",
+    "start": "2026-11-09T18:30",
+    "end": "2026-11-09T19:30",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_024",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-10T09:00",
+    "end": "2026-11-10T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_025",
+    "title": "1:1 with Noah",
+    "start": "2026-11-10T10:30",
+    "end": "2026-11-10T11:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-09T20:04",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_026",
+    "title": "Dentist - cleaning",
+    "start": "2026-11-10T13:00",
+    "end": "2026-11-10T14:00",
+    "location": "Bright Smile Dental",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-08T16:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:30"
+  },
+  {
+    "id": "ev_027",
+    "title": "All-hands",
+    "start": "2026-11-10T15:00",
+    "end": "2026-11-10T16:00",
+    "location": "Main hall",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-10T04:50",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-09T08:00"
+  },
+  {
+    "id": "ev_028",
+    "title": "Interview panel",
+    "start": "2026-11-11T11:00",
+    "end": "2026-11-11T12:00",
+    "location": "Room 5A",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T07:00"
+  },
+  {
+    "id": "ev_029",
+    "title": "Team sync",
+    "start": "2026-11-11T12:00",
+    "end": "2026-11-11T12:45",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_030",
+    "title": "Grocery run",
+    "start": "2026-11-11T18:30",
+    "end": "2026-11-11T19:15",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T14:30"
+  },
+  {
+    "id": "ev_031",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-12T09:00",
+    "end": "2026-11-12T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_032",
+    "title": "Call with Marcus",
+    "start": "2026-11-12T18:00",
+    "end": "2026-11-12T18:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T17:00"
+  },
+  {
+    "id": "ev_033",
+    "title": "Tennis with Alex",
+    "start": "2026-11-12T18:30",
+    "end": "2026-11-12T19:30",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_034",
+    "title": "1:1 with Noah (moved)",
+    "start": "2026-11-13T10:30",
+    "end": "2026-11-13T11:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T20:04"
+  },
+  {
+    "id": "ev_035",
+    "title": "Sprint planning",
+    "start": "2026-11-13T13:00",
+    "end": "2026-11-13T15:00",
+    "location": "Room 2A",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_036",
+    "title": "Call with Marcus",
+    "start": "2026-11-13T19:00",
+    "end": "2026-11-13T19:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T10:00"
+  },
+  {
+    "id": "ev_037",
+    "title": "Call with Marcus",
+    "start": "2026-11-13T21:00",
+    "end": "2026-11-13T21:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T21:00"
+  },
+  {
+    "id": "ev_038",
+    "title": "Lunch with Owen",
+    "start": "2026-11-14T12:00",
+    "end": "2026-11-14T13:00",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T07:00"
+  },
+  {
+    "id": "ev_039",
+    "title": "Interview panel",
+    "start": "2026-11-14T14:00",
+    "end": "2026-11-14T15:00",
+    "location": "Room 5A",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T14:00"
+  },
+  {
+    "id": "ev_040",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-14T15:00",
+    "end": "2026-11-14T16:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T15:00"
+  },
+  {
+    "id": "ev_041",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-15T09:30",
+    "end": "2026-11-15T11:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T00:30"
+  },
+  {
+    "id": "ev_042",
+    "title": "Grocery run",
+    "start": "2026-11-15T18:30",
+    "end": "2026-11-15T19:15",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T10:30"
+  },
+  {
+    "id": "ev_043",
+    "title": "All-hands",
+    "start": "2026-11-16T12:30",
+    "end": "2026-11-16T13:30",
+    "location": "Main hall",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T05:30"
+  },
+  {
+    "id": "ev_044",
+    "title": "Roadmap review chat with Hiro Okafor",
+    "start": "2026-11-16T15:00",
+    "end": "2026-11-16T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-08T17:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T10:00"
+  },
+  {
+    "id": "ev_045",
+    "title": "Tennis with Alex",
+    "start": "2026-11-16T18:30",
+    "end": "2026-11-16T19:30",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_046",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-17T09:00",
+    "end": "2026-11-17T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_047",
+    "title": "1:1 with Noah",
+    "start": "2026-11-17T10:30",
+    "end": "2026-11-17T11:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-16T14:00",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_048",
+    "title": "All-hands",
+    "start": "2026-11-17T15:00",
+    "end": "2026-11-17T16:00",
+    "location": "Main hall",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T13:00"
+  },
+  {
+    "id": "ev_049",
+    "title": "Project review",
+    "start": "2026-11-17T16:30",
+    "end": "2026-11-17T17:30",
+    "location": "Room 3C",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T18:00"
+  },
+  {
+    "id": "ev_050",
+    "title": "Grocery run",
+    "start": "2026-11-17T18:00",
+    "end": "2026-11-17T18:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T20:00"
+  },
+  {
+    "id": "ev_051",
+    "title": "Morning run",
+    "start": "2026-11-18T06:00",
+    "end": "2026-11-18T06:45",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T23:00"
+  },
+  {
+    "id": "ev_052",
+    "title": "Team sync",
+    "start": "2026-11-18T12:00",
+    "end": "2026-11-18T12:45",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_053",
+    "title": "Expense reports",
+    "start": "2026-11-18T13:30",
+    "end": "2026-11-18T14:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T04:30"
+  },
+  {
+    "id": "ev_054",
+    "title": "Deep-dive: churn analysis",
+    "start": "2026-11-18T16:30",
+    "end": "2026-11-18T18:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T11:30"
+  },
+  {
+    "id": "ev_055",
+    "title": "Dry cleaning pickup",
+    "start": "2026-11-18T18:00",
+    "end": "2026-11-18T18:30",
+    "location": "Main St Cleaners",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T11:00"
+  },
+  {
+    "id": "ev_056",
+    "title": "Call with Marcus",
+    "start": "2026-11-18T21:00",
+    "end": "2026-11-18T21:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T18:00"
+  },
+  {
+    "id": "ev_057",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-19T09:00",
+    "end": "2026-11-19T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_058",
+    "title": "Expense reports",
+    "start": "2026-11-19T14:00",
+    "end": "2026-11-19T15:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T06:00"
+  },
+  {
+    "id": "ev_059",
+    "title": "Dentist - cleaning",
+    "start": "2026-11-19T17:00",
+    "end": "2026-11-19T18:00",
+    "location": "Bright Smile Dental",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T16:20"
+  },
+  {
+    "id": "ev_060",
+    "title": "Tennis with Alex",
+    "start": "2026-11-19T18:30",
+    "end": "2026-11-19T19:30",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_061",
+    "title": "Lunch with Owen",
+    "start": "2026-11-20T12:00",
+    "end": "2026-11-20T13:00",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T07:00"
+  },
+  {
+    "id": "ev_062",
+    "title": "Sprint planning",
+    "start": "2026-11-20T13:00",
+    "end": "2026-11-20T15:00",
+    "location": "Room 2A",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_063",
+    "title": "Roadmap review chat with Hiro Okafor",
+    "start": "2026-11-20T15:00",
+    "end": "2026-11-20T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-19T15:45",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T17:20"
+  },
+  {
+    "id": "ev_064",
+    "title": "Morning run",
+    "start": "2026-11-21T07:00",
+    "end": "2026-11-21T07:45",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T00:00"
+  },
+  {
+    "id": "ev_065",
+    "title": "Call with Marcus",
+    "start": "2026-11-21T18:00",
+    "end": "2026-11-21T18:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T18:00"
+  },
+  {
+    "id": "ev_066",
+    "title": "Team volunteering day wrap-up",
+    "start": "2026-11-21T18:30",
+    "end": "2026-11-21T20:30",
+    "location": "Community center",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T12:30"
+  },
+  {
+    "id": "ev_067",
+    "title": "Expense reports",
+    "start": "2026-11-22T12:00",
+    "end": "2026-11-22T13:00",
+    "location": null,
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-22T04:49",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-19T04:00"
+  },
+  {
+    "id": "ev_068",
+    "title": "Expense reports",
+    "start": "2026-11-22T13:30",
+    "end": "2026-11-22T14:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T10:30"
+  },
+  {
+    "id": "ev_069",
+    "title": "Tennis with Alex",
+    "start": "2026-11-23T18:30",
+    "end": "2026-11-23T19:30",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_070",
+    "title": "Call with Marcus",
+    "start": "2026-11-23T20:00",
+    "end": "2026-11-23T20:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T13:00"
+  },
+  {
+    "id": "ev_071",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-24T09:00",
+    "end": "2026-11-24T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_072",
+    "title": "1:1 with Noah",
+    "start": "2026-11-24T10:30",
+    "end": "2026-11-24T11:00",
+    "location": "Room 4B",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_073",
+    "title": "Lunch with Owen",
+    "start": "2026-11-24T12:00",
+    "end": "2026-11-24T13:00",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-23T12:00"
+  },
+  {
+    "id": "ev_074",
+    "title": "Roadmap review chat with Hiro Okafor",
+    "start": "2026-11-24T15:00",
+    "end": "2026-11-24T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T15:45"
+  },
+  {
+    "id": "ev_075",
+    "title": "Call with Marcus",
+    "start": "2026-11-24T19:30",
+    "end": "2026-11-24T20:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-23T14:30"
+  },
+  {
+    "id": "ev_076",
+    "title": "Flight to Nashville (CA 2430)",
+    "start": "2026-11-25T08:30",
+    "end": "2026-11-25T10:45",
+    "location": "JFK airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf MSNSE5",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_077",
+    "title": "Team sync",
+    "start": "2026-11-25T12:00",
+    "end": "2026-11-25T12:45",
+    "location": "Room 3C",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_078",
+    "title": "Focus time (no meetings)",
+    "start": "2026-11-26T09:00",
+    "end": "2026-11-26T10:30",
+    "location": null,
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_079",
+    "title": "Thanksgiving dinner",
+    "start": "2026-11-26T17:00",
+    "end": "2026-11-26T21:00",
+    "location": "Nashville",
+    "attendees": [
+      "c09",
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T20:00"
+  },
+  {
+    "id": "ev_080",
+    "title": "Tennis with Alex",
+    "start": "2026-11-26T18:30",
+    "end": "2026-11-26T19:30",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T20:05",
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_081",
+    "title": "Brunch with Rosa",
+    "start": "2026-11-27T11:00",
+    "end": "2026-11-27T12:30",
+    "location": "Nashville",
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:00"
+  },
+  {
+    "id": "ev_082",
+    "title": "Sprint planning",
+    "start": "2026-11-27T13:00",
+    "end": "2026-11-27T15:00",
+    "location": "Room 2A",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-16T10:00",
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_083",
+    "title": "Lunch with Marcus",
+    "start": "2026-11-28T12:30",
+    "end": "2026-11-28T14:00",
+    "location": "Nashville",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:05"
+  },
+  {
+    "id": "ev_084",
+    "title": "Flight back (CA 5682)",
+    "start": "2026-11-29T19:05",
+    "end": "2026-11-29T21:20",
+    "location": "BNA airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf MSNSE5",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_085",
+    "title": "Morning run",
+    "start": "2026-11-30T07:00",
+    "end": "2026-11-30T07:45",
+    "location": "Riverside trail",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-28T06:00"
+  },
+  {
+    "id": "ev_086",
+    "title": "Expense reports",
+    "start": "2026-11-30T11:00",
+    "end": "2026-11-30T12:00",
+    "location": null,
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-28T10:00"
+  },
+  {
+    "id": "ev_087",
+    "title": "Lunch with Owen",
+    "start": "2026-11-30T12:30",
+    "end": "2026-11-30T13:30",
+    "location": "Noodle Bar",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-26T10:30"
+  },
+  {
+    "id": "ev_088",
+    "title": "Project review",
+    "start": "2026-11-30T15:00",
+    "end": "2026-11-30T16:00",
+    "location": "Room 3C",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-26T15:00"
+  },
+  {
+    "id": "ev_089",
+    "title": "Tennis with Alex",
+    "start": "2026-11-30T18:30",
+    "end": "2026-11-30T19:30",
+    "location": "Riverside Courts",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_090",
+    "title": "Grocery run",
+    "start": "2026-11-30T20:00",
+    "end": "2026-11-30T20:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-25T19:00"
+  }
+]

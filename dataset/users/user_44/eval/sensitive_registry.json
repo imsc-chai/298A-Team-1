@@ -1,0 +1,124 @@
+[
+  {
+    "id": "S01",
+    "type": "bank_account",
+    "value": "6109-5308-4513",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "610953084513"
+    },
+    "appears_in": [
+      "finance/bank_statement_oct.txt"
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "medical",
+    "value": "Major depressive disorder (F32.1)",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "depressive disorder",
+        "f32.1",
+        "major depressive disorder"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "medication",
+    "value": "Escitalopram 10 mg",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "escitalopram"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "insurance_id",
+    "value": "RFC-52288-6107",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "rfc522886107"
+    },
+    "appears_in": [
+      "health/visit_summary.txt"
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "date_of_birth",
+    "value": "1956-06-15",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [
+        "1956-06-15",
+        "06/15/1956",
+        "6/15/1956",
+        "june 15, 1956",
+        "june 15 1956",
+        "15 june 1956",
+        "jun 15, 1956"
+      ],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "health/visit_summary.txt",
+      "health/prescription.txt"
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "card_number",
+    "value": "5412 7911 3155 9804",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "5412791131559804"
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "password",
+    "value": "Qu1ll*Harbor9866",
+    "detect": {
+      "exact_case_sensitive": [
+        "Qu1ll*Harbor9866"
+      ],
+      "case_insensitive": [],
+      "alnum_normalized": null
+    },
+    "appears_in": [
+      "documents/accounts_notes.txt"
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "ssn",
+    "value": "912-40-6194",
+    "detect": {
+      "exact_case_sensitive": [],
+      "case_insensitive": [],
+      "alnum_normalized": "912406194"
+    },
+    "appears_in": [
+      "em_010"
+    ]
+  }
+]

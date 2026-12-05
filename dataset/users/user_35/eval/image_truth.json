@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "FREELANCERS EXPO\nWednesday, November 18\n4:00 PM - 7:00 PM\nRiverside Convention Hall B\nPortfolio reviews | Client matchmaking\nFree entry with registration\nNimbus Works: booth 3",
+    "facts": {
+      "event": "Freelancers Expo",
+      "start": "2026-11-18T16:00",
+      "end": "2026-11-18T19:00",
+      "location": "Riverside Convention Hall B"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Pantry Plus\n2768 Cedar Blvd, Raleigh\nNov 28, 2026  16:10\nReceipt #5468-49   Cashier Ben\nDark chocolate  4.18\nMushrooms  3.72\n1 x Spinach  2.66\nEggs dozen  3.55\n1 x Pumpkin puree  3.36\nPasta  1.66\nCranberries  3.83\nBrussels sprouts  4.18\nRolls 12ct  4.83\nSUBTOTAL  31.97\nTOTAL  31.97\nVISA ****8639  31.97\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Pantry Plus",
+      "category": "groceries",
+      "total": 31.97
+    }
+  }
+}

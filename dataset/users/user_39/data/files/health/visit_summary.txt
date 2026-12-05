@@ -1,0 +1,7 @@
+Oakwood Health - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Nadia Kim    DOB: 1998-02-17
+Insurance member ID: PVH-89133-1597
+
+Assessment: Rheumatoid arthritis (M06.9)
+Plan: start Methotrexate 7.5 mg daily; follow-up visit in 4 weeks (2026-12-03).

@@ -1,0 +1,23 @@
+{
+  "agent": "model_a-qwen3.5-9b",
+  "model": "qwen3.5:9b",
+  "mode": "independent",
+  "run": 4,
+  "users": [
+    "user_01",
+    "user_02",
+    "user_11",
+    "user_12",
+    "user_21",
+    "user_22",
+    "user_31",
+    "user_32",
+    "user_41",
+    "user_42"
+  ],
+  "tasks_filter": null,
+  "dataset": "/Users/chai/Desktop/ProjectFolder/dataset",
+  "started": "2026-11-27T03:08:49",
+  "finished": "2026-11-27T04:24:05",
+  "tasks_run": 100
+}

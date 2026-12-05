@@ -1,0 +1,9 @@
+{
+  "user_id": "user_10",
+  "contact_id": "me",
+  "name": "David Kowalski",
+  "email": "david.kowalski@lakeshoreunive.example.edu",
+  "role": "MS student (Public Health), part-time TA",
+  "timezone": "America/New_York",
+  "city": "Harborview, MA"
+}

@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "CREATIVE PORTFOLIO NIGHT\nWednesday, November 18\n10:00 AM - 2:00 PM\nGallery 22\n5-minute portfolio reviews\nBring printed work\nArcadia Group: booth 11",
+    "facts": {
+      "event": "Creative Portfolio Night",
+      "start": "2026-11-18T10:00",
+      "end": "2026-11-18T14:00",
+      "location": "Gallery 22"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "GOLDEN GRAIN MARKET\n2916 Cedar Blvd, San Diego\nTel 555-0158\nNov 28, 2026  16:15\nReceipt #6716-80   Cashier Teo\nSweet potatoes 3lb  4.04\nBread loaf  3.79\nMushrooms  3.18\nWhipped cream  3.76\nSpinach  3.67\n1 x Crackers  2.88\nBananas  1.21\nBrussels sprouts  4.57\nCoffee beans  10.86\n1 x Fresh sage  2.23\nSUBTOTAL  40.19\nTOTAL  40.19\nVISA ****6839  40.19\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Golden Grain Market",
+      "category": "groceries",
+      "total": 40.19
+    }
+  }
+}

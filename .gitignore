@@ -1,0 +1,27 @@
+# Secrets: API keys for the Part 1 judge and web search
+.env
+**/.env
+
+# Python environments and caches (machine-specific; rebuild with requirements.txt / baseline/SETUP.md)
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+
+# Downloaded or rebuilt automatically
+baseline/pinchbench_repo/
+cache/
+
+# Old files kept locally only
+recycle_bin/
+
+# Reference files kept locally only (cited in README.md)
+Baseline Paper.pdf
+Project Requirement Photo.png
+
+# Saved demo sessions (personal, created by demo/demo.py)
+model_a/runs/sessions/
+
+# Editor and OS files
+.DS_Store
+.vscode/

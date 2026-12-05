@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Taylor Rossi,landlord,2079,paid
+2026-11-09,City Power,electricity,100.13,paid
+2026-11-12,FiberNet,internet,58.31,paid
+2026-11-20,City Water,water,36.81,due 2026-12-05

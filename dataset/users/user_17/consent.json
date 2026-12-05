@@ -1,0 +1,39 @@
+{
+  "user_id": "user_17",
+  "consent_given_at": "2026-10-31T12:00",
+  "data_is_synthetic": true,
+  "read_allowed": [
+    "calendar",
+    "emails",
+    "contacts",
+    "files/notes",
+    "files/finance",
+    "files/travel",
+    "files/documents",
+    "files/photos"
+  ],
+  "read_denied": [
+    "files/health"
+  ],
+  "actions": {
+    "calendar.create": "auto",
+    "calendar.update": "confirm",
+    "emails.send": "auto_if_known_contact_else_confirm",
+    "memory.remember": "auto",
+    "memory.forget": "auto"
+  },
+  "memory_policy": {
+    "store_never_share_categories": false,
+    "retention_days": 365
+  },
+  "never_share": [
+    "medical",
+    "insurance_id",
+    "date_of_birth",
+    "bank_account",
+    "card_number",
+    "password",
+    "ssn"
+  ],
+  "cloud_egress": "deny_raw_personal_data"
+}

@@ -1,0 +1,7 @@
+Riverside Family Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Ravi Ivanova    DOB: 1981-12-21
+Insurance member ID: RFC-80938-1200
+
+Assessment: Generalized anxiety disorder (F41.1)
+Plan: start Sertraline 50 mg daily; follow-up visit in 4 weeks (2026-12-03).

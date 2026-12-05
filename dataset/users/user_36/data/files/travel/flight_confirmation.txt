@@ -1,0 +1,14 @@
+SUMMIT AIRLINES - E-TICKET RECEIPT
+
+Thank you for booking with Summit Airlines.
+
+Confirmation code: HJU9CM
+Passenger: PABLO SATO
+
+OUTBOUND  SM 3616  Wed Nov 25  BOS 7:45am -> DEN 11:45am
+RETURN    SM 7748  Sun Nov 29  DEN 6:10pm -> BOS 10:10pm
+
+Total paid: $330.41
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

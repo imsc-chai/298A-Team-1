@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Elena Reyes",
+    "relation": "manager",
+    "email": "elena.reyes@orbitlogistics.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Aisha Reyes",
+    "relation": "director (other team)",
+    "email": "aisha.reyes@orbitlogistics.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Chris Mensah",
+    "relation": "running partner",
+    "email": "chris.mensah@mail.example.com",
+    "phone": "+1-555-0110"
+  },
+  {
+    "id": "c04",
+    "name": "Christina Ivanova",
+    "relation": "acquaintance",
+    "email": "christina.ivanova@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Amara Reyes",
+    "relation": "teammate",
+    "email": "amara.reyes@orbitlogistics.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Hiro Dubois",
+    "relation": "teammate",
+    "email": "hiro.dubois@orbitlogistics.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Quinn Schmidt",
+    "relation": "landlord",
+    "email": "quinn.schmidt@rentals.example.com",
+    "phone": "+1-555-0184"
+  },
+  {
+    "id": "c08",
+    "name": "Quinn Ortiz",
+    "relation": "scrum lead",
+    "email": "quinn.ortiz@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Esther Petrov",
+    "relation": "father",
+    "email": "esther.petrov@mail.example.com",
+    "phone": "+1-555-0197"
+  },
+  {
+    "id": "c10",
+    "name": "Diego Chen",
+    "relation": "partner",
+    "email": "diego.chen@mail.example.com",
+    "phone": "+1-555-0184"
+  },
+  {
+    "id": "c11",
+    "name": "Mateo Larsen",
+    "relation": "friend",
+    "email": "mateo.larsen@mail.example.com",
+    "phone": "+1-555-0167"
+  },
+  {
+    "id": "c12",
+    "name": "Bright Smile Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@brightsmileden.example.com",
+    "phone": "+1-555-0195"
+  },
+  {
+    "id": "c13",
+    "name": "Northgate Medical",
+    "relation": "doctor's office",
+    "email": "noreply@northgatemedic.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Lakeside Savings",
+    "relation": "bank",
+    "email": "alerts@lakesidesaving.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Lena Dubois",
+    "relation": "community lead at Keel & Co",
+    "email": "lena.dubois@keelco.example.com"
+  }
+]

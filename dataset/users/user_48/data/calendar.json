@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "ev_001",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-02T11:00",
+    "end": "2026-11-02T11:30",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_002",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-02T12:00",
+    "end": "2026-11-02T12:30",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_003",
+    "title": "Grocery run",
+    "start": "2026-11-02T13:00",
+    "end": "2026-11-02T14:00",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_004",
+    "title": "Physical therapy with Dr. Haddad",
+    "start": "2026-11-02T15:30",
+    "end": "2026-11-02T16:00",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-01T18:30",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_005",
+    "title": "Physical therapy with Dr. Haddad (moved)",
+    "start": "2026-11-02T16:00",
+    "end": "2026-11-02T16:30",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T18:30"
+  },
+  {
+    "id": "ev_006",
+    "title": "Golf with Fran",
+    "start": "2026-11-02T18:30",
+    "end": "2026-11-02T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_007",
+    "title": "Water aerobics",
+    "start": "2026-11-03T09:00",
+    "end": "2026-11-03T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_008",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-03T15:30",
+    "end": "2026-11-03T16:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_009",
+    "title": "Choir rehearsal",
+    "start": "2026-11-04T15:00",
+    "end": "2026-11-04T16:30",
+    "location": "St. Mark's hall",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_010",
+    "title": "Call with Anika",
+    "start": "2026-11-04T17:30",
+    "end": "2026-11-04T18:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_011",
+    "title": "Golf with Fran",
+    "start": "2026-11-04T18:30",
+    "end": "2026-11-04T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_012",
+    "title": "Morning walk",
+    "start": "2026-11-05T08:00",
+    "end": "2026-11-05T08:45",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T05:00"
+  },
+  {
+    "id": "ev_013",
+    "title": "Water aerobics",
+    "start": "2026-11-05T09:00",
+    "end": "2026-11-05T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_014",
+    "title": "Food bank volunteer shift",
+    "start": "2026-11-05T13:00",
+    "end": "2026-11-05T15:00",
+    "location": "Riverside Food Bank",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_015",
+    "title": "Doctor appointment - Northgate Medical",
+    "start": "2026-11-06T10:30",
+    "end": "2026-11-06T11:15",
+    "location": "Northgate Medical",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T09:20"
+  },
+  {
+    "id": "ev_016",
+    "title": "Choir rehearsal",
+    "start": "2026-11-06T14:00",
+    "end": "2026-11-06T15:30",
+    "location": "St. Mark's hall",
+    "attendees": [
+      "c05"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-01T17:38",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-01T05:00"
+  },
+  {
+    "id": "ev_017",
+    "title": "Book club",
+    "start": "2026-11-06T16:30",
+    "end": "2026-11-06T17:15",
+    "location": "Public library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_018",
+    "title": "Call with Anika",
+    "start": "2026-11-06T18:00",
+    "end": "2026-11-06T18:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T18:00"
+  },
+  {
+    "id": "ev_019",
+    "title": "Library visit",
+    "start": "2026-11-07T11:30",
+    "end": "2026-11-07T12:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T02:30"
+  },
+  {
+    "id": "ev_020",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-07T15:30",
+    "end": "2026-11-07T16:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T09:30"
+  },
+  {
+    "id": "ev_021",
+    "title": "Lunch with Lucas",
+    "start": "2026-11-09T12:00",
+    "end": "2026-11-09T13:30",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T12:00"
+  },
+  {
+    "id": "ev_022",
+    "title": "Grocery run",
+    "start": "2026-11-09T14:30",
+    "end": "2026-11-09T15:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-04T14:30"
+  },
+  {
+    "id": "ev_023",
+    "title": "Physical therapy with Dr. Haddad",
+    "start": "2026-11-09T15:30",
+    "end": "2026-11-09T16:00",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-08T17:02",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_024",
+    "title": "Golf with Fran",
+    "start": "2026-11-09T18:30",
+    "end": "2026-11-09T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_025",
+    "title": "Water aerobics",
+    "start": "2026-11-10T09:00",
+    "end": "2026-11-10T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_026",
+    "title": "Grocery run",
+    "start": "2026-11-10T11:30",
+    "end": "2026-11-10T12:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-10T00:22",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-07T03:30"
+  },
+  {
+    "id": "ev_027",
+    "title": "Garden club",
+    "start": "2026-11-10T13:30",
+    "end": "2026-11-10T15:00",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T11:30"
+  },
+  {
+    "id": "ev_028",
+    "title": "Library visit",
+    "start": "2026-11-10T15:00",
+    "end": "2026-11-10T16:00",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T09:00"
+  },
+  {
+    "id": "ev_029",
+    "title": "Morning walk",
+    "start": "2026-11-11T07:30",
+    "end": "2026-11-11T08:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T04:30"
+  },
+  {
+    "id": "ev_030",
+    "title": "Library visit",
+    "start": "2026-11-11T10:30",
+    "end": "2026-11-11T11:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T09:30"
+  },
+  {
+    "id": "ev_031",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-11T12:30",
+    "end": "2026-11-11T13:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T11:30"
+  },
+  {
+    "id": "ev_032",
+    "title": "Grocery run",
+    "start": "2026-11-11T13:30",
+    "end": "2026-11-11T14:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T09:30"
+  },
+  {
+    "id": "ev_033",
+    "title": "Hearing test",
+    "start": "2026-11-11T17:00",
+    "end": "2026-11-11T18:00",
+    "location": "SoundCare Audiology",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-08T16:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:30"
+  },
+  {
+    "id": "ev_034",
+    "title": "Golf with Fran",
+    "start": "2026-11-11T18:30",
+    "end": "2026-11-11T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_035",
+    "title": "Water aerobics",
+    "start": "2026-11-12T09:00",
+    "end": "2026-11-12T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_036",
+    "title": "Food bank volunteer shift",
+    "start": "2026-11-12T13:00",
+    "end": "2026-11-12T15:00",
+    "location": "Riverside Food Bank",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_037",
+    "title": "Physical therapy with Dr. Haddad (moved)",
+    "start": "2026-11-12T15:30",
+    "end": "2026-11-12T16:00",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T17:02"
+  },
+  {
+    "id": "ev_038",
+    "title": "Lunch with Lucas",
+    "start": "2026-11-13T12:00",
+    "end": "2026-11-13T13:30",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T10:00"
+  },
+  {
+    "id": "ev_039",
+    "title": "Book club",
+    "start": "2026-11-13T16:30",
+    "end": "2026-11-13T17:15",
+    "location": "Public library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_040",
+    "title": "Grocery run",
+    "start": "2026-11-14T11:00",
+    "end": "2026-11-14T12:00",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T06:00"
+  },
+  {
+    "id": "ev_041",
+    "title": "Puzzle afternoon",
+    "start": "2026-11-14T13:00",
+    "end": "2026-11-14T15:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T10:00"
+  },
+  {
+    "id": "ev_042",
+    "title": "Choir rehearsal",
+    "start": "2026-11-14T15:00",
+    "end": "2026-11-14T16:30",
+    "location": "St. Mark's hall",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T15:00"
+  },
+  {
+    "id": "ev_043",
+    "title": "Morning walk",
+    "start": "2026-11-15T07:30",
+    "end": "2026-11-15T08:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T01:30"
+  },
+  {
+    "id": "ev_044",
+    "title": "Woodworking class",
+    "start": "2026-11-15T10:00",
+    "end": "2026-11-15T12:00",
+    "location": "Senior center shop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T09:00"
+  },
+  {
+    "id": "ev_045",
+    "title": "Choir rehearsal",
+    "start": "2026-11-15T15:00",
+    "end": "2026-11-15T16:30",
+    "location": "St. Mark's hall",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T07:00"
+  },
+  {
+    "id": "ev_046",
+    "title": "Garden club",
+    "start": "2026-11-16T12:30",
+    "end": "2026-11-16T14:00",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T11:30"
+  },
+  {
+    "id": "ev_047",
+    "title": "Follow-up call with Dr. Leila Haddad",
+    "start": "2026-11-16T15:00",
+    "end": "2026-11-16T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-07T17:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T10:00"
+  },
+  {
+    "id": "ev_048",
+    "title": "Physical therapy with Dr. Haddad",
+    "start": "2026-11-16T15:30",
+    "end": "2026-11-16T16:00",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-15T14:00",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_049",
+    "title": "Golf with Fran",
+    "start": "2026-11-16T18:30",
+    "end": "2026-11-16T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_050",
+    "title": "Water aerobics",
+    "start": "2026-11-17T09:00",
+    "end": "2026-11-17T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_051",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-17T15:00",
+    "end": "2026-11-17T15:30",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T15:00"
+  },
+  {
+    "id": "ev_052",
+    "title": "Morning walk",
+    "start": "2026-11-18T08:00",
+    "end": "2026-11-18T08:45",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T04:00"
+  },
+  {
+    "id": "ev_053",
+    "title": "Hearing test",
+    "start": "2026-11-18T11:00",
+    "end": "2026-11-18T12:00",
+    "location": "SoundCare Audiology",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T16:20"
+  },
+  {
+    "id": "ev_054",
+    "title": "Lunch with Lucas",
+    "start": "2026-11-18T12:30",
+    "end": "2026-11-18T14:00",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T11:30"
+  },
+  {
+    "id": "ev_055",
+    "title": "Grocery run",
+    "start": "2026-11-18T17:30",
+    "end": "2026-11-18T18:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T12:30"
+  },
+  {
+    "id": "ev_056",
+    "title": "Golf with Fran",
+    "start": "2026-11-18T18:30",
+    "end": "2026-11-18T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_057",
+    "title": "Morning walk",
+    "start": "2026-11-19T07:30",
+    "end": "2026-11-19T08:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T16:00"
+  },
+  {
+    "id": "ev_058",
+    "title": "Water aerobics",
+    "start": "2026-11-19T09:00",
+    "end": "2026-11-19T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_059",
+    "title": "Food bank volunteer shift",
+    "start": "2026-11-19T13:00",
+    "end": "2026-11-19T15:00",
+    "location": "Riverside Food Bank",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_060",
+    "title": "Follow-up call with Dr. Leila Haddad",
+    "start": "2026-11-19T15:00",
+    "end": "2026-11-19T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T15:45",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T17:20"
+  },
+  {
+    "id": "ev_061",
+    "title": "Call with Anika",
+    "start": "2026-11-19T20:30",
+    "end": "2026-11-19T21:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T18:00"
+  },
+  {
+    "id": "ev_062",
+    "title": "Lunch with Lucas",
+    "start": "2026-11-20T12:00",
+    "end": "2026-11-20T13:30",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T11:00"
+  },
+  {
+    "id": "ev_063",
+    "title": "Library visit",
+    "start": "2026-11-20T15:30",
+    "end": "2026-11-20T16:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T11:30"
+  },
+  {
+    "id": "ev_064",
+    "title": "Book club",
+    "start": "2026-11-20T16:30",
+    "end": "2026-11-20T17:15",
+    "location": "Public library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_065",
+    "title": "Morning walk",
+    "start": "2026-11-21T08:30",
+    "end": "2026-11-21T09:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T00:30"
+  },
+  {
+    "id": "ev_066",
+    "title": "Garden club",
+    "start": "2026-11-21T13:30",
+    "end": "2026-11-21T15:00",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T10:30"
+  },
+  {
+    "id": "ev_067",
+    "title": "Grocery run",
+    "start": "2026-11-21T16:30",
+    "end": "2026-11-21T17:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T09:30"
+  },
+  {
+    "id": "ev_068",
+    "title": "Grandkids' school play",
+    "start": "2026-11-21T18:30",
+    "end": "2026-11-21T20:30",
+    "location": "Lincoln Elementary auditorium",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T12:30"
+  },
+  {
+    "id": "ev_069",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-22T10:30",
+    "end": "2026-11-22T11:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T08:30"
+  },
+  {
+    "id": "ev_070",
+    "title": "Lunch with Lucas",
+    "start": "2026-11-22T12:30",
+    "end": "2026-11-22T14:00",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-18T08:30"
+  },
+  {
+    "id": "ev_071",
+    "title": "Library visit",
+    "start": "2026-11-22T15:30",
+    "end": "2026-11-22T16:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-20T15:30"
+  },
+  {
+    "id": "ev_072",
+    "title": "Physical therapy with Dr. Haddad",
+    "start": "2026-11-23T15:30",
+    "end": "2026-11-23T16:00",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T16:10",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_073",
+    "title": "Golf with Fran",
+    "start": "2026-11-23T18:30",
+    "end": "2026-11-23T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_074",
+    "title": "Morning walk",
+    "start": "2026-11-24T07:00",
+    "end": "2026-11-24T07:45",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-23T01:00"
+  },
+  {
+    "id": "ev_075",
+    "title": "Water aerobics",
+    "start": "2026-11-24T09:00",
+    "end": "2026-11-24T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_076",
+    "title": "Grocery run",
+    "start": "2026-11-24T10:30",
+    "end": "2026-11-24T11:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T05:30"
+  },
+  {
+    "id": "ev_077",
+    "title": "Follow-up call with Dr. Leila Haddad",
+    "start": "2026-11-24T15:00",
+    "end": "2026-11-24T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-18T15:45"
+  },
+  {
+    "id": "ev_078",
+    "title": "Call with Anika",
+    "start": "2026-11-24T20:00",
+    "end": "2026-11-24T20:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-23T14:00"
+  },
+  {
+    "id": "ev_079",
+    "title": "Flight to Pittsburgh (SM 4066)",
+    "start": "2026-11-25T09:15",
+    "end": "2026-11-25T11:30",
+    "location": "SEA airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf BG6VUH",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_080",
+    "title": "Golf with Fran",
+    "start": "2026-11-25T18:30",
+    "end": "2026-11-25T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T20:05",
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_081",
+    "title": "Water aerobics",
+    "start": "2026-11-26T09:00",
+    "end": "2026-11-26T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_082",
+    "title": "Food bank volunteer shift",
+    "start": "2026-11-26T13:00",
+    "end": "2026-11-26T15:00",
+    "location": "Riverside Food Bank",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-16T10:00",
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_083",
+    "title": "Thanksgiving dinner",
+    "start": "2026-11-26T17:00",
+    "end": "2026-11-26T21:00",
+    "location": "Pittsburgh",
+    "attendees": [
+      "c09",
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T20:00"
+  },
+  {
+    "id": "ev_084",
+    "title": "Brunch with Ravi",
+    "start": "2026-11-27T11:00",
+    "end": "2026-11-27T12:30",
+    "location": "Pittsburgh",
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:00"
+  },
+  {
+    "id": "ev_085",
+    "title": "Book club",
+    "start": "2026-11-27T16:30",
+    "end": "2026-11-27T17:15",
+    "location": "Public library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_086",
+    "title": "Lunch with Anika",
+    "start": "2026-11-28T12:30",
+    "end": "2026-11-28T14:00",
+    "location": "Pittsburgh",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:05"
+  },
+  {
+    "id": "ev_087",
+    "title": "Flight back (SM 7684)",
+    "start": "2026-11-29T17:10",
+    "end": "2026-11-29T19:25",
+    "location": "PIT airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf BG6VUH",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_088",
+    "title": "Choir rehearsal",
+    "start": "2026-11-30T14:00",
+    "end": "2026-11-30T15:30",
+    "location": "St. Mark's hall",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-24T07:00"
+  },
+  {
+    "id": "ev_089",
+    "title": "Physical therapy with Dr. Haddad",
+    "start": "2026-11-30T15:30",
+    "end": "2026-11-30T16:00",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_090",
+    "title": "Golf with Fran",
+    "start": "2026-11-30T18:30",
+    "end": "2026-11-30T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  }
+]

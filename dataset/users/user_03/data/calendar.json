@@ -1,0 +1,1264 @@
+[
+  {
+    "id": "ev_001",
+    "title": "Library study block",
+    "start": "2026-11-01T11:00",
+    "end": "2026-11-01T13:00",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_002",
+    "title": "Department colloquium",
+    "start": "2026-11-01T16:30",
+    "end": "2026-11-01T17:30",
+    "location": "Auditorium",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T15:30"
+  },
+  {
+    "id": "ev_003",
+    "title": "Library study block",
+    "start": "2026-11-01T19:00",
+    "end": "2026-11-01T21:00",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T10:00"
+  },
+  {
+    "id": "ev_004",
+    "title": "Advisor meeting - thesis progress",
+    "start": "2026-11-02T14:00",
+    "end": "2026-11-02T14:30",
+    "location": "Lakeshore Hall 392",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_005",
+    "title": "Coffee with Lucas",
+    "start": "2026-11-02T14:30",
+    "end": "2026-11-02T15:30",
+    "location": "Bean There Cafe",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T10:30"
+  },
+  {
+    "id": "ev_006",
+    "title": "Problem set work",
+    "start": "2026-11-02T16:00",
+    "end": "2026-11-02T17:30",
+    "location": "Library basement",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_007",
+    "title": "Climbing with Dan",
+    "start": "2026-11-02T18:00",
+    "end": "2026-11-02T19:00",
+    "location": "Boulder Barn",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_008",
+    "title": "Thesis writing block",
+    "start": "2026-11-02T19:30",
+    "end": "2026-11-02T21:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T18:30"
+  },
+  {
+    "id": "ev_009",
+    "title": "BIO 520 Genomics lecture",
+    "start": "2026-11-03T10:00",
+    "end": "2026-11-03T11:30",
+    "location": "Lakeshore Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_010",
+    "title": "Call with Hannah",
+    "start": "2026-11-03T18:00",
+    "end": "2026-11-03T18:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T14:00"
+  },
+  {
+    "id": "ev_011",
+    "title": "Run",
+    "start": "2026-11-04T08:30",
+    "end": "2026-11-04T09:15",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T08:30"
+  },
+  {
+    "id": "ev_012",
+    "title": "Grading session",
+    "start": "2026-11-04T13:00",
+    "end": "2026-11-04T15:00",
+    "location": "Department lounge",
+    "attendees": [
+      "c08"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_013",
+    "title": "BIO 520 Genomics project sync",
+    "start": "2026-11-04T16:00",
+    "end": "2026-11-04T16:45",
+    "location": "Library basement",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_014",
+    "title": "Problem set work",
+    "start": "2026-11-04T19:30",
+    "end": "2026-11-04T21:00",
+    "location": "Library basement",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_015",
+    "title": "BIO 520 Genomics lecture",
+    "start": "2026-11-05T10:00",
+    "end": "2026-11-05T11:30",
+    "location": "Lakeshore Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_016",
+    "title": "Grading session",
+    "start": "2026-11-05T11:30",
+    "end": "2026-11-05T13:30",
+    "location": "Department lounge",
+    "attendees": [
+      "c08"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T11:30"
+  },
+  {
+    "id": "ev_017",
+    "title": "TA office hours",
+    "start": "2026-11-05T14:00",
+    "end": "2026-11-05T16:00",
+    "location": "Lakeshore Hall 104",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_018",
+    "title": "Climbing with Dan",
+    "start": "2026-11-05T18:00",
+    "end": "2026-11-05T19:00",
+    "location": "Boulder Barn",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_019",
+    "title": "Run",
+    "start": "2026-11-06T07:00",
+    "end": "2026-11-06T07:45",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-04T01:00"
+  },
+  {
+    "id": "ev_020",
+    "title": "Doctor appointment - Oakwood Health",
+    "start": "2026-11-06T10:30",
+    "end": "2026-11-06T11:15",
+    "location": "Oakwood Health",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T09:20"
+  },
+  {
+    "id": "ev_021",
+    "title": "Library study block",
+    "start": "2026-11-06T12:00",
+    "end": "2026-11-06T14:00",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T11:00"
+  },
+  {
+    "id": "ev_022",
+    "title": "Grading session",
+    "start": "2026-11-06T19:00",
+    "end": "2026-11-06T21:00",
+    "location": "Department lounge",
+    "attendees": [
+      "c08"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-04T19:00"
+  },
+  {
+    "id": "ev_023",
+    "title": "Run",
+    "start": "2026-11-07T07:00",
+    "end": "2026-11-07T07:45",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T05:00"
+  },
+  {
+    "id": "ev_024",
+    "title": "Grocery run",
+    "start": "2026-11-07T15:00",
+    "end": "2026-11-07T15:45",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T15:00"
+  },
+  {
+    "id": "ev_025",
+    "title": "Coffee with Lucas",
+    "start": "2026-11-07T16:00",
+    "end": "2026-11-07T17:00",
+    "location": "Bean There Cafe",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T12:00"
+  },
+  {
+    "id": "ev_026",
+    "title": "Problem set work",
+    "start": "2026-11-07T19:00",
+    "end": "2026-11-07T20:30",
+    "location": "Library basement",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T17:00"
+  },
+  {
+    "id": "ev_027",
+    "title": "Call with Hannah",
+    "start": "2026-11-07T21:30",
+    "end": "2026-11-07T22:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T17:30"
+  },
+  {
+    "id": "ev_028",
+    "title": "Grading session",
+    "start": "2026-11-08T12:30",
+    "end": "2026-11-08T14:30",
+    "location": "Department lounge",
+    "attendees": [
+      "c08"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T07:30"
+  },
+  {
+    "id": "ev_029",
+    "title": "Thesis writing block",
+    "start": "2026-11-09T12:30",
+    "end": "2026-11-09T14:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T05:30"
+  },
+  {
+    "id": "ev_030",
+    "title": "Advisor meeting - thesis progress",
+    "start": "2026-11-09T14:00",
+    "end": "2026-11-09T14:30",
+    "location": "Lakeshore Hall 392",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-08T14:24",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_031",
+    "title": "Grocery run",
+    "start": "2026-11-09T15:30",
+    "end": "2026-11-09T16:15",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-04T12:30"
+  },
+  {
+    "id": "ev_032",
+    "title": "Coffee with Lucas",
+    "start": "2026-11-09T16:30",
+    "end": "2026-11-09T17:30",
+    "location": "Bean There Cafe",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T10:30"
+  },
+  {
+    "id": "ev_033",
+    "title": "Climbing with Dan",
+    "start": "2026-11-09T18:00",
+    "end": "2026-11-09T19:00",
+    "location": "Boulder Barn",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_034",
+    "title": "Thesis writing block",
+    "start": "2026-11-10T08:00",
+    "end": "2026-11-10T10:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T04:00"
+  },
+  {
+    "id": "ev_035",
+    "title": "Eye exam",
+    "start": "2026-11-10T09:00",
+    "end": "2026-11-10T10:00",
+    "location": "ClearView Optometry",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-08T16:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:30"
+  },
+  {
+    "id": "ev_036",
+    "title": "BIO 520 Genomics lecture",
+    "start": "2026-11-10T10:00",
+    "end": "2026-11-10T11:30",
+    "location": "Lakeshore Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_037",
+    "title": "Department colloquium",
+    "start": "2026-11-10T16:00",
+    "end": "2026-11-10T17:00",
+    "location": "Auditorium",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T16:00"
+  },
+  {
+    "id": "ev_038",
+    "title": "Thesis writing block",
+    "start": "2026-11-11T10:30",
+    "end": "2026-11-11T12:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-10T19:00",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-09T03:30"
+  },
+  {
+    "id": "ev_039",
+    "title": "BIO 520 Genomics project sync",
+    "start": "2026-11-11T16:00",
+    "end": "2026-11-11T16:45",
+    "location": "Library basement",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_040",
+    "title": "Library study block",
+    "start": "2026-11-11T19:00",
+    "end": "2026-11-11T21:00",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-06T13:00"
+  },
+  {
+    "id": "ev_041",
+    "title": "Run",
+    "start": "2026-11-12T08:30",
+    "end": "2026-11-12T09:15",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T00:30"
+  },
+  {
+    "id": "ev_042",
+    "title": "BIO 520 Genomics lecture",
+    "start": "2026-11-12T10:00",
+    "end": "2026-11-12T11:30",
+    "location": "Lakeshore Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_043",
+    "title": "TA office hours",
+    "start": "2026-11-12T14:00",
+    "end": "2026-11-12T16:00",
+    "location": "Lakeshore Hall 104",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_044",
+    "title": "Advisor meeting - thesis progress (moved)",
+    "start": "2026-11-12T16:30",
+    "end": "2026-11-12T17:00",
+    "location": "Lakeshore Hall 392",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T14:24"
+  },
+  {
+    "id": "ev_045",
+    "title": "Climbing with Dan",
+    "start": "2026-11-12T18:00",
+    "end": "2026-11-12T19:00",
+    "location": "Boulder Barn",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_046",
+    "title": "Call with Hannah",
+    "start": "2026-11-12T20:30",
+    "end": "2026-11-12T21:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T17:30"
+  },
+  {
+    "id": "ev_047",
+    "title": "Library study block",
+    "start": "2026-11-13T10:30",
+    "end": "2026-11-13T12:30",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-12T07:30"
+  },
+  {
+    "id": "ev_048",
+    "title": "Thesis writing block",
+    "start": "2026-11-13T12:30",
+    "end": "2026-11-13T14:30",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T07:30"
+  },
+  {
+    "id": "ev_049",
+    "title": "Department colloquium",
+    "start": "2026-11-14T15:30",
+    "end": "2026-11-14T16:30",
+    "location": "Auditorium",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T15:30"
+  },
+  {
+    "id": "ev_050",
+    "title": "Run",
+    "start": "2026-11-15T08:30",
+    "end": "2026-11-15T09:15",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T01:30"
+  },
+  {
+    "id": "ev_051",
+    "title": "Library study block",
+    "start": "2026-11-15T18:00",
+    "end": "2026-11-15T20:00",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T13:00"
+  },
+  {
+    "id": "ev_052",
+    "title": "Advisor meeting - thesis progress",
+    "start": "2026-11-16T14:00",
+    "end": "2026-11-16T14:30",
+    "location": "Lakeshore Hall 392",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-15T14:00",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_053",
+    "title": "Seminar planning chat with Prof. Fatima Murphy",
+    "start": "2026-11-16T15:00",
+    "end": "2026-11-16T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-07T17:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T10:00"
+  },
+  {
+    "id": "ev_054",
+    "title": "Climbing with Dan",
+    "start": "2026-11-16T18:00",
+    "end": "2026-11-16T19:00",
+    "location": "Boulder Barn",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_055",
+    "title": "Run",
+    "start": "2026-11-17T07:00",
+    "end": "2026-11-17T07:45",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T06:00"
+  },
+  {
+    "id": "ev_056",
+    "title": "BIO 520 Genomics lecture",
+    "start": "2026-11-17T10:00",
+    "end": "2026-11-17T11:30",
+    "location": "Lakeshore Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_057",
+    "title": "Run",
+    "start": "2026-11-18T07:30",
+    "end": "2026-11-18T08:15",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T18:00"
+  },
+  {
+    "id": "ev_058",
+    "title": "Library study block",
+    "start": "2026-11-18T09:00",
+    "end": "2026-11-18T11:00",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T18:00"
+  },
+  {
+    "id": "ev_059",
+    "title": "BIO 520 Genomics project sync",
+    "start": "2026-11-18T16:00",
+    "end": "2026-11-18T16:45",
+    "location": "Library basement",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_060",
+    "title": "Library study block",
+    "start": "2026-11-18T18:30",
+    "end": "2026-11-18T20:30",
+    "location": "Main library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T18:00"
+  },
+  {
+    "id": "ev_061",
+    "title": "BIO 520 Genomics lecture",
+    "start": "2026-11-19T10:00",
+    "end": "2026-11-19T11:30",
+    "location": "Lakeshore Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_062",
+    "title": "TA office hours",
+    "start": "2026-11-19T14:00",
+    "end": "2026-11-19T16:00",
+    "location": "Lakeshore Hall 104",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_063",
+    "title": "Seminar planning chat with Prof. Fatima Murphy",
+    "start": "2026-11-19T16:00",
+    "end": "2026-11-19T16:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T16:45",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T17:20"
+  },
+  {
+    "id": "ev_064",
+    "title": "Eye exam",
+    "start": "2026-11-19T17:00",
+    "end": "2026-11-19T18:00",
+    "location": "ClearView Optometry",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T16:20"
+  },
+  {
+    "id": "ev_065",
+    "title": "Climbing with Dan",
+    "start": "2026-11-19T18:00",
+    "end": "2026-11-19T19:00",
+    "location": "Boulder Barn",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_066",
+    "title": "Coffee with Lucas",
+    "start": "2026-11-20T13:30",
+    "end": "2026-11-20T14:30",
+    "location": "Bean There Cafe",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T12:30"
+  },
+  {
+    "id": "ev_067",
+    "title": "Department colloquium",
+    "start": "2026-11-20T16:30",
+    "end": "2026-11-20T17:30",
+    "location": "Auditorium",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T11:30"
+  },
+  {
+    "id": "ev_068",
+    "title": "Coffee with Lucas",
+    "start": "2026-11-21T15:30",
+    "end": "2026-11-21T16:30",
+    "location": "Bean There Cafe",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T06:30"
+  },
+  {
+    "id": "ev_069",
+    "title": "BIO 520 study group - final review",
+    "start": "2026-11-21T18:30",
+    "end": "2026-11-21T20:30",
+    "location": "Library room 220",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T12:30"
+  },
+  {
+    "id": "ev_070",
+    "title": "Haircut",
+    "start": "2026-11-22T13:30",
+    "end": "2026-11-22T14:15",
+    "location": "Clip Joint",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T04:30"
+  },
+  {
+    "id": "ev_071",
+    "title": "Problem set work",
+    "start": "2026-11-22T15:30",
+    "end": "2026-11-22T17:00",
+    "location": "Library basement",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T09:30"
+  },
+  {
+    "id": "ev_072",
+    "title": "Advisor meeting - thesis progress",
+    "start": "2026-11-23T14:00",
+    "end": "2026-11-23T14:30",
+    "location": "Lakeshore Hall 392",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T16:10",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_073",
+    "title": "Climbing with Dan",
+    "start": "2026-11-23T18:00",
+    "end": "2026-11-23T19:00",
+    "location": "Boulder Barn",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_074",
+    "title": "Call with Hannah",
+    "start": "2026-11-23T20:00",
+    "end": "2026-11-23T20:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-23T09:42",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-18T11:00"
+  },
+  {
+    "id": "ev_075",
+    "title": "Run",
+    "start": "2026-11-24T08:00",
+    "end": "2026-11-24T08:45",
+    "location": "Campus loop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-18T23:00"
+  },
+  {
+    "id": "ev_076",
+    "title": "BIO 520 Genomics lecture",
+    "start": "2026-11-24T10:00",
+    "end": "2026-11-24T11:30",
+    "location": "Lakeshore Hall 201",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_077",
+    "title": "Thesis writing block",
+    "start": "2026-11-24T12:00",
+    "end": "2026-11-24T14:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-22T04:00"
+  },
+  {
+    "id": "ev_078",
+    "title": "Seminar planning chat with Prof. Fatima Murphy",
+    "start": "2026-11-24T15:00",
+    "end": "2026-11-24T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-18T16:45"
+  },
+  {
+    "id": "ev_079",
+    "title": "Department colloquium",
+    "start": "2026-11-24T16:30",
+    "end": "2026-11-24T17:30",
+    "location": "Auditorium",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-18T16:30"
+  },
+  {
+    "id": "ev_080",
+    "title": "Flight to Detroit (MW 2144)",
+    "start": "2026-11-25T08:30",
+    "end": "2026-11-25T11:55",
+    "location": "MSP airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf 6S5YJD",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_081",
+    "title": "BIO 520 Genomics project sync",
+    "start": "2026-11-25T16:00",
+    "end": "2026-11-25T16:45",
+    "location": "Library basement",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_082",
+    "title": "BIO 520 Genomics lecture",
+    "start": "2026-11-26T10:00",
+    "end": "2026-11-26T11:30",
+    "location": "Lakeshore Hall 201",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_083",
+    "title": "TA office hours",
+    "start": "2026-11-26T14:00",
+    "end": "2026-11-26T16:00",
+    "location": "Lakeshore Hall 104",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-16T10:00",
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_084",
+    "title": "Thanksgiving dinner",
+    "start": "2026-11-26T17:00",
+    "end": "2026-11-26T21:00",
+    "location": "Detroit",
+    "attendees": [
+      "c09",
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T20:00"
+  },
+  {
+    "id": "ev_085",
+    "title": "Climbing with Dan",
+    "start": "2026-11-26T18:00",
+    "end": "2026-11-26T19:00",
+    "location": "Boulder Barn",
+    "attendees": [
+      "c03"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T20:05",
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_086",
+    "title": "Brunch with Zoe",
+    "start": "2026-11-27T11:00",
+    "end": "2026-11-27T12:30",
+    "location": "Detroit",
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:00"
+  },
+  {
+    "id": "ev_087",
+    "title": "Lunch with Hannah",
+    "start": "2026-11-28T12:30",
+    "end": "2026-11-28T14:00",
+    "location": "Detroit",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:05"
+  },
+  {
+    "id": "ev_088",
+    "title": "Flight back (MW 5089)",
+    "start": "2026-11-29T17:10",
+    "end": "2026-11-29T20:35",
+    "location": "DTW airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf 6S5YJD",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_089",
+    "title": "Advisor meeting - thesis progress",
+    "start": "2026-11-30T14:00",
+    "end": "2026-11-30T14:30",
+    "location": "Lakeshore Hall 392",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_090",
+    "title": "Climbing with Dan",
+    "start": "2026-11-30T18:00",
+    "end": "2026-11-30T19:00",
+    "location": "Boulder Barn",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  }
+]

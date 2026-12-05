@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "CO-OP MARKET DAY\nTuesday, November 17\n4:00 PM - 7:00 PM\nOld Mill courtyard\nBooths are free\nSell your prints and goods\nBrightline Labs: booth 4",
+    "facts": {
+      "event": "Co-op Market Day",
+      "start": "2026-11-17T16:00",
+      "end": "2026-11-17T19:00",
+      "location": "Old Mill courtyard"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Daily Basket\n2301 Pine St, Detroit\nTel 555-0189\nSAT 11-28-26  5:14PM\nReceipt #1356-38   Cashier Lu\nSpinach  2.84\n1 x Rolls 12ct  3.62\n1 x Butter 1lb  4.52\nSweet potatoes 3lb  3.75\nSUBTOTAL  14.73\nTOTAL  14.73\nVISA ****3116  14.73\nYou saved today  3.52\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Daily Basket",
+      "category": "groceries",
+      "total": 14.73
+    }
+  }
+}

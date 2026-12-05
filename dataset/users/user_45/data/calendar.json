@@ -1,0 +1,1272 @@
+[
+  {
+    "id": "ev_001",
+    "title": "Morning walk",
+    "start": "2026-11-01T07:00",
+    "end": "2026-11-01T07:45",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_002",
+    "title": "Lunch with Sofia",
+    "start": "2026-11-01T12:30",
+    "end": "2026-11-01T14:00",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_003",
+    "title": "Garden club",
+    "start": "2026-11-01T14:30",
+    "end": "2026-11-01T16:00",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T14:30"
+  },
+  {
+    "id": "ev_004",
+    "title": "Physical therapy with Dr. Morgan",
+    "start": "2026-11-02T11:00",
+    "end": "2026-11-02T11:30",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_005",
+    "title": "Lunch with Sofia",
+    "start": "2026-11-02T12:30",
+    "end": "2026-11-02T14:00",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_006",
+    "title": "Golf with Gabe",
+    "start": "2026-11-02T18:30",
+    "end": "2026-11-02T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_007",
+    "title": "Water aerobics",
+    "start": "2026-11-03T09:00",
+    "end": "2026-11-03T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_008",
+    "title": "Grocery run",
+    "start": "2026-11-03T11:30",
+    "end": "2026-11-03T12:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T04:30"
+  },
+  {
+    "id": "ev_009",
+    "title": "Puzzle afternoon",
+    "start": "2026-11-03T14:00",
+    "end": "2026-11-03T16:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_010",
+    "title": "Grocery run",
+    "start": "2026-11-04T10:00",
+    "end": "2026-11-04T11:00",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_011",
+    "title": "Book club",
+    "start": "2026-11-04T16:30",
+    "end": "2026-11-04T17:15",
+    "location": "Public library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_012",
+    "title": "Golf with Gabe",
+    "start": "2026-11-04T18:30",
+    "end": "2026-11-04T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_013",
+    "title": "Call with Hiro",
+    "start": "2026-11-04T19:30",
+    "end": "2026-11-04T20:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T19:30"
+  },
+  {
+    "id": "ev_014",
+    "title": "Water aerobics",
+    "start": "2026-11-05T09:00",
+    "end": "2026-11-05T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_015",
+    "title": "Garden club",
+    "start": "2026-11-05T12:00",
+    "end": "2026-11-05T13:30",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T09:00"
+  },
+  {
+    "id": "ev_016",
+    "title": "Call with Hiro",
+    "start": "2026-11-05T18:30",
+    "end": "2026-11-05T19:00",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-10-31T14:30"
+  },
+  {
+    "id": "ev_017",
+    "title": "Morning walk",
+    "start": "2026-11-06T07:30",
+    "end": "2026-11-06T08:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T23:30"
+  },
+  {
+    "id": "ev_018",
+    "title": "Morning walk",
+    "start": "2026-11-06T08:30",
+    "end": "2026-11-06T09:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-04T08:30"
+  },
+  {
+    "id": "ev_019",
+    "title": "Doctor appointment - Northgate Medical",
+    "start": "2026-11-06T10:30",
+    "end": "2026-11-06T11:15",
+    "location": "Northgate Medical",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T09:20"
+  },
+  {
+    "id": "ev_020",
+    "title": "Food bank volunteer shift",
+    "start": "2026-11-06T13:00",
+    "end": "2026-11-06T15:00",
+    "location": "Riverside Food Bank",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_021",
+    "title": "Lunch with Sofia",
+    "start": "2026-11-07T12:00",
+    "end": "2026-11-07T13:30",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-01T10:00"
+  },
+  {
+    "id": "ev_022",
+    "title": "Choir rehearsal",
+    "start": "2026-11-08T14:00",
+    "end": "2026-11-08T15:30",
+    "location": "St. Mark's hall",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T10:00"
+  },
+  {
+    "id": "ev_023",
+    "title": "Library visit",
+    "start": "2026-11-09T10:00",
+    "end": "2026-11-09T11:00",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T04:00"
+  },
+  {
+    "id": "ev_024",
+    "title": "Physical therapy with Dr. Morgan",
+    "start": "2026-11-09T11:00",
+    "end": "2026-11-09T11:30",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-08T19:22",
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_025",
+    "title": "Golf with Gabe",
+    "start": "2026-11-09T18:30",
+    "end": "2026-11-09T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_026",
+    "title": "Morning walk",
+    "start": "2026-11-10T07:30",
+    "end": "2026-11-10T08:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-04T07:30"
+  },
+  {
+    "id": "ev_027",
+    "title": "Water aerobics",
+    "start": "2026-11-10T09:00",
+    "end": "2026-11-10T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_028",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-10T10:30",
+    "end": "2026-11-10T11:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T06:30"
+  },
+  {
+    "id": "ev_029",
+    "title": "Eye exam",
+    "start": "2026-11-10T11:00",
+    "end": "2026-11-10T12:00",
+    "location": "ClearView Optometry",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-08T16:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-03T11:30"
+  },
+  {
+    "id": "ev_030",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-10T14:00",
+    "end": "2026-11-10T14:30",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T06:00"
+  },
+  {
+    "id": "ev_031",
+    "title": "Book club",
+    "start": "2026-11-11T16:30",
+    "end": "2026-11-11T17:15",
+    "location": "Public library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_032",
+    "title": "Golf with Gabe",
+    "start": "2026-11-11T18:30",
+    "end": "2026-11-11T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_033",
+    "title": "Morning walk",
+    "start": "2026-11-12T08:00",
+    "end": "2026-11-12T08:45",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T05:00"
+  },
+  {
+    "id": "ev_034",
+    "title": "Water aerobics",
+    "start": "2026-11-12T09:00",
+    "end": "2026-11-12T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_035",
+    "title": "Lunch with Sofia",
+    "start": "2026-11-12T12:30",
+    "end": "2026-11-12T14:00",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T12:30"
+  },
+  {
+    "id": "ev_036",
+    "title": "Food bank volunteer shift",
+    "start": "2026-11-13T13:00",
+    "end": "2026-11-13T15:00",
+    "location": "Riverside Food Bank",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_037",
+    "title": "Physical therapy with Dr. Morgan (moved)",
+    "start": "2026-11-13T15:30",
+    "end": "2026-11-13T16:00",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T19:22"
+  },
+  {
+    "id": "ev_038",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-14T14:00",
+    "end": "2026-11-14T14:30",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-09T07:00"
+  },
+  {
+    "id": "ev_039",
+    "title": "Call with Hiro",
+    "start": "2026-11-14T19:00",
+    "end": "2026-11-14T19:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T12:00"
+  },
+  {
+    "id": "ev_040",
+    "title": "Garden club",
+    "start": "2026-11-15T12:00",
+    "end": "2026-11-15T13:30",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T04:00"
+  },
+  {
+    "id": "ev_041",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-15T14:30",
+    "end": "2026-11-15T15:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T07:30"
+  },
+  {
+    "id": "ev_042",
+    "title": "Physical therapy with Dr. Morgan",
+    "start": "2026-11-16T11:00",
+    "end": "2026-11-16T11:30",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_043",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-16T14:30",
+    "end": "2026-11-16T15:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-14T14:30"
+  },
+  {
+    "id": "ev_044",
+    "title": "Follow-up call with Dr. Malik Morgan",
+    "start": "2026-11-16T15:00",
+    "end": "2026-11-16T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-07T17:20",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-02T10:00"
+  },
+  {
+    "id": "ev_045",
+    "title": "Grocery run",
+    "start": "2026-11-16T16:30",
+    "end": "2026-11-16T17:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T14:30"
+  },
+  {
+    "id": "ev_046",
+    "title": "Golf with Gabe",
+    "start": "2026-11-16T18:30",
+    "end": "2026-11-16T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_047",
+    "title": "Morning walk",
+    "start": "2026-11-17T07:30",
+    "end": "2026-11-17T08:15",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T12:00"
+  },
+  {
+    "id": "ev_048",
+    "title": "Water aerobics",
+    "start": "2026-11-17T09:00",
+    "end": "2026-11-17T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_049",
+    "title": "Choir rehearsal",
+    "start": "2026-11-17T15:00",
+    "end": "2026-11-17T16:30",
+    "location": "St. Mark's hall",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-11T17:00"
+  },
+  {
+    "id": "ev_050",
+    "title": "Call with Hiro",
+    "start": "2026-11-17T17:00",
+    "end": "2026-11-17T17:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-10T14:00"
+  },
+  {
+    "id": "ev_051",
+    "title": "Eye exam",
+    "start": "2026-11-18T13:00",
+    "end": "2026-11-18T14:00",
+    "location": "ClearView Optometry",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-08T16:20"
+  },
+  {
+    "id": "ev_052",
+    "title": "Choir rehearsal",
+    "start": "2026-11-18T14:00",
+    "end": "2026-11-18T15:30",
+    "location": "St. Mark's hall",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T10:00"
+  },
+  {
+    "id": "ev_053",
+    "title": "Book club",
+    "start": "2026-11-18T16:30",
+    "end": "2026-11-18T17:15",
+    "location": "Public library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_054",
+    "title": "Golf with Gabe",
+    "start": "2026-11-18T18:30",
+    "end": "2026-11-18T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_055",
+    "title": "Call with Hiro",
+    "start": "2026-11-18T20:00",
+    "end": "2026-11-18T20:30",
+    "location": null,
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-15T20:00"
+  },
+  {
+    "id": "ev_056",
+    "title": "Water aerobics",
+    "start": "2026-11-19T09:00",
+    "end": "2026-11-19T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_057",
+    "title": "Woodworking class",
+    "start": "2026-11-19T11:00",
+    "end": "2026-11-19T13:00",
+    "location": "Senior center shop",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T09:00"
+  },
+  {
+    "id": "ev_058",
+    "title": "Garden club",
+    "start": "2026-11-19T13:00",
+    "end": "2026-11-19T14:30",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T10:00"
+  },
+  {
+    "id": "ev_059",
+    "title": "Choir rehearsal",
+    "start": "2026-11-19T15:00",
+    "end": "2026-11-19T16:30",
+    "location": "St. Mark's hall",
+    "attendees": [
+      "c05"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:31",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-18T07:00"
+  },
+  {
+    "id": "ev_060",
+    "title": "Food bank volunteer shift",
+    "start": "2026-11-20T13:00",
+    "end": "2026-11-20T15:00",
+    "location": "Riverside Food Bank",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_061",
+    "title": "Follow-up call with Dr. Malik Morgan",
+    "start": "2026-11-20T15:00",
+    "end": "2026-11-20T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-19T15:45",
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-07T17:20"
+  },
+  {
+    "id": "ev_062",
+    "title": "Library visit",
+    "start": "2026-11-21T11:30",
+    "end": "2026-11-21T12:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-17T06:30"
+  },
+  {
+    "id": "ev_063",
+    "title": "Grocery run",
+    "start": "2026-11-21T14:30",
+    "end": "2026-11-21T15:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T05:30"
+  },
+  {
+    "id": "ev_064",
+    "title": "Grandkids' school play",
+    "start": "2026-11-21T18:30",
+    "end": "2026-11-21T20:30",
+    "location": "Lincoln Elementary auditorium",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-13T12:30"
+  },
+  {
+    "id": "ev_065",
+    "title": "Morning walk",
+    "start": "2026-11-22T08:00",
+    "end": "2026-11-22T08:45",
+    "location": "Lakeside path",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-20T08:00"
+  },
+  {
+    "id": "ev_066",
+    "title": "Grocery run",
+    "start": "2026-11-22T14:30",
+    "end": "2026-11-22T15:30",
+    "location": "FreshMart",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-16T14:30"
+  },
+  {
+    "id": "ev_067",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-22T15:30",
+    "end": "2026-11-22T16:00",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-18T13:30"
+  },
+  {
+    "id": "ev_068",
+    "title": "Physical therapy with Dr. Morgan",
+    "start": "2026-11-23T11:00",
+    "end": "2026-11-23T11:30",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_069",
+    "title": "Garden club",
+    "start": "2026-11-23T12:30",
+    "end": "2026-11-23T14:00",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T04:30"
+  },
+  {
+    "id": "ev_070",
+    "title": "Choir rehearsal",
+    "start": "2026-11-23T14:00",
+    "end": "2026-11-23T15:30",
+    "location": "St. Mark's hall",
+    "attendees": [
+      "c05"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T13:00"
+  },
+  {
+    "id": "ev_071",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-23T16:00",
+    "end": "2026-11-23T16:30",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T12:00"
+  },
+  {
+    "id": "ev_072",
+    "title": "Golf with Gabe",
+    "start": "2026-11-23T18:30",
+    "end": "2026-11-23T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_073",
+    "title": "Water aerobics",
+    "start": "2026-11-24T09:00",
+    "end": "2026-11-24T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_074",
+    "title": "Library visit",
+    "start": "2026-11-24T10:30",
+    "end": "2026-11-24T11:30",
+    "location": "Public library",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-21T13:17",
+    "recurring_series": null,
+    "notes": "cancelled",
+    "created_at": "2026-11-21T04:30"
+  },
+  {
+    "id": "ev_075",
+    "title": "Garden club",
+    "start": "2026-11-24T13:00",
+    "end": "2026-11-24T14:30",
+    "location": "Community garden",
+    "attendees": [
+      "c06"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-23T06:00"
+  },
+  {
+    "id": "ev_076",
+    "title": "Follow-up call with Dr. Malik Morgan",
+    "start": "2026-11-24T15:00",
+    "end": "2026-11-24T15:30",
+    "location": null,
+    "attendees": [
+      "c02"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-19T15:45"
+  },
+  {
+    "id": "ev_077",
+    "title": "Flight to Pittsburgh (MW 2140)",
+    "start": "2026-11-25T07:45",
+    "end": "2026-11-25T11:45",
+    "location": "BOS airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf JDN696",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_078",
+    "title": "Book club",
+    "start": "2026-11-25T16:30",
+    "end": "2026-11-25T17:15",
+    "location": "Public library",
+    "attendees": [
+      "c05",
+      "c06"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_team",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_079",
+    "title": "Golf with Gabe",
+    "start": "2026-11-25T18:30",
+    "end": "2026-11-25T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-20T20:05",
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_080",
+    "title": "Water aerobics",
+    "start": "2026-11-26T09:00",
+    "end": "2026-11-26T10:30",
+    "location": "Community pool",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-18T20:30",
+    "recurring_series": "series_core",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_081",
+    "title": "Thanksgiving dinner",
+    "start": "2026-11-26T17:00",
+    "end": "2026-11-26T21:00",
+    "location": "Pittsburgh",
+    "attendees": [
+      "c09",
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-05T20:00"
+  },
+  {
+    "id": "ev_082",
+    "title": "Brunch with David",
+    "start": "2026-11-27T11:00",
+    "end": "2026-11-27T12:30",
+    "location": "Pittsburgh",
+    "attendees": [
+      "c10"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:00"
+  },
+  {
+    "id": "ev_083",
+    "title": "Food bank volunteer shift",
+    "start": "2026-11-27T13:00",
+    "end": "2026-11-27T15:00",
+    "location": "Riverside Food Bank",
+    "attendees": [],
+    "status": "cancelled",
+    "status_changed_at": "2026-11-16T10:00",
+    "recurring_series": "series_block",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_084",
+    "title": "Lunch with Hiro",
+    "start": "2026-11-28T12:30",
+    "end": "2026-11-28T14:00",
+    "location": "Pittsburgh",
+    "attendees": [
+      "c09"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-21T11:05"
+  },
+  {
+    "id": "ev_085",
+    "title": "Flight back (MW 7466)",
+    "start": "2026-11-29T17:10",
+    "end": "2026-11-29T21:10",
+    "location": "PIT airport",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": "Conf JDN696",
+    "created_at": "2026-11-04T21:55"
+  },
+  {
+    "id": "ev_086",
+    "title": "Physical therapy with Dr. Morgan",
+    "start": "2026-11-30T11:00",
+    "end": "2026-11-30T11:30",
+    "location": "Motion Rehab, room 3",
+    "attendees": [
+      "c01"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_boss",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  },
+  {
+    "id": "ev_087",
+    "title": "Pharmacy pickup",
+    "start": "2026-11-30T12:00",
+    "end": "2026-11-30T12:30",
+    "location": "Brightside Pharmacy",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-29T03:00"
+  },
+  {
+    "id": "ev_088",
+    "title": "Lunch with Sofia",
+    "start": "2026-11-30T12:30",
+    "end": "2026-11-30T14:00",
+    "location": "Corner Diner",
+    "attendees": [
+      "c11"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-24T04:30"
+  },
+  {
+    "id": "ev_089",
+    "title": "Puzzle afternoon",
+    "start": "2026-11-30T14:00",
+    "end": "2026-11-30T16:00",
+    "location": "Home",
+    "attendees": [],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": null,
+    "notes": null,
+    "created_at": "2026-11-28T06:00"
+  },
+  {
+    "id": "ev_090",
+    "title": "Golf with Gabe",
+    "start": "2026-11-30T18:30",
+    "end": "2026-11-30T19:30",
+    "location": "Oak Hills course",
+    "attendees": [
+      "c03"
+    ],
+    "status": "confirmed",
+    "status_changed_at": null,
+    "recurring_series": "series_activity",
+    "notes": null,
+    "created_at": "2026-10-31T12:00"
+  }
+]

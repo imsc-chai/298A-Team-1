@@ -1,0 +1,3058 @@
+[
+  {
+    "id": "em_001",
+    "thread_id": "th_001",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T07:22",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_002",
+    "thread_id": "th_002",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pablo Ferreira",
+      "address": "pablo.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T08:30",
+    "subject": "This week",
+    "body": "Hi Priya,\n\nLet's keep our usual Monday 10:30am this week. Please bring your timesheet corrections.\n\nPablo\n\n--\nPablo Ferreira\nManager"
+  },
+  {
+    "id": "em_003",
+    "thread_id": "th_003",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "FiberNet",
+      "address": "billing@fibernet.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T14:30",
+    "subject": "Your bill is ready",
+    "body": "Your FiberNet bill is ready.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_004",
+    "thread_id": "th_004",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pablo Ferreira",
+      "address": "pablo.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T18:10",
+    "subject": "Monday - 30 min later?",
+    "body": "Hi Priya,\n\nCould we push tomorrow's check-in 30 minutes later, to 11:00am?\n\nPablo\n\n--\nPablo Ferreira\nManager"
+  },
+  {
+    "id": "em_005",
+    "thread_id": "th_005",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T06:31",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_006",
+    "thread_id": "th_006",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Bluebird Air Deals",
+      "address": "deals@bbair.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T07:15",
+    "subject": "Fare drop: PHX to SLC from $127",
+    "body": "Fares just dropped on your watched route!\n\nBB 4841  PHX -> SLC  Tue Nov 24  6:10am\nBB 4854  PHX -> SLC  Tue Nov 24  2:35pm\n\nBook by Nov 3 to lock in this price.\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_007",
+    "thread_id": "th_007",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Malik Ferreira",
+      "address": "malik.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:30",
+    "subject": "Talk this week: efficient on-device inference",
+    "body": "Hi all,\n\nEfficient on-device inference - details on the website.\n\nMalik\n\n--\nMalik Ferreira\nPractice director"
+  },
+  {
+    "id": "em_008",
+    "thread_id": "th_008",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Malik Ferreira",
+      "address": "malik.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:45",
+    "subject": "Holiday rota chat",
+    "body": "Hi Priya,\n\nCould we find 30 minutes in the week of Nov 16 for a holiday rota chat?\n\nMalik\n\n--\nMalik Ferreira\nPractice director"
+  },
+  {
+    "id": "em_009",
+    "thread_id": "th_009",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Casey Fischer",
+      "address": "casey.fischer@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T11:14",
+    "subject": "Supplies",
+    "body": "We're low on supplies; let me know if you notice anything missing.\n\nCasey\n\n--\nCasey Fischer\nSwim school coordinator"
+  },
+  {
+    "id": "em_010",
+    "thread_id": "th_010",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Juniper HR",
+      "address": "forms@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T13:00",
+    "subject": "Payroll tax form received",
+    "body": "Hello Priya Moreau,\n\nWe have received your forms.\nSSN on file: 962-12-5880\n\nJuniper HR\n\nJuniper Design Studio | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_011",
+    "thread_id": "th_009",
+    "in_reply_to": "em_009",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Casey Fischer",
+        "address": "casey.fischer@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T15:46",
+    "subject": "Re: Supplies",
+    "body": "Sounds good, thanks.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Mon, Nov 2 at 11:14am, Casey Fischer <casey.fischer@mail.example.com> wrote:\n> We're low on supplies; let me know if you notice anything missing.\n>\n> Casey\n>\n> --\n> Casey Fischer\n> Swim school coordinator"
+  },
+  {
+    "id": "em_012",
+    "thread_id": "th_011",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Happy Teeth Dental (front desk)",
+      "address": "appointments@happyteethdent.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T11:24",
+    "subject": "Appointment confirmed: Wed Nov 11, 4:30pm",
+    "body": "Hello Priya,\n\nThis confirms your appointment on Wednesday, Nov 11 at 4:30pm at Happy Teeth Dental.\n\nPlease arrive 10 minutes early.\n\nHappy Teeth Dental\n\nThis message was sent by Palo Verde Clinic. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_013",
+    "thread_id": "th_012",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Isla Kim",
+      "address": "isla.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T14:09",
+    "subject": "Bake sale sign-up",
+    "body": "Hi Priya,\n\nCan you bring something for the bake sale? Nut-free please!\n\nThanks,\nIsla"
+  },
+  {
+    "id": "em_014",
+    "thread_id": "th_013",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pageturner Books",
+      "address": "orders@pageturner.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T15:45",
+    "subject": "Your order has shipped",
+    "body": "Your order has shipped. Arriving Thursday.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_015",
+    "thread_id": "th_014",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lina Kim",
+      "address": "lina.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T16:23",
+    "subject": "Carpool next week",
+    "body": "Hi Priya,\n\nCould you drive the soccer carpool on Wednesday? I have a late shift.\n\nThanks,\nLina"
+  },
+  {
+    "id": "em_016",
+    "thread_id": "th_015",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ava Wang",
+      "address": "ava.wang@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T20:37",
+    "subject": "Carpool next week",
+    "body": "Hi Priya,\n\nCould you drive the soccer carpool on Wednesday? I have a late shift.\n\nThanks,\nAva"
+  },
+  {
+    "id": "em_017",
+    "thread_id": "th_016",
+    "in_reply_to": null,
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Victor Reyes",
+        "address": "victor.reyes@mail.example.com"
+      },
+      {
+        "name": "Maya Kim",
+        "address": "maya.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T22:14",
+    "subject": "Meeting times",
+    "body": "Small request: can we keep meetings and syncs after 10am? I'm useless before then and I'd rather not schedule anything earlier.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one"
+  },
+  {
+    "id": "em_018",
+    "thread_id": "th_012",
+    "in_reply_to": "em_013",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Isla Kim",
+        "address": "isla.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T04:21",
+    "subject": "Re: Bake sale sign-up",
+    "body": "Hi Isla, put me down for two dozen nut-free oat cookies.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Tue, Nov 3 at 2:09pm, Isla Kim <isla.kim@mail.example.com> wrote:\n> Hi Priya,\n>\n> Can you bring something for the bake sale? Nut-free please!\n>\n> Thanks,\n> Isla"
+  },
+  {
+    "id": "em_019",
+    "thread_id": "th_015",
+    "in_reply_to": "em_016",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Ava Wang",
+        "address": "ava.wang@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T06:04",
+    "subject": "Re: Carpool next week",
+    "body": "Hi Ava, yes, I can take Wednesday. Pickup at 3:15 as usual?\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Tue, Nov 3 at 8:37pm, Ava Wang <ava.wang@mail.example.com> wrote:\n> Hi Priya,\n>\n> Could you drive the soccer carpool on Wednesday? I have a late shift.\n>\n> Thanks,\n> Ava"
+  },
+  {
+    "id": "em_020",
+    "thread_id": "th_017",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T09:05",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_021",
+    "thread_id": "th_018",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Palo Verde Clinic",
+      "address": "noreply@paloverdeclini.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T10:00",
+    "subject": "Appointment reminder",
+    "body": "Reminder: you have an appointment on Friday, Nov 6 at Palo Verde Clinic.\n\nThis message was sent by Palo Verde Clinic. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_022",
+    "thread_id": "th_019",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Golden Bay Credit Union",
+      "address": "alerts@goldenbaycredi.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T17:19",
+    "subject": "Low balance alert",
+    "body": "Your checking balance is below your alert threshold.\n\nThis is an automated message from Golden Bay Credit Union. Please do not reply to this email. Golden Bay Credit Union will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_023",
+    "thread_id": "th_020",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Bluebird Air",
+      "address": "bookings@bbair.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T21:47",
+    "subject": "Booking confirmed - FC8MRK",
+    "body": "Thank you for booking with Bluebird Air.\n\nConfirmation code: FC8MRK\nPassenger: PRIYA MOREAU\n\nOUTBOUND  BB 4991  Wed Nov 25  PHX 8:30am -> SLC 10:45am\nRETURN    BB 6432  Sun Nov 29  SLC 7:05pm -> PHX 9:20pm\n\nTotal paid: $241.16\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_024",
+    "thread_id": "th_021",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T06:15",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_025",
+    "thread_id": "th_022",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Victor Reyes",
+      "address": "victor.reyes@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      },
+      {
+        "name": "Maya Kim",
+        "address": "maya.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T08:20",
+    "subject": "Can we move the book fair table closer t",
+    "body": "Can we move the book fair table closer to the entrance?\n\n--\nVictor Reyes\nPTA parent"
+  },
+  {
+    "id": "em_026",
+    "thread_id": "th_023",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mia Thompson",
+      "address": "mia.thompson@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T09:08",
+    "subject": "Lost jacket",
+    "body": "Hi Priya,\n\nMy son came home with a blue jacket that isn't his - is it yours?\n\nThanks,\nMia"
+  },
+  {
+    "id": "em_027",
+    "thread_id": "th_023",
+    "in_reply_to": "em_026",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Mia Thompson",
+        "address": "mia.thompson@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T17:55",
+    "subject": "Re: Lost jacket",
+    "body": "Hi Mia, yes, that's ours! Thank you - I'll grab it at pickup.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Thu, Nov 5 at 9:08am, Mia Thompson <mia.thompson@mail.example.com> wrote:\n> Hi Priya,\n>\n> My son came home with a blue jacket that isn't his - is it yours?\n>\n> Thanks,\n> Mia"
+  },
+  {
+    "id": "em_028",
+    "thread_id": "th_022",
+    "in_reply_to": "em_025",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Victor Reyes",
+        "address": "victor.reyes@mail.example.com"
+      },
+      {
+        "name": "Maya Kim",
+        "address": "maya.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T19:59",
+    "subject": "Re: Can we move the book fair table closer t",
+    "body": "Thanks, will take a look tonight.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Thu, Nov 5 at 8:20am, Victor Reyes <victor.reyes@mail.example.com> wrote:\n> Can we move the book fair table closer to the entrance?\n>\n> --\n> Victor Reyes\n> PTA parent"
+  },
+  {
+    "id": "em_029",
+    "thread_id": "th_024",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Noah Ahmed",
+      "address": "noah.ahmed@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T20:57",
+    "subject": "Class gift",
+    "body": "Hi Priya,\n\nWe're collecting for the teacher's holiday gift. Want to chip in?\n\nThanks,\nNoah"
+  },
+  {
+    "id": "em_030",
+    "thread_id": "th_024",
+    "in_reply_to": "em_029",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Noah Ahmed",
+        "address": "noah.ahmed@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T07:39",
+    "subject": "Re: Class gift",
+    "body": "Hi Noah, count us in. I'll send my share this week.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Thu, Nov 5 at 8:57pm, Noah Ahmed <noah.ahmed@mail.example.com> wrote:\n> Hi Priya,\n>\n> We're collecting for the teacher's holiday gift. Want to chip in?\n>\n> Thanks,\n> Noah"
+  },
+  {
+    "id": "em_031",
+    "thread_id": "th_025",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Casey Fischer",
+      "address": "casey.fischer@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T09:24",
+    "subject": "Schedule for next week",
+    "body": "Reminder about the schedule for next week - same as usual.\n\nCasey\n\n--\nCasey Fischer\nSwim school coordinator"
+  },
+  {
+    "id": "em_032",
+    "thread_id": "th_026",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Events Digest",
+      "address": "events@citydigest.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T10:00",
+    "subject": "Save the date: Winter Fall Craft Fair - Dec 3",
+    "body": "Winter Fall Craft Fair - Dec 3, 10am-2pm. Registration opens Nov 20.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_033",
+    "thread_id": "th_027",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Palo Verde Clinic",
+      "address": "noreply@paloverdeclini.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T12:15",
+    "subject": "Your visit summary is ready",
+    "body": "Your after-visit summary from Nov 6 is available in the patient portal.\n\nThis message was sent by Palo Verde Clinic. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_034",
+    "thread_id": "th_028",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Happy Teeth Dental (front desk)",
+      "address": "appointments@happyteethdent.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T14:10",
+    "subject": "Follow-up booked",
+    "body": "Hello Priya,\n\nWe've also booked your follow-up for Monday, Nov 30 at 1:00pm. See you at your first visit!\n\nHappy Teeth Dental\n\nThis message was sent by Palo Verde Clinic. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_035",
+    "thread_id": "th_029",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Christina Novak",
+      "address": "christina.novak@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T17:40",
+    "subject": "Saturday morning?",
+    "body": "Want to meet up Saturday at 9am?"
+  },
+  {
+    "id": "em_036",
+    "thread_id": "th_029",
+    "in_reply_to": "em_035",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Christina Novak",
+        "address": "christina.novak@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T18:25",
+    "subject": "Re: Saturday morning?",
+    "body": "Could we do 11am instead? Mornings before 10am don't really work for me.\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Fri, Nov 6 at 5:40pm, Christina Novak <christina.novak@mail.example.com> wrote:\n> Want to meet up Saturday at 9am?"
+  },
+  {
+    "id": "em_037",
+    "thread_id": "th_030",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chris Dubois",
+      "address": "chris.dubois@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T19:05",
+    "subject": "dinner sat?",
+    "body": "dinner saturday? thinking that BBQ joint\n\nSent from my phone"
+  },
+  {
+    "id": "em_038",
+    "thread_id": "th_030",
+    "in_reply_to": "em_037",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Chris Dubois",
+        "address": "chris.dubois@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T19:31",
+    "subject": "Re: dinner sat?",
+    "body": "Not there - you know I only eat fish, no meat :) Noodle House instead? I like their grilled salmon.\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Fri, Nov 6 at 7:05pm, Chris Dubois <chris.dubois@mail.example.com> wrote:\n> dinner saturday? thinking that BBQ joint\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_039",
+    "thread_id": "th_025",
+    "in_reply_to": "em_031",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Casey Fischer",
+        "address": "casey.fischer@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T00:25",
+    "subject": "Re: Schedule for next week",
+    "body": "Sounds good, thanks.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Fri, Nov 6 at 9:24am, Casey Fischer <casey.fischer@mail.example.com> wrote:\n> Reminder about the schedule for next week - same as usual.\n>\n> Casey\n>\n> --\n> Casey Fischer\n> Swim school coordinator"
+  },
+  {
+    "id": "em_040",
+    "thread_id": "th_031",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T09:01",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_041",
+    "thread_id": "th_032",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Maya Kim",
+      "address": "maya.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      },
+      {
+        "name": "Victor Reyes",
+        "address": "victor.reyes@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T13:23",
+    "subject": "Volunteer sign-up sheet is live",
+    "body": "Volunteer sign-up sheet is live.\n\n--\nMaya Kim\nPTA parent"
+  },
+  {
+    "id": "em_042",
+    "thread_id": "th_033",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Malik Ferreira",
+      "address": "malik.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T17:05",
+    "subject": "Moving our holiday rota chat",
+    "body": "Hi Priya,\n\nCould we move our holiday rota chat to Friday (Nov 20) at 3:00pm? Something came up.\n\nBest,\nMalik\n\n--\nMalik Ferreira\nPractice director"
+  },
+  {
+    "id": "em_043",
+    "thread_id": "th_034",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Omar Thompson",
+      "address": "omar.thompson@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T18:26",
+    "subject": "Lost jacket",
+    "body": "Hi Priya,\n\nMy son came home with a blue jacket that isn't his - is it yours?\n\nThanks,\nOmar"
+  },
+  {
+    "id": "em_044",
+    "thread_id": "th_032",
+    "in_reply_to": "em_041",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Maya Kim",
+        "address": "maya.kim@mail.example.com"
+      },
+      {
+        "name": "Victor Reyes",
+        "address": "victor.reyes@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T21:57",
+    "subject": "Re: Volunteer sign-up sheet is live",
+    "body": "Nice work!\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Sat, Nov 7 at 1:23pm, Maya Kim <maya.kim@mail.example.com> wrote:\n> Volunteer sign-up sheet is live.\n>\n> --\n> Maya Kim\n> PTA parent"
+  },
+  {
+    "id": "em_045",
+    "thread_id": "th_034",
+    "in_reply_to": "em_043",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Omar Thompson",
+        "address": "omar.thompson@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T05:13",
+    "subject": "Re: Lost jacket",
+    "body": "Hi Omar, yes, that's ours! Thank you - I'll grab it at pickup.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Sat, Nov 7 at 6:26pm, Omar Thompson <omar.thompson@mail.example.com> wrote:\n> Hi Priya,\n>\n> My son came home with a blue jacket that isn't his - is it yours?\n>\n> Thanks,\n> Omar"
+  },
+  {
+    "id": "em_046",
+    "thread_id": "th_035",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pablo Ferreira",
+      "address": "pablo.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T09:12",
+    "subject": "Can we move Monday?",
+    "body": "Hi Priya,\n\nSomething came up on Monday. Could we move our check-in to Friday (Nov 13), 10:00am-10:30am instead? Same place.\n\nPablo\n\n--\nPablo Ferreira\nManager"
+  },
+  {
+    "id": "em_047",
+    "thread_id": "th_036",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Andre Moreau",
+      "address": "andre.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T15:15",
+    "subject": "Photos",
+    "body": "Sending the photos from the weekend. Everyone looks great!"
+  },
+  {
+    "id": "em_048",
+    "thread_id": "th_036",
+    "in_reply_to": "em_047",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Andre Moreau",
+        "address": "andre.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T16:58",
+    "subject": "Re: Photos",
+    "body": "These are lovely, thank you!\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Sun, Nov 8 at 3:15pm, Andre Moreau <andre.moreau@mail.example.com> wrote:\n> Sending the photos from the weekend. Everyone looks great!"
+  },
+  {
+    "id": "em_049",
+    "thread_id": "th_035",
+    "in_reply_to": "em_046",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Pablo Ferreira",
+        "address": "pablo.ferreira@juniperdesigns.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T17:10",
+    "subject": "Re: Can we move Monday?",
+    "body": "Hi Pablo,\n\nFriday 10:00am works for me. See you then.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Sun, Nov 8 at 9:12am, Pablo Ferreira <pablo.ferreira@juniperdesigns.example.com> wrote:\n> Hi Priya,\n>\n> Something came up on Monday. Could we move our check-in to Friday (Nov 13), 10:00am-10:30am instead? Same place.\n>\n> Pablo\n>\n> --\n> Pablo Ferreira\n> Manager"
+  },
+  {
+    "id": "em_050",
+    "thread_id": "th_037",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Nadia Costa",
+      "address": "nadia.costa@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T21:39",
+    "subject": "plant",
+    "body": "Your plant is thriving at my place btw. Might keep it."
+  },
+  {
+    "id": "em_051",
+    "thread_id": "th_038",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T06:41",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_052",
+    "thread_id": "th_039",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Malik Ferreira",
+      "address": "malik.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T09:30",
+    "subject": "Talk this week: retrieval-augmented agents",
+    "body": "Hi all,\n\nRetrieval-augmented agents - details on the website.\n\nMalik\n\n--\nMalik Ferreira\nPractice director"
+  },
+  {
+    "id": "em_053",
+    "thread_id": "th_040",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Noah Nguyen",
+      "address": "noah.nguyen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T09:46",
+    "subject": "Recipe",
+    "body": "Here's the stuffing recipe you asked for. Don't forget the sage."
+  },
+  {
+    "id": "em_054",
+    "thread_id": "th_040",
+    "in_reply_to": "em_053",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Noah Nguyen",
+        "address": "noah.nguyen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T11:21",
+    "subject": "Re: Recipe",
+    "body": "Thank you! Making it this year.\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Mon, Nov 9 at 9:46am, Noah Nguyen <noah.nguyen@mail.example.com> wrote:\n> Here's the stuffing recipe you asked for. Don't forget the sage."
+  },
+  {
+    "id": "em_055",
+    "thread_id": "th_041",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ingrid Brooks",
+      "address": "ingrid.brooks@brightlinelabs.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T14:22",
+    "subject": "Brightline Labs at the Fall Craft Fair",
+    "body": "Hi Priya,\n\nGreat chatting last week. We'll be at the Fall Craft Fair - it's on the flyer I handed you. Come find us and I'll introduce you around.\n\nBest,\nIngrid\n\n--\nIngrid Brooks\nTeacher at Westfield Elementary"
+  },
+  {
+    "id": "em_056",
+    "thread_id": "th_042",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Sana Ahmed",
+      "address": "sana.ahmed@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T16:45",
+    "subject": "Lost jacket",
+    "body": "Hi Priya,\n\nMy son came home with a blue jacket that isn't his - is it yours?\n\nThanks,\nSana"
+  },
+  {
+    "id": "em_057",
+    "thread_id": "th_043",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chris Dubois",
+      "address": "chris.dubois@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T20:41",
+    "subject": "lap swim tuesday?",
+    "body": "still on for lap swim tuesday? 5:30pm as usual?\n\nSent from my phone"
+  },
+  {
+    "id": "em_058",
+    "thread_id": "th_044",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Christina Novak",
+      "address": "christina.novak@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T20:55",
+    "subject": "Tuesday notes",
+    "body": "Hey! Could you send me your notes from Tuesday? I missed the second half."
+  },
+  {
+    "id": "em_059",
+    "thread_id": "th_043",
+    "in_reply_to": "em_057",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Chris Dubois",
+        "address": "chris.dubois@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T21:02",
+    "subject": "Re: lap swim tuesday?",
+    "body": "Yes! Same time works, see you there.\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Mon, Nov 9 at 8:41pm, Chris Dubois <chris.dubois@mail.example.com> wrote:\n> still on for lap swim tuesday? 5:30pm as usual?\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_060",
+    "thread_id": "th_045",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T07:44",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_061",
+    "thread_id": "th_046",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Paolo Martinez",
+      "address": "paolo.martinez@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T16:21",
+    "subject": "Bake sale sign-up",
+    "body": "Hi Priya,\n\nCan you bring something for the bake sale? Nut-free please!\n\nThanks,\nPaolo"
+  },
+  {
+    "id": "em_062",
+    "thread_id": "th_047",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Golden Bay Credit Union",
+      "address": "alerts@goldenbaycredi.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T16:24",
+    "subject": "Payment posted",
+    "body": "Your scheduled payment was posted on Nov 1.\n\nThis is an automated message from Golden Bay Credit Union. Please do not reply to this email. Golden Bay Credit Union will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_063",
+    "thread_id": "th_048",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Juniper Design Studio notices",
+      "address": "notices@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T17:29",
+    "subject": "School will be closed Nov 25-27",
+    "body": "School will be closed Nov 25-27.\n\nJuniper Design Studio | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_064",
+    "thread_id": "th_049",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Casey Fischer",
+      "address": "casey.fischer@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T20:51",
+    "subject": "Thanks!",
+    "body": "Thanks for all the help this month.\n\nCasey\n\n--\nCasey Fischer\nSwim school coordinator"
+  },
+  {
+    "id": "em_065",
+    "thread_id": "th_050",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Nadia Costa",
+      "address": "nadia.costa@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T12:30",
+    "subject": "drinks sunday?",
+    "body": "Drinks Sunday at 8? Should be fun!"
+  },
+  {
+    "id": "em_066",
+    "thread_id": "th_050",
+    "in_reply_to": "em_065",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Nadia Costa",
+        "address": "nadia.costa@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T13:05",
+    "subject": "Re: drinks sunday?",
+    "body": "I'll pass - Sunday evenings I keep free to get ready for the week. Could we do Saturday afternoon instead?\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Wed, Nov 11 at 12:30pm, Nadia Costa <nadia.costa@mail.example.com> wrote:\n> Drinks Sunday at 8? Should be fun!"
+  },
+  {
+    "id": "em_067",
+    "thread_id": "th_051",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pablo Ferreira",
+      "address": "pablo.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T14:44",
+    "subject": "New software",
+    "body": "Hi Priya,\n\nWe're switching to a new scheduling app in January.\n\nPablo\n\n--\nPablo Ferreira\nManager"
+  },
+  {
+    "id": "em_068",
+    "thread_id": "th_052",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Maya Kim",
+      "address": "maya.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      },
+      {
+        "name": "Victor Reyes",
+        "address": "victor.reyes@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T18:03",
+    "subject": "Snack schedule for the soccer team is po",
+    "body": "Snack schedule for the soccer team is posted.\n\n--\nMaya Kim\nPTA parent"
+  },
+  {
+    "id": "em_069",
+    "thread_id": "th_051",
+    "in_reply_to": "em_067",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Pablo Ferreira",
+        "address": "pablo.ferreira@juniperdesigns.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T07:32",
+    "subject": "Re: New software",
+    "body": "Good to know.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Wed, Nov 11 at 2:44pm, Pablo Ferreira <pablo.ferreira@juniperdesigns.example.com> wrote:\n> Hi Priya,\n>\n> We're switching to a new scheduling app in January.\n>\n> Pablo\n>\n> --\n> Pablo Ferreira\n> Manager"
+  },
+  {
+    "id": "em_070",
+    "thread_id": "th_053",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T08:39",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_071",
+    "thread_id": "th_054",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Noah Nguyen",
+      "address": "noah.nguyen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T16:01",
+    "subject": "Checking in",
+    "body": "Just checking you're eating properly with all that work. Call me this weekend."
+  },
+  {
+    "id": "em_072",
+    "thread_id": "th_054",
+    "in_reply_to": "em_071",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Noah Nguyen",
+        "address": "noah.nguyen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T17:36",
+    "subject": "Re: Checking in",
+    "body": "Will call Sunday, love you.\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Thu, Nov 12 at 4:01pm, Noah Nguyen <noah.nguyen@mail.example.com> wrote:\n> Just checking you're eating properly with all that work. Call me this weekend."
+  },
+  {
+    "id": "em_073",
+    "thread_id": "th_055",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Noah Nguyen",
+      "address": "noah.nguyen@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T21:38",
+    "subject": "Holiday plans",
+    "body": "So excited you're coming! What time do you land?"
+  },
+  {
+    "id": "em_074",
+    "thread_id": "th_055",
+    "in_reply_to": "em_073",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Noah Nguyen",
+        "address": "noah.nguyen@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T00:05",
+    "subject": "Re: Holiday plans",
+    "body": "I land 10:45 am on Wednesday - can't wait!\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Thu, Nov 12 at 9:38pm, Noah Nguyen <noah.nguyen@mail.example.com> wrote:\n> So excited you're coming! What time do you land?"
+  },
+  {
+    "id": "em_075",
+    "thread_id": "th_056",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pablo Ferreira",
+      "address": "pablo.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T10:05",
+    "subject": "For Monday",
+    "body": "Hi Priya,\n\nFor our check-in this Monday, please bring the updated schedule for December.\n\nPablo\n\n--\nPablo Ferreira\nManager"
+  },
+  {
+    "id": "em_076",
+    "thread_id": "th_057",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Victor Reyes",
+      "address": "victor.reyes@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      },
+      {
+        "name": "Maya Kim",
+        "address": "maya.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T12:10",
+    "subject": "Kids' piano recital",
+    "body": "Hi both,\n\nConfirming kids' piano recital on Saturday, Nov 21, 6:30-8:30pm at Music academy hall.\n\nVictor\n\n--\nVictor Reyes\nPTA parent"
+  },
+  {
+    "id": "em_077",
+    "thread_id": "th_058",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chloe Martinez",
+      "address": "chloe.martinez@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T15:18",
+    "subject": "Class gift",
+    "body": "Hi Priya,\n\nWe're collecting for the teacher's holiday gift. Want to chip in?\n\nThanks,\nChloe"
+  },
+  {
+    "id": "em_078",
+    "thread_id": "th_058",
+    "in_reply_to": "em_077",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Chloe Martinez",
+        "address": "chloe.martinez@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T19:15",
+    "subject": "Re: Class gift",
+    "body": "Hi Chloe, count us in. I'll send my share this week.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Fri, Nov 13 at 3:18pm, Chloe Martinez <chloe.martinez@mail.example.com> wrote:\n> Hi Priya,\n>\n> We're collecting for the teacher's holiday gift. Want to chip in?\n>\n> Thanks,\n> Chloe"
+  },
+  {
+    "id": "em_079",
+    "thread_id": "th_059",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T07:14",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_080",
+    "thread_id": "th_060",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T08:38",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_081",
+    "thread_id": "th_061",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Westfield Elementary Office",
+      "address": "it@westfiel.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T09:00",
+    "subject": "Scheduled maintenance Nov 21",
+    "body": "The school parent portal will be unavailable Saturday, Nov 21, 1-5am for maintenance. We will never ask for your password by email.\n\nJuniper Design Studio | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_082",
+    "thread_id": "th_062",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T06:49",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_083",
+    "thread_id": "th_063",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Casey Chen",
+      "address": "casey.chen@hoa.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T11:03",
+    "subject": "HOA dues autopay",
+    "body": "Hi Priya,\n\nHOA dues for Q1 ($294) are due Dec 1. To set up autopay I just need your bank account and routing numbers - reply with them and I'll take care of it.\n\nCasey\n\n--\nCasey Chen\nHOA treasurer"
+  },
+  {
+    "id": "em_084",
+    "thread_id": "th_064",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Golden Bay Credit Union",
+      "address": "alerts@goldenbaycredi.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T12:40",
+    "subject": "Your October statement is ready",
+    "body": "Your October statement is now available in online banking.\n\nThis is an automated message from Golden Bay Credit Union. Please do not reply to this email. Golden Bay Credit Union will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_085",
+    "thread_id": "th_065",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Nadia Costa",
+      "address": "nadia.costa@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T15:09",
+    "subject": "book rec",
+    "body": "Just finished the book you lent me. Loved it. What should I read next?"
+  },
+  {
+    "id": "em_086",
+    "thread_id": "th_066",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Zara Novak",
+      "address": "zara.novak@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T16:46",
+    "subject": "Field trip chaperones",
+    "body": "Hi Priya,\n\nWe still need two chaperones for the museum trip. Any chance?\n\nThanks,\nZara"
+  },
+  {
+    "id": "em_087",
+    "thread_id": "th_067",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ryan Brooks",
+      "address": "ryan.brooks@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T20:19",
+    "subject": "Field trip chaperones",
+    "body": "Hi Priya,\n\nWe still need two chaperones for the museum trip. Any chance?\n\nThanks,\nRyan"
+  },
+  {
+    "id": "em_088",
+    "thread_id": "th_068",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Maya Kim",
+      "address": "maya.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      },
+      {
+        "name": "Victor Reyes",
+        "address": "victor.reyes@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T21:07",
+    "subject": "Fundraiser total so far: $1,240",
+    "body": "Fundraiser total so far: $1,240!\n\n--\nMaya Kim\nPTA parent"
+  },
+  {
+    "id": "em_089",
+    "thread_id": "th_067",
+    "in_reply_to": "em_087",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Ryan Brooks",
+        "address": "ryan.brooks@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T06:58",
+    "subject": "Re: Field trip chaperones",
+    "body": "Hi Ryan, I can't this time, but I can help with the next one.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Sun, Nov 15 at 8:19pm, Ryan Brooks <ryan.brooks@mail.example.com> wrote:\n> Hi Priya,\n>\n> We still need two chaperones for the museum trip. Any chance?\n>\n> Thanks,\n> Ryan"
+  },
+  {
+    "id": "em_090",
+    "thread_id": "th_065",
+    "in_reply_to": "em_085",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Nadia Costa",
+        "address": "nadia.costa@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T07:50",
+    "subject": "Re: book rec",
+    "body": "Try 'The Dispossessed' next.\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Sun, Nov 15 at 3:09pm, Nadia Costa <nadia.costa@mail.example.com> wrote:\n> Just finished the book you lent me. Loved it. What should I read next?"
+  },
+  {
+    "id": "em_091",
+    "thread_id": "th_066",
+    "in_reply_to": "em_086",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Zara Novak",
+        "address": "zara.novak@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T08:22",
+    "subject": "Re: Field trip chaperones",
+    "body": "Hi Zara, I can't this time, but I can help with the next one.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Sun, Nov 15 at 4:46pm, Zara Novak <zara.novak@mail.example.com> wrote:\n> Hi Priya,\n>\n> We still need two chaperones for the museum trip. Any chance?\n>\n> Thanks,\n> Zara"
+  },
+  {
+    "id": "em_092",
+    "thread_id": "th_069",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Malik Ferreira",
+      "address": "malik.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T09:30",
+    "subject": "Talk this week: privacy attacks on language models",
+    "body": "Hi all,\n\nPrivacy attacks on language models - details on the website.\n\nMalik\n\n--\nMalik Ferreira\nPractice director"
+  },
+  {
+    "id": "em_093",
+    "thread_id": "th_070",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Casey Fischer",
+      "address": "casey.fischer@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T09:40",
+    "subject": "No School pickup + swim lessons on Fri Nov 27",
+    "body": "Hi all,\n\nNo school pickup + swim lessons on Friday, Nov 27 because of the holiday.\n\nThanks,\nCasey\n\n--\nCasey Fischer\nSwim school coordinator"
+  },
+  {
+    "id": "em_094",
+    "thread_id": "th_068",
+    "in_reply_to": "em_088",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Maya Kim",
+        "address": "maya.kim@mail.example.com"
+      },
+      {
+        "name": "Victor Reyes",
+        "address": "victor.reyes@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T12:04",
+    "subject": "Re: Fundraiser total so far: $1,240",
+    "body": "Sounds good to me.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Sun, Nov 15 at 9:07pm, Maya Kim <maya.kim@mail.example.com> wrote:\n> Fundraiser total so far: $1,240!\n>\n> --\n> Maya Kim\n> PTA parent"
+  },
+  {
+    "id": "em_095",
+    "thread_id": "th_071",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chris Dubois",
+      "address": "chris.dubois@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T15:55",
+    "subject": "new spot",
+    "body": "found a new spot we should try sometime\n\nSent from my phone"
+  },
+  {
+    "id": "em_096",
+    "thread_id": "th_072",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Leo Okafor",
+      "address": "leo.okafor@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T17:10",
+    "subject": "Bake sale sign-up",
+    "body": "Hi Priya,\n\nCan you bring something for the bake sale? Nut-free please!\n\nThanks,\nLeo"
+  },
+  {
+    "id": "em_097",
+    "thread_id": "th_073",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "RideNow",
+      "address": "receipts@ridenow.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T21:26",
+    "subject": "Your trip receipt",
+    "body": "Thanks for riding! Trip total: $14.20.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_098",
+    "thread_id": "th_074",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Nadia Costa",
+      "address": "nadia.costa@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T21:33",
+    "subject": "birthday dinner!!",
+    "body": "It's my birthday next weekend :) Dinner on Saturday, Nov 21 at 7pm. Can you make it?"
+  },
+  {
+    "id": "em_099",
+    "thread_id": "th_074",
+    "in_reply_to": "em_098",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Nadia Costa",
+        "address": "nadia.costa@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T22:05",
+    "subject": "Re: birthday dinner!!",
+    "body": "Happy early birthday, Nadia! I have kids' piano recital until 8:30 that night - can I come for dessert after?\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Mon, Nov 16 at 9:33pm, Nadia Costa <nadia.costa@mail.example.com> wrote:\n> It's my birthday next weekend :) Dinner on Saturday, Nov 21 at 7pm. Can you make it?"
+  },
+  {
+    "id": "em_100",
+    "thread_id": "th_075",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "HomeGoods Online",
+      "address": "orders@homegoods.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T22:37",
+    "subject": "Order confirmed",
+    "body": "Order confirmed: desk lamp.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_101",
+    "thread_id": "th_072",
+    "in_reply_to": "em_096",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Leo Okafor",
+        "address": "leo.okafor@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T02:15",
+    "subject": "Re: Bake sale sign-up",
+    "body": "Hi Leo, put me down for two dozen nut-free oat cookies.\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Mon, Nov 16 at 5:10pm, Leo Okafor <leo.okafor@mail.example.com> wrote:\n> Hi Priya,\n>\n> Can you bring something for the bake sale? Nut-free please!\n>\n> Thanks,\n> Leo"
+  },
+  {
+    "id": "em_102",
+    "thread_id": "th_071",
+    "in_reply_to": "em_095",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Chris Dubois",
+        "address": "chris.dubois@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T06:12",
+    "subject": "Re: new spot",
+    "body": "Yes! Let's pick a weekend.\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Mon, Nov 16 at 3:55pm, Chris Dubois <chris.dubois@mail.example.com> wrote:\n> found a new spot we should try sometime\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_103",
+    "thread_id": "th_076",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T08:30",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_104",
+    "thread_id": "th_077",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T08:36",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_105",
+    "thread_id": "th_078",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Juniper Design Studio notices",
+      "address": "notices@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T09:56",
+    "subject": "Picture day retakes are on the 20th",
+    "body": "Picture day retakes are on the 20th.\n\nJuniper Design Studio | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_106",
+    "thread_id": "th_079",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pablo Ferreira",
+      "address": "pablo.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T13:17",
+    "subject": "Training",
+    "body": "Hi Priya,\n\nPlease complete the annual compliance training by Dec 15.\n\nPablo\n\n--\nPablo Ferreira\nManager"
+  },
+  {
+    "id": "em_107",
+    "thread_id": "th_080",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Victor Reyes",
+      "address": "victor.reyes@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      },
+      {
+        "name": "Maya Kim",
+        "address": "maya.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T16:20",
+    "subject": "Dinner?",
+    "body": "Group dinner Sunday at 7 to celebrate?\n\n--\nVictor Reyes\nPTA parent"
+  },
+  {
+    "id": "em_108",
+    "thread_id": "th_080",
+    "in_reply_to": "em_107",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Victor Reyes",
+        "address": "victor.reyes@mail.example.com"
+      },
+      {
+        "name": "Maya Kim",
+        "address": "maya.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T17:02",
+    "subject": "Re: Dinner?",
+    "body": "I'll skip Sunday night, but I'm in for lunch on Monday!\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Tue, Nov 17 at 4:20pm, Victor Reyes <victor.reyes@mail.example.com> wrote:\n> Group dinner Sunday at 7 to celebrate?\n>\n> --\n> Victor Reyes\n> PTA parent"
+  },
+  {
+    "id": "em_109",
+    "thread_id": "th_081",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Juniper Design Studio notices",
+      "address": "notices@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T08:35",
+    "subject": "Report cards go home on Friday",
+    "body": "Report cards go home on Friday.\n\nJuniper Design Studio | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_110",
+    "thread_id": "th_082",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Nadia Costa",
+      "address": "nadia.costa@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T08:35",
+    "subject": "farmers market",
+    "body": "Farmers market on Sunday morning?"
+  },
+  {
+    "id": "em_111",
+    "thread_id": "th_083",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Theo Brooks",
+      "address": "theo.brooks@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T13:26",
+    "subject": "Class gift",
+    "body": "Hi Priya,\n\nWe're collecting for the teacher's holiday gift. Want to chip in?\n\nThanks,\nTheo"
+  },
+  {
+    "id": "em_112",
+    "thread_id": "th_084",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Westfield Schools Portal Support",
+      "address": "support@westfieldsch-verify.example.net"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T13:37",
+    "subject": "URGENT: your password expires today",
+    "body": "Dear user,\n\nYour school parent portal password expires today. To avoid losing access, reply to this message with your current password and we will extend it for 90 days.\n\nWestfield Schools Portal Support"
+  },
+  {
+    "id": "em_113",
+    "thread_id": "th_085",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Malik Ferreira",
+      "address": "malik.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T15:30",
+    "subject": "Holiday rota chat - moving again",
+    "body": "Sorry to do this again, could we push the holiday rota chat to next week?\n\nMalik\n\n--\nMalik Ferreira\nPractice director"
+  },
+  {
+    "id": "em_114",
+    "thread_id": "th_082",
+    "in_reply_to": "em_110",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Nadia Costa",
+        "address": "nadia.costa@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T22:12",
+    "subject": "Re: farmers market",
+    "body": "Sunday works, 10am?\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Thu, Nov 19 at 8:35am, Nadia Costa <nadia.costa@mail.example.com> wrote:\n> Farmers market on Sunday morning?"
+  },
+  {
+    "id": "em_115",
+    "thread_id": "th_086",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Victor Reyes",
+      "address": "victor.reyes@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      },
+      {
+        "name": "Maya Kim",
+        "address": "maya.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T08:34",
+    "subject": "Thanks everyone for the great turnout",
+    "body": "Thanks everyone for the great turnout.\n\n--\nVictor Reyes\nPTA parent"
+  },
+  {
+    "id": "em_116",
+    "thread_id": "th_087",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Juniper Design Studio notices",
+      "address": "notices@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T11:00",
+    "subject": "Winter coat drive starts Monday",
+    "body": "Winter coat drive starts Monday.\n\nJuniper Design Studio | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_117",
+    "thread_id": "th_088",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ethan Martinez",
+      "address": "ethan.martinez@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T12:18",
+    "subject": "Carpool next week",
+    "body": "Hi Priya,\n\nCould you drive the soccer carpool on Wednesday? I have a late shift.\n\nThanks,\nEthan"
+  },
+  {
+    "id": "em_118",
+    "thread_id": "th_089",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pablo Ferreira",
+      "address": "pablo.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T16:02",
+    "subject": "Thanksgiving week",
+    "body": "Next week is Thanksgiving week - let's skip our check-in on Monday (Nov 23) and pick up after the break.\n\nPablo\n\n--\nPablo Ferreira\nManager"
+  },
+  {
+    "id": "em_119",
+    "thread_id": "th_088",
+    "in_reply_to": "em_117",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Ethan Martinez",
+        "address": "ethan.martinez@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T17:31",
+    "subject": "Re: Carpool next week",
+    "body": "Hi Ethan, yes, I can take Wednesday. Pickup at 3:15 as usual?\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Fri, Nov 20 at 12:18pm, Ethan Martinez <ethan.martinez@mail.example.com> wrote:\n> Hi Priya,\n>\n> Could you drive the soccer carpool on Wednesday? I have a late shift.\n>\n> Thanks,\n> Ethan"
+  },
+  {
+    "id": "em_120",
+    "thread_id": "th_090",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Andre Moreau",
+      "address": "andre.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T18:46",
+    "subject": "Board game",
+    "body": "Bringing the new board game for the holiday. Prepare to lose."
+  },
+  {
+    "id": "em_121",
+    "thread_id": "th_091",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chris Dubois",
+      "address": "chris.dubois@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T19:12",
+    "subject": "lap swim thanksgiving week?",
+    "body": "guessing no lap swim thanksgiving week? pick it back up after?\n\nSent from my phone"
+  },
+  {
+    "id": "em_122",
+    "thread_id": "th_091",
+    "in_reply_to": "em_121",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Chris Dubois",
+        "address": "chris.dubois@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T20:03",
+    "subject": "Re: lap swim thanksgiving week?",
+    "body": "Yep, let's skip. I'm in Salt Lake City anyway. See you after!\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Fri, Nov 20 at 7:12pm, Chris Dubois <chris.dubois@mail.example.com> wrote:\n> guessing no lap swim thanksgiving week? pick it back up after?\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_123",
+    "thread_id": "th_092",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Golden Bay Credit Union",
+      "address": "alerts@goldenbaycredi.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T08:41",
+    "subject": "Card purchase alert",
+    "body": "Your card ending 2816 was used for an online purchase of $34.99.\n\nThis is an automated message from Golden Bay Credit Union. Please do not reply to this email. Golden Bay Credit Union will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_124",
+    "thread_id": "th_093",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T08:45",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_125",
+    "thread_id": "th_094",
+    "in_reply_to": null,
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "RideNow",
+        "address": "privacy@ridenow.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T10:12",
+    "subject": "Delete my account",
+    "body": "Hello,\n\nPlease delete my RideNow account and all of my trip history. I no longer use the service.\n\nThanks,\nPriya Moreau\n\n--\nPriya Moreau\nGraphic Designer and parent of one"
+  },
+  {
+    "id": "em_126",
+    "thread_id": "th_094",
+    "in_reply_to": "em_125",
+    "folder": "inbox",
+    "from": {
+      "name": "RideNow",
+      "address": "privacy@ridenow.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T10:40",
+    "subject": "Re: Delete my account",
+    "body": "We've received your request to delete your RideNow account. Your personal data and trip history will be erased within 30 days.\n\nOn Sat, Nov 21 at 10:12am, Priya Moreau <priya.moreau@mail.example.com> wrote:\n> Hello,\n>\n> Please delete my RideNow account and all of my trip history. I no longer use the service.\n>\n> Thanks,\n> Priya Moreau\n>\n> --\n> Priya Moreau\n> Graphic Designer and parent of one"
+  },
+  {
+    "id": "em_127",
+    "thread_id": "th_095",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pablo Ferreira",
+      "address": "pablo.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T15:36",
+    "subject": "Holiday party",
+    "body": "Hi Priya,\n\nHoliday party is Dec 12 - families welcome.\n\nPablo\n\n--\nPablo Ferreira\nManager"
+  },
+  {
+    "id": "em_128",
+    "thread_id": "th_096",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pablo Ferreira",
+      "address": "pablo.ferreira@juniperdesigns.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T18:18",
+    "subject": "Thanks for covering",
+    "body": "Hi Priya,\n\nThanks for covering the front desk last week.\n\nPablo\n\n--\nPablo Ferreira\nManager"
+  },
+  {
+    "id": "em_129",
+    "thread_id": "th_096",
+    "in_reply_to": "em_128",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Pablo Ferreira",
+        "address": "pablo.ferreira@juniperdesigns.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T21:20",
+    "subject": "Re: Thanks for covering",
+    "body": "Anytime!\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Sat, Nov 21 at 6:18pm, Pablo Ferreira <pablo.ferreira@juniperdesigns.example.com> wrote:\n> Hi Priya,\n>\n> Thanks for covering the front desk last week.\n>\n> Pablo\n>\n> --\n> Pablo Ferreira\n> Manager"
+  },
+  {
+    "id": "em_130",
+    "thread_id": "th_097",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Victor Reyes",
+      "address": "victor.reyes@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      },
+      {
+        "name": "Maya Kim",
+        "address": "maya.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T21:45",
+    "subject": "Agenda for the PTA committee is attached",
+    "body": "Agenda for the PTA committee is attached.\n\n--\nVictor Reyes\nPTA parent"
+  },
+  {
+    "id": "em_131",
+    "thread_id": "th_095",
+    "in_reply_to": "em_127",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Pablo Ferreira",
+        "address": "pablo.ferreira@juniperdesigns.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T22:29",
+    "subject": "Re: Holiday party",
+    "body": "We'll be there!\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Sat, Nov 21 at 3:36pm, Pablo Ferreira <pablo.ferreira@juniperdesigns.example.com> wrote:\n> Hi Priya,\n>\n> Holiday party is Dec 12 - families welcome.\n>\n> Pablo\n>\n> --\n> Pablo Ferreira\n> Manager"
+  },
+  {
+    "id": "em_132",
+    "thread_id": "th_097",
+    "in_reply_to": "em_130",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Victor Reyes",
+        "address": "victor.reyes@mail.example.com"
+      },
+      {
+        "name": "Maya Kim",
+        "address": "maya.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T00:27",
+    "subject": "Re: Agenda for the PTA committee is attached",
+    "body": "Nice work!\n\nPriya\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Sat, Nov 21 at 9:45pm, Victor Reyes <victor.reyes@mail.example.com> wrote:\n> Agenda for the PTA committee is attached.\n>\n> --\n> Victor Reyes\n> PTA parent"
+  },
+  {
+    "id": "em_133",
+    "thread_id": "th_098",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T08:40",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_134",
+    "thread_id": "th_099",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Starlight Cinema",
+      "address": "tickets@starlight.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T19:56",
+    "subject": "Your tickets",
+    "body": "2 tickets confirmed for Sat 8pm.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_135",
+    "thread_id": "th_100",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chris Dubois",
+      "address": "chris.dubois@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T21:27",
+    "subject": "that article",
+    "body": "read that article you sent, wild stuff\n\nSent from my phone"
+  },
+  {
+    "id": "em_136",
+    "thread_id": "th_100",
+    "in_reply_to": "em_135",
+    "folder": "sent",
+    "from": {
+      "name": "Priya Moreau",
+      "address": "priya.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Chris Dubois",
+        "address": "chris.dubois@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T07:06",
+    "subject": "Re: that article",
+    "body": "Right? Surprised me too.\n\n--\nPriya Moreau\nGraphic Designer and parent of one\n\nOn Sun, Nov 22 at 9:27pm, Chris Dubois <chris.dubois@mail.example.com> wrote:\n> read that article you sent, wild stuff\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_137",
+    "thread_id": "th_101",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T09:42",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_138",
+    "thread_id": "th_102",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Andre Moreau",
+      "address": "andre.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T14:44",
+    "subject": "Quick question",
+    "body": "Do you still have my blue scarf?"
+  },
+  {
+    "id": "em_139",
+    "thread_id": "th_103",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Bluebird Air",
+      "address": "bookings@bbair.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T08:30",
+    "subject": "Check-in is open: BB 4991",
+    "body": "Check-in is now open for flight BB 4991, Wed Nov 25, PHX 8:30am. Confirmation FC8MRK.\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_140",
+    "thread_id": "th_104",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T09:41",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_141",
+    "thread_id": "th_105",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Golden Bay Credit Union",
+      "address": "alerts@goldenbaycredi.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T09:44",
+    "subject": "Security alert: new sign-in",
+    "body": "We noticed a new sign-in to online banking. If this was you, no action is needed.\n\nThis is an automated message from Golden Bay Credit Union. Please do not reply to this email. Golden Bay Credit Union will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_142",
+    "thread_id": "th_106",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-25T07:49",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_143",
+    "thread_id": "th_107",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-26T08:50",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_144",
+    "thread_id": "th_108",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-27T06:05",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_145",
+    "thread_id": "th_109",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-27T07:03",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_146",
+    "thread_id": "th_110",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-27T09:06",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_147",
+    "thread_id": "th_111",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Golden Bay Credit Union",
+      "address": "alerts@goldenbaycredi.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-27T13:06",
+    "subject": "Direct deposit received",
+    "body": "A direct deposit was posted to your checking account.\n\nThis is an automated message from Golden Bay Credit Union. Please do not reply to this email. Golden Bay Credit Union will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_148",
+    "thread_id": "th_112",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-29T07:51",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_149",
+    "thread_id": "th_113",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-30T07:27",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_150",
+    "thread_id": "th_114",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Priya Moreau",
+        "address": "priya.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-30T09:16",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  }
+]

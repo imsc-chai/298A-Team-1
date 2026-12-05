@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Anika Adeyemi",
+    "relation": "manager",
+    "email": "anika.adeyemi@orbitlogistics.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Lucas Adeyemi",
+    "relation": "director (other team)",
+    "email": "lucas.adeyemi@orbitlogistics.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Nick Brooks",
+    "relation": "running partner",
+    "email": "nick.brooks@mail.example.com",
+    "phone": "+1-555-0167"
+  },
+  {
+    "id": "c04",
+    "name": "Nicola Ahmed",
+    "relation": "acquaintance",
+    "email": "nicola.ahmed@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Omar Banerjee",
+    "relation": "teammate",
+    "email": "omar.banerjee@orbitlogistics.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Tara Rossi",
+    "relation": "teammate",
+    "email": "tara.rossi@orbitlogistics.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Drew Banerjee",
+    "relation": "landlord",
+    "email": "drew.banerjee@rentals.example.com",
+    "phone": "+1-555-0162"
+  },
+  {
+    "id": "c08",
+    "name": "Drew Ortiz",
+    "relation": "scrum lead",
+    "email": "drew.ortiz@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Diego Sato",
+    "relation": "mother",
+    "email": "diego.sato@mail.example.com",
+    "phone": "+1-555-0192"
+  },
+  {
+    "id": "c10",
+    "name": "Iris Sato",
+    "relation": "sister",
+    "email": "iris.sato@mail.example.com",
+    "phone": "+1-555-0132"
+  },
+  {
+    "id": "c11",
+    "name": "Ravi Schmidt",
+    "relation": "friend",
+    "email": "ravi.schmidt@mail.example.com",
+    "phone": "+1-555-0134"
+  },
+  {
+    "id": "c12",
+    "name": "AutoCare Center (front desk)",
+    "relation": "auto shop",
+    "email": "appointments@autocarecenter.example.com",
+    "phone": "+1-555-0154"
+  },
+  {
+    "id": "c13",
+    "name": "Riverside Family Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@riversidefamil.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Lakeside Savings",
+    "relation": "bank",
+    "email": "alerts@lakesidesaving.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Owen Walsh",
+    "relation": "community lead at Arcadia Group",
+    "email": "owen.walsh@arcadiagroup.example.com"
+  }
+]

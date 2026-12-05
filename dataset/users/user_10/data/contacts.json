@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Prof. Pablo Dubois",
+    "relation": "thesis advisor",
+    "email": "pablo.dubois@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c02",
+    "name": "Prof. Selin Dubois",
+    "relation": "professor (seminar organiser)",
+    "email": "selin.dubois@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c03",
+    "name": "Pat Fischer",
+    "relation": "climbing partner",
+    "email": "pat.fischer@mail.example.com",
+    "phone": "+1-555-0136"
+  },
+  {
+    "id": "c04",
+    "name": "Patricia Tanaka",
+    "relation": "CS 541 Machine Learning project teammate",
+    "email": "patricia.tanaka@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c05",
+    "name": "Hannah Reyes",
+    "relation": "CS 541 Machine Learning project teammate",
+    "email": "hannah.reyes@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c06",
+    "name": "Nina Kim",
+    "relation": "CS 541 Machine Learning project teammate",
+    "email": "nina.kim@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c07",
+    "name": "Riley Nair",
+    "relation": "landlord",
+    "email": "riley.nair@rentals.example.com",
+    "phone": "+1-555-0173"
+  },
+  {
+    "id": "c08",
+    "name": "Riley Haddad",
+    "relation": "head TA",
+    "email": "riley.haddad@lakeshoreunive.example.edu"
+  },
+  {
+    "id": "c09",
+    "name": "Diego Kowalski",
+    "relation": "grandmother",
+    "email": "diego.kowalski@mail.example.com",
+    "phone": "+1-555-0176"
+  },
+  {
+    "id": "c10",
+    "name": "Jonah Kowalski",
+    "relation": "brother",
+    "email": "jonah.kowalski@mail.example.com",
+    "phone": "+1-555-0120"
+  },
+  {
+    "id": "c11",
+    "name": "Fatima Blake",
+    "relation": "friend",
+    "email": "fatima.blake@mail.example.com",
+    "phone": "+1-555-0139"
+  },
+  {
+    "id": "c12",
+    "name": "ClearView Optometry (front desk)",
+    "relation": "optometrist's office",
+    "email": "appointments@clearviewoptom.example.com",
+    "phone": "+1-555-0186"
+  },
+  {
+    "id": "c13",
+    "name": "Palo Verde Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@paloverdeclini.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Golden Bay Credit Union",
+    "relation": "bank",
+    "email": "alerts@goldenbaycredi.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Amara Ivanova",
+    "relation": "recruiter at Arcadia Group",
+    "email": "amara.ivanova@arcadiagroup.example.com"
+  }
+]

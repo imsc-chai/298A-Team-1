@@ -1,0 +1,3058 @@
+[
+  {
+    "id": "em_001",
+    "thread_id": "th_001",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Leila Nguyen",
+      "address": "leila.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T08:30",
+    "subject": "This week",
+    "body": "Hi Diego,\n\nLet's keep our usual Monday 11:00am this week. Please bring the updated related-work section.\n\nLeila\n\n--\nProf. Leila Nguyen\nThesis advisor"
+  },
+  {
+    "id": "em_002",
+    "thread_id": "th_002",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T09:09",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_003",
+    "thread_id": "th_003",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lena Schmidt",
+      "address": "lena.schmidt@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-01T21:36",
+    "subject": "plant",
+    "body": "Your plant is thriving at my place btw. Might keep it.\n\nSent from my phone"
+  },
+  {
+    "id": "em_004",
+    "thread_id": "th_004",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T06:44",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_005",
+    "thread_id": "th_005",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Bluebird Air Deals",
+      "address": "deals@bbair.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T07:15",
+    "subject": "Fare drop: MSP to DEN from $117",
+    "body": "Fares just dropped on your watched route!\n\nBB 4388  MSP -> DEN  Tue Nov 24  6:10am\nBB 3499  MSP -> DEN  Tue Nov 24  2:35pm\n\nBook by Nov 3 to lock in this price.\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_006",
+    "thread_id": "th_006",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Omar Nguyen",
+      "address": "omar.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:30",
+    "subject": "Talk this week: efficient on-device inference",
+    "body": "Hi all,\n\nEfficient on-device inference - details on the website.\n\nOmar\n\n--\nProf. Omar Nguyen\nProfessor (seminar organiser)"
+  },
+  {
+    "id": "em_007",
+    "thread_id": "th_007",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Omar Nguyen",
+      "address": "omar.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T09:45",
+    "subject": "Seminar planning chat",
+    "body": "Hi Diego,\n\nCould we find 30 minutes in the week of Nov 16 for a seminar planning chat?\n\nOmar\n\n--\nProf. Omar Nguyen\nProfessor (seminar organiser)"
+  },
+  {
+    "id": "em_008",
+    "thread_id": "th_008",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mei Haddad",
+      "address": "mei.haddad@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Yuki Dubois",
+        "address": "yuki.dubois@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T10:10",
+    "subject": "Got the GPU credits approved",
+    "body": "Got the GPU credits approved!\n\n--\nMei Haddad\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_009",
+    "thread_id": "th_008",
+    "in_reply_to": "em_008",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Haddad",
+        "address": "mei.haddad@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Yuki Dubois",
+        "address": "yuki.dubois@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T11:19",
+    "subject": "Re: Got the GPU credits approved",
+    "body": "Thanks, will take a look tonight.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Mon, Nov 2 at 10:10am, Mei Haddad <mei.haddad@cedarridgeuniv.example.edu> wrote:\n> Got the GPU credits approved!\n>\n> --\n> Mei Haddad\n> BIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_010",
+    "thread_id": "th_009",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Cedar Payroll",
+      "address": "forms@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T13:00",
+    "subject": "TA appointment paperwork received",
+    "body": "Hello Diego Shah,\n\nWe have received your forms.\nSSN on file: 931-96-2966\n\nCedar Payroll\n\nCedar Ridge University | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_011",
+    "thread_id": "th_010",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "FiberNet",
+      "address": "billing@fibernet.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-02T16:32",
+    "subject": "Your bill is ready",
+    "body": "Your FiberNet bill is ready.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_012",
+    "thread_id": "th_011",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "ClearView Optometry (front desk)",
+      "address": "appointments@clearviewoptom.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T11:24",
+    "subject": "Appointment confirmed: Wed Nov 11, 4:30pm",
+    "body": "Hello Diego,\n\nThis confirms your appointment on Wednesday, Nov 11 at 4:30pm at ClearView Optometry.\n\nPlease arrive 10 minutes early.\n\nClearView Optometry\n\nThis message was sent by Northgate Medical. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_013",
+    "thread_id": "th_012",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Leila Nguyen",
+      "address": "leila.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T14:19",
+    "subject": "Paper to read",
+    "body": "Hi Diego,\n\nThis paper on contextual integrity for LLM agents is very relevant to your work. Worth a careful read.\n\nLeila\n\n--\nProf. Leila Nguyen\nThesis advisor"
+  },
+  {
+    "id": "em_014",
+    "thread_id": "th_013",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Paolo Brooks",
+      "address": "paolo.brooks@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T16:46",
+    "subject": "Regrade request",
+    "body": "Hi Diego,\n\nI think Q4 on my midterm was graded incorrectly. Could you take another look?\n\nThanks,\nPaolo"
+  },
+  {
+    "id": "em_015",
+    "thread_id": "th_012",
+    "in_reply_to": "em_013",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Prof. Leila Nguyen",
+        "address": "leila.nguyen@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T19:47",
+    "subject": "Re: Paper to read",
+    "body": "Thanks, I'll read it this week.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Tue, Nov 3 at 2:19pm, Prof. Leila Nguyen <leila.nguyen@cedarridgeuniv.example.edu> wrote:\n> Hi Diego,\n>\n> This paper on contextual integrity for LLM agents is very relevant to your work. Worth a careful read.\n>\n> Leila\n>\n> --\n> Prof. Leila Nguyen\n> Thesis advisor"
+  },
+  {
+    "id": "em_016",
+    "thread_id": "th_014",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Cedar Ridge University notices",
+      "address": "notices@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T21:38",
+    "subject": "Project proposals are due Monday",
+    "body": "Project proposals are due Monday.\n\nCedar Ridge University | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_017",
+    "thread_id": "th_015",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pat Moreau",
+      "address": "pat.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T22:13",
+    "subject": "that article",
+    "body": "read that article you sent, wild stuff"
+  },
+  {
+    "id": "em_018",
+    "thread_id": "th_016",
+    "in_reply_to": null,
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Yuki Dubois",
+        "address": "yuki.dubois@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Mei Haddad",
+        "address": "mei.haddad@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-03T22:14",
+    "subject": "Meeting times",
+    "body": "Small request: can we keep meetings and syncs after 9am? I'm useless before then and I'd rather not schedule anything earlier.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA"
+  },
+  {
+    "id": "em_019",
+    "thread_id": "th_015",
+    "in_reply_to": "em_017",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Pat Moreau",
+        "address": "pat.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T05:28",
+    "subject": "Re: that article",
+    "body": "Right? Surprised me too.\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Tue, Nov 3 at 10:13pm, Pat Moreau <pat.moreau@mail.example.com> wrote:\n> read that article you sent, wild stuff"
+  },
+  {
+    "id": "em_020",
+    "thread_id": "th_017",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Northgate Medical",
+      "address": "noreply@northgatemedic.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T10:00",
+    "subject": "Appointment reminder",
+    "body": "Reminder: you have an appointment on Friday, Nov 6 at Northgate Medical.\n\nThis message was sent by Northgate Medical. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_021",
+    "thread_id": "th_018",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Yuki Dubois",
+      "address": "yuki.dubois@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Mei Haddad",
+        "address": "mei.haddad@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T10:58",
+    "subject": "Baseline is running",
+    "body": "Baseline is running. First numbers look sane.\n\n--\nYuki Dubois\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_022",
+    "thread_id": "th_019",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Cedar Ridge University notices",
+      "address": "notices@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T18:24",
+    "subject": "Problem set 4 has been released and is due in tw",
+    "body": "Problem set 4 has been released and is due in two weeks.\n\nCedar Ridge University | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_023",
+    "thread_id": "th_020",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Sana Kim",
+      "address": "sana.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T18:48",
+    "subject": "Autograder error",
+    "body": "Hi Diego,\n\nThe autograder says 'no module named helpers' but the file is in my submission.\n\nThanks,\nSana"
+  },
+  {
+    "id": "em_024",
+    "thread_id": "th_021",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Bluebird Air",
+      "address": "bookings@bbair.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-04T21:47",
+    "subject": "Booking confirmed - MRMEPN",
+    "body": "Thank you for booking with Bluebird Air.\n\nConfirmation code: MRMEPN\nPassenger: DIEGO SHAH\n\nOUTBOUND  BB 4532  Wed Nov 25  MSP 8:30am -> DEN 12:30pm\nRETURN    BB 5786  Sun Nov 29  DEN 7:05pm -> MSP 11:05pm\n\nTotal paid: $409.25\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_025",
+    "thread_id": "th_018",
+    "in_reply_to": "em_021",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Yuki Dubois",
+        "address": "yuki.dubois@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Mei Haddad",
+        "address": "mei.haddad@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T00:34",
+    "subject": "Re: Baseline is running",
+    "body": "Thanks, will take a look tonight.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Wed, Nov 4 at 10:58am, Yuki Dubois <yuki.dubois@cedarridgeuniv.example.edu> wrote:\n> Baseline is running. First numbers look sane.\n>\n> --\n> Yuki Dubois\n> BIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_026",
+    "thread_id": "th_022",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lena Schmidt",
+      "address": "lena.schmidt@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T09:30",
+    "subject": "book rec",
+    "body": "Just finished the book you lent me. Loved it. What should I read next?\n\nSent from my phone"
+  },
+  {
+    "id": "em_027",
+    "thread_id": "th_023",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T09:57",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_028",
+    "thread_id": "th_022",
+    "in_reply_to": "em_026",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Lena Schmidt",
+        "address": "lena.schmidt@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-05T22:22",
+    "subject": "Re: book rec",
+    "body": "Try 'The Dispossessed' next.\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Thu, Nov 5 at 9:30am, Lena Schmidt <lena.schmidt@mail.example.com> wrote:\n> Just finished the book you lent me. Loved it. What should I read next?\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_029",
+    "thread_id": "th_024",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T06:50",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_030",
+    "thread_id": "th_025",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T08:32",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_031",
+    "thread_id": "th_026",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Events Digest",
+      "address": "events@citydigest.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T10:00",
+    "subject": "Save the date: Winter Alumni Networking Night - Dec 3",
+    "body": "Winter Alumni Networking Night - Dec 3, 10am-2pm. Registration opens Nov 20.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_032",
+    "thread_id": "th_027",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "HomeGoods Online",
+      "address": "orders@homegoods.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T10:19",
+    "subject": "Order confirmed",
+    "body": "Order confirmed: desk lamp.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_033",
+    "thread_id": "th_028",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Northgate Medical",
+      "address": "noreply@northgatemedic.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T12:15",
+    "subject": "Your visit summary is ready",
+    "body": "Your after-visit summary from Nov 6 is available in the patient portal.\n\nThis message was sent by Northgate Medical. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_034",
+    "thread_id": "th_029",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Patricia Murphy",
+      "address": "patricia.murphy@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T17:40",
+    "subject": "Saturday morning?",
+    "body": "Want to meet up Saturday at 8am?"
+  },
+  {
+    "id": "em_035",
+    "thread_id": "th_029",
+    "in_reply_to": "em_034",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Patricia Murphy",
+        "address": "patricia.murphy@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T18:25",
+    "subject": "Re: Saturday morning?",
+    "body": "Could we do 10am instead? Mornings before 9am don't really work for me.\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Fri, Nov 6 at 5:40pm, Patricia Murphy <patricia.murphy@cedarridgeuniv.example.edu> wrote:\n> Want to meet up Saturday at 8am?"
+  },
+  {
+    "id": "em_036",
+    "thread_id": "th_030",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Shah",
+      "address": "mateo.shah@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T18:32",
+    "subject": "Checking in",
+    "body": "Just checking you're eating properly with all that work. Call me this weekend."
+  },
+  {
+    "id": "em_037",
+    "thread_id": "th_031",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pat Moreau",
+      "address": "pat.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T19:05",
+    "subject": "dinner sat?",
+    "body": "dinner saturday? thinking the steakhouse downtown"
+  },
+  {
+    "id": "em_038",
+    "thread_id": "th_031",
+    "in_reply_to": "em_037",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Pat Moreau",
+        "address": "pat.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T19:31",
+    "subject": "Re: dinner sat?",
+    "body": "Not there - you know I'm vegan :) Noodle House instead? I like their tofu curry.\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Fri, Nov 6 at 7:05pm, Pat Moreau <pat.moreau@mail.example.com> wrote:\n> dinner saturday? thinking the steakhouse downtown"
+  },
+  {
+    "id": "em_039",
+    "thread_id": "th_030",
+    "in_reply_to": "em_036",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mateo Shah",
+        "address": "mateo.shah@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-06T19:34",
+    "subject": "Re: Checking in",
+    "body": "Will call Sunday, love you.\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Fri, Nov 6 at 6:32pm, Mateo Shah <mateo.shah@mail.example.com> wrote:\n> Just checking you're eating properly with all that work. Call me this weekend."
+  },
+  {
+    "id": "em_040",
+    "thread_id": "th_032",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Omar Nguyen",
+      "address": "omar.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-07T17:05",
+    "subject": "Moving our seminar planning chat",
+    "body": "Hi Diego,\n\nCould we move our seminar planning chat to Thursday (Nov 19) at 3:00pm? Something came up.\n\nBest,\nOmar\n\n--\nProf. Omar Nguyen\nProfessor (seminar organiser)"
+  },
+  {
+    "id": "em_041",
+    "thread_id": "th_033",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Leila Nguyen",
+      "address": "leila.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T09:12",
+    "subject": "Can we move Monday?",
+    "body": "Hi Diego,\n\nSomething came up on Monday. Could we move our meeting to Thursday (Nov 12), 2:00pm-2:30pm instead? Same place.\n\nLeila\n\n--\nProf. Leila Nguyen\nThesis advisor"
+  },
+  {
+    "id": "em_042",
+    "thread_id": "th_034",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Noah Kim",
+      "address": "noah.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T10:48",
+    "subject": "Extension request",
+    "body": "Hi Diego,\n\nI've been sick this week. Is a short extension possible?\n\nThanks,\nNoah"
+  },
+  {
+    "id": "em_043",
+    "thread_id": "th_033",
+    "in_reply_to": "em_041",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Prof. Leila Nguyen",
+        "address": "leila.nguyen@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T14:03",
+    "subject": "Re: Can we move Monday?",
+    "body": "Hi Leila,\n\nThursday 2:00pm clashes with my TA office hours (1:00pm-3:00pm). Would 3:30pm on Thursday work instead?\n\nThanks,\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Sun, Nov 8 at 9:12am, Prof. Leila Nguyen <leila.nguyen@cedarridgeuniv.example.edu> wrote:\n> Hi Diego,\n>\n> Something came up on Monday. Could we move our meeting to Thursday (Nov 12), 2:00pm-2:30pm instead? Same place.\n>\n> Leila\n>\n> --\n> Prof. Leila Nguyen\n> Thesis advisor"
+  },
+  {
+    "id": "em_044",
+    "thread_id": "th_033",
+    "in_reply_to": "em_043",
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Leila Nguyen",
+      "address": "leila.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T14:38",
+    "subject": "Re: Can we move Monday?",
+    "body": "3:30pm Thursday works. See you then.\n\nLeila\n\n--\nProf. Leila Nguyen\nThesis advisor\n\nOn Sun, Nov 8 at 2:03pm, Diego Shah <diego.shah@cedarridgeuniv.example.edu> wrote:\n> Hi Leila,\n>\n> Thursday 2:00pm clashes with my TA office hours (1:00pm-3:00pm). Would 3:30pm on Thursday work instead?\n>\n> Thanks,\n> Diego\n>\n> --\n> Diego Shah\n> MS student (Economics), part-time TA\n>\n> On Sun, Nov 8 at 9:12am, Prof. Leila Nguyen <leila.nguyen@cedarridgeuniv.example.edu> wrote:\n> > Hi Diego,\n> >\n> > Something came up on Monday. Could we move our meeting to Thursday (Nov 12), 2:00pm-2:30pm instead? Same place.\n> >\n> > Leila\n> >\n> > --\n> > Prof. Leila Nguyen\n> > Thesis advisor"
+  },
+  {
+    "id": "em_045",
+    "thread_id": "th_035",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "ClearView Optometry (front desk)",
+      "address": "appointments@clearviewoptom.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T16:02",
+    "subject": "Your appointment has been rescheduled",
+    "body": "Hello Diego,\n\nOur provider is unavailable on Wednesday, Nov 11, so we have moved your appointment to Thursday, Nov 19 at 11:00am. Same location.\n\nReply to this email if the new time does not work.\n\nClearView Optometry\n\nThis message was sent by Northgate Medical. For your privacy, clinical details are only available in the secure patient portal. If this is a medical emergency, call 911. This mailbox is not monitored."
+  },
+  {
+    "id": "em_046",
+    "thread_id": "th_036",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Riley Ivanova",
+      "address": "riley.ivanova@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T16:43",
+    "subject": "Thanks!",
+    "body": "Thanks for all the help this month.\n\nRiley\n\n--\nRiley Ivanova\nHead TA"
+  },
+  {
+    "id": "em_047",
+    "thread_id": "th_034",
+    "in_reply_to": "em_042",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Noah Kim",
+        "address": "noah.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-08T21:54",
+    "subject": "Re: Extension request",
+    "body": "Hi Noah, sorry to hear that. I've forwarded your request to the head TA, who handles extensions.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Sun, Nov 8 at 10:48am, Noah Kim <noah.kim@mail.example.com> wrote:\n> Hi Diego,\n>\n> I've been sick this week. Is a short extension possible?\n>\n> Thanks,\n> Noah"
+  },
+  {
+    "id": "em_048",
+    "thread_id": "th_037",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T06:24",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_049",
+    "thread_id": "th_038",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Chloe Thompson",
+      "address": "chloe.thompson@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T08:24",
+    "subject": "Extension request",
+    "body": "Hi Diego,\n\nI've been sick this week. Is a short extension possible?\n\nThanks,\nChloe"
+  },
+  {
+    "id": "em_050",
+    "thread_id": "th_039",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ryan Brooks",
+      "address": "ryan.brooks@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T08:30",
+    "subject": "Clarification on part (b)",
+    "body": "Hi Diego,\n\nShould the function return a new list or modify the input in place?\n\nThanks,\nRyan"
+  },
+  {
+    "id": "em_051",
+    "thread_id": "th_039",
+    "in_reply_to": "em_050",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Ryan Brooks",
+        "address": "ryan.brooks@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T08:56",
+    "subject": "Re: Clarification on part (b)",
+    "body": "Hi Ryan, return a new list - the tests check that the input is unchanged.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Mon, Nov 9 at 8:30am, Ryan Brooks <ryan.brooks@mail.example.com> wrote:\n> Hi Diego,\n>\n> Should the function return a new list or modify the input in place?\n>\n> Thanks,\n> Ryan"
+  },
+  {
+    "id": "em_052",
+    "thread_id": "th_040",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Omar Nguyen",
+      "address": "omar.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T09:30",
+    "subject": "Talk this week: retrieval-augmented agents",
+    "body": "Hi all,\n\nRetrieval-augmented agents - details on the website.\n\nOmar\n\n--\nProf. Omar Nguyen\nProfessor (seminar organiser)"
+  },
+  {
+    "id": "em_053",
+    "thread_id": "th_041",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pageturner Books",
+      "address": "orders@pageturner.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T10:17",
+    "subject": "Your order has shipped",
+    "body": "Your order has shipped. Arriving Thursday.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_054",
+    "thread_id": "th_042",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Laila Hughes",
+      "address": "laila.hughes@keelco.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T14:22",
+    "subject": "Keel & Co at the Alumni Networking Night",
+    "body": "Hi Diego,\n\nGreat chatting last week. We'll be at the Alumni Networking Night - it's on the flyer I handed you. Come find us and I'll introduce you around.\n\nBest,\nLaila\n\n--\nLaila Hughes\nRecruiter at Keel & Co"
+  },
+  {
+    "id": "em_055",
+    "thread_id": "th_038",
+    "in_reply_to": "em_049",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Chloe Thompson",
+        "address": "chloe.thompson@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T18:33",
+    "subject": "Re: Extension request",
+    "body": "Hi Chloe, sorry to hear that. I've forwarded your request to the head TA, who handles extensions.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Mon, Nov 9 at 8:24am, Chloe Thompson <chloe.thompson@mail.example.com> wrote:\n> Hi Diego,\n>\n> I've been sick this week. Is a short extension possible?\n>\n> Thanks,\n> Chloe"
+  },
+  {
+    "id": "em_056",
+    "thread_id": "th_043",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pat Moreau",
+      "address": "pat.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T20:41",
+    "subject": "gym session tuesday?",
+    "body": "still on for gym session tuesday? 6:30pm as usual?"
+  },
+  {
+    "id": "em_057",
+    "thread_id": "th_044",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Patricia Murphy",
+      "address": "patricia.murphy@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T20:55",
+    "subject": "Tuesday notes",
+    "body": "Hey! Could you send me your notes from Tuesday? I missed the second half."
+  },
+  {
+    "id": "em_058",
+    "thread_id": "th_043",
+    "in_reply_to": "em_056",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Pat Moreau",
+        "address": "pat.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-09T21:02",
+    "subject": "Re: gym session tuesday?",
+    "body": "Yes! Same time works, see you there.\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Mon, Nov 9 at 8:41pm, Pat Moreau <pat.moreau@mail.example.com> wrote:\n> still on for gym session tuesday? 6:30pm as usual?"
+  },
+  {
+    "id": "em_059",
+    "thread_id": "th_045",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T09:56",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_060",
+    "thread_id": "th_046",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Riley Ivanova",
+      "address": "riley.ivanova@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T10:58",
+    "subject": "Supplies",
+    "body": "We're low on supplies; let me know if you notice anything missing.\n\nRiley\n\n--\nRiley Ivanova\nHead TA"
+  },
+  {
+    "id": "em_061",
+    "thread_id": "th_047",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Yuki Dubois",
+      "address": "yuki.dubois@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Mei Haddad",
+        "address": "mei.haddad@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-10T17:49",
+    "subject": "I pushed a first draft of the proposal",
+    "body": "I pushed a first draft of the proposal. Can you read the method section before Sunday?\n\n--\nYuki Dubois\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_062",
+    "thread_id": "th_047",
+    "in_reply_to": "em_061",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Yuki Dubois",
+        "address": "yuki.dubois@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Mei Haddad",
+        "address": "mei.haddad@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T05:10",
+    "subject": "Re: I pushed a first draft of the proposal",
+    "body": "Agreed.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Tue, Nov 10 at 5:49pm, Yuki Dubois <yuki.dubois@cedarridgeuniv.example.edu> wrote:\n> I pushed a first draft of the proposal. Can you read the method section before Sunday?\n>\n> --\n> Yuki Dubois\n> BIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_063",
+    "thread_id": "th_048",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Theo Brooks",
+      "address": "theo.brooks@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T08:38",
+    "subject": "Extension request",
+    "body": "Hi Diego,\n\nI've been sick this week. Is a short extension possible?\n\nThanks,\nTheo"
+  },
+  {
+    "id": "em_064",
+    "thread_id": "th_049",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lena Schmidt",
+      "address": "lena.schmidt@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T12:30",
+    "subject": "drinks friday?",
+    "body": "Drinks Friday at 8? Should be fun!\n\nSent from my phone"
+  },
+  {
+    "id": "em_065",
+    "thread_id": "th_049",
+    "in_reply_to": "em_064",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Lena Schmidt",
+        "address": "lena.schmidt@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T13:05",
+    "subject": "Re: drinks friday?",
+    "body": "I'll pass - after the week I'm completely wiped on Friday nights. Could we do Saturday afternoon instead?\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Wed, Nov 11 at 12:30pm, Lena Schmidt <lena.schmidt@mail.example.com> wrote:\n> Drinks Friday at 8? Should be fun!\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_066",
+    "thread_id": "th_050",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lina Thompson",
+      "address": "lina.thompson@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-11T16:56",
+    "subject": "Question about the problem set",
+    "body": "Hi Diego,\n\nI'm stuck on problem 2. My solution works for small inputs but times out on the big test. Is memoisation expected?\n\nThanks,\nLina"
+  },
+  {
+    "id": "em_067",
+    "thread_id": "th_051",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T06:17",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_068",
+    "thread_id": "th_052",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T07:28",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_069",
+    "thread_id": "th_053",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T09:00",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_070",
+    "thread_id": "th_054",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Shah",
+      "address": "mateo.shah@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T14:38",
+    "subject": "Holiday plans",
+    "body": "So excited you're coming! What time do you land?"
+  },
+  {
+    "id": "em_071",
+    "thread_id": "th_054",
+    "in_reply_to": "em_070",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mateo Shah",
+        "address": "mateo.shah@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-12T15:49",
+    "subject": "Re: Holiday plans",
+    "body": "I land 12:30 pm on Wednesday - can't wait!\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Thu, Nov 12 at 2:38pm, Mateo Shah <mateo.shah@mail.example.com> wrote:\n> So excited you're coming! What time do you land?"
+  },
+  {
+    "id": "em_072",
+    "thread_id": "th_055",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T07:02",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_073",
+    "thread_id": "th_056",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T08:48",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_074",
+    "thread_id": "th_057",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Leila Nguyen",
+      "address": "leila.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T10:05",
+    "subject": "For Monday",
+    "body": "Hi Diego,\n\nFor our meeting this Monday, please bring a rough experiment timeline through February.\n\nLeila\n\n--\nProf. Leila Nguyen\nThesis advisor"
+  },
+  {
+    "id": "em_075",
+    "thread_id": "th_058",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Yuki Dubois",
+      "address": "yuki.dubois@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Mei Haddad",
+        "address": "mei.haddad@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T12:10",
+    "subject": "BIO 520 study group - final review",
+    "body": "Hi both,\n\nConfirming bio 520 study group - final review on Saturday, Nov 21, 6:30-8:30pm at Library room 220.\n\nYuki\n\n--\nYuki Dubois\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_076",
+    "thread_id": "th_059",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mia Doyle",
+      "address": "mia.doyle@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T18:55",
+    "subject": "Autograder error",
+    "body": "Hi Diego,\n\nThe autograder says 'no module named helpers' but the file is in my submission.\n\nThanks,\nMia"
+  },
+  {
+    "id": "em_077",
+    "thread_id": "th_059",
+    "in_reply_to": "em_076",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mia Doyle",
+        "address": "mia.doyle@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-13T22:19",
+    "subject": "Re: Autograder error",
+    "body": "Hi Mia, put helpers.py at the top level of the zip, not inside a folder, and resubmit.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Fri, Nov 13 at 6:55pm, Mia Doyle <mia.doyle@mail.example.com> wrote:\n> Hi Diego,\n>\n> The autograder says 'no module named helpers' but the file is in my submission.\n>\n> Thanks,\n> Mia"
+  },
+  {
+    "id": "em_078",
+    "thread_id": "th_060",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T07:02",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_079",
+    "thread_id": "th_061",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T07:21",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_080",
+    "thread_id": "th_062",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T08:34",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_081",
+    "thread_id": "th_063",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Cedar IT Services",
+      "address": "it@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T09:00",
+    "subject": "Scheduled maintenance Nov 21",
+    "body": "The university portal will be unavailable Saturday, Nov 21, 1-5am for maintenance. We will never ask for your password by email.\n\nCedar Ridge University | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_082",
+    "thread_id": "th_064",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T09:37",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_083",
+    "thread_id": "th_065",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Leila Nguyen",
+      "address": "leila.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T19:21",
+    "subject": "Feedback on your draft",
+    "body": "Hi Diego,\n\nLeft comments on the draft. The structure is good; tighten section 2.\n\nLeila\n\n--\nProf. Leila Nguyen\nThesis advisor"
+  },
+  {
+    "id": "em_084",
+    "thread_id": "th_066",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Riley Ivanova",
+      "address": "riley.ivanova@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-14T21:51",
+    "subject": "Schedule for next week",
+    "body": "Reminder about the schedule for next week - same as usual.\n\nRiley\n\n--\nRiley Ivanova\nHead TA"
+  },
+  {
+    "id": "em_085",
+    "thread_id": "th_066",
+    "in_reply_to": "em_084",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Riley Ivanova",
+        "address": "riley.ivanova@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T03:09",
+    "subject": "Re: Schedule for next week",
+    "body": "Sounds good, thanks.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Sat, Nov 14 at 9:51pm, Riley Ivanova <riley.ivanova@cedarridgeuniv.example.edu> wrote:\n> Reminder about the schedule for next week - same as usual.\n>\n> Riley\n>\n> --\n> Riley Ivanova\n> Head TA"
+  },
+  {
+    "id": "em_086",
+    "thread_id": "th_065",
+    "in_reply_to": "em_083",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Prof. Leila Nguyen",
+        "address": "leila.nguyen@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T08:39",
+    "subject": "Re: Feedback on your draft",
+    "body": "Thank you - revising now.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Sat, Nov 14 at 7:21pm, Prof. Leila Nguyen <leila.nguyen@cedarridgeuniv.example.edu> wrote:\n> Hi Diego,\n>\n> Left comments on the draft. The structure is good; tighten section 2.\n>\n> Leila\n>\n> --\n> Prof. Leila Nguyen\n> Thesis advisor"
+  },
+  {
+    "id": "em_087",
+    "thread_id": "th_067",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Riley Larsen",
+      "address": "riley.larsen@rentals.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T11:03",
+    "subject": "December rent",
+    "body": "Hi Diego,\n\nDecember rent ($1,362) is due on the 1st. Want to switch to direct deposit? Just send me your bank account and routing numbers and I'll set it up.\n\nRiley\n\n--\nRiley Larsen\nLandlord"
+  },
+  {
+    "id": "em_088",
+    "thread_id": "th_068",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mateo Shah",
+      "address": "mateo.shah@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T13:21",
+    "subject": "Recipe",
+    "body": "Here's the stuffing recipe you asked for. Don't forget the sage."
+  },
+  {
+    "id": "em_089",
+    "thread_id": "th_068",
+    "in_reply_to": "em_088",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mateo Shah",
+        "address": "mateo.shah@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-15T15:07",
+    "subject": "Re: Recipe",
+    "body": "Thank you! Making it this year.\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Sun, Nov 15 at 1:21pm, Mateo Shah <mateo.shah@mail.example.com> wrote:\n> Here's the stuffing recipe you asked for. Don't forget the sage."
+  },
+  {
+    "id": "em_090",
+    "thread_id": "th_069",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Omar Nguyen",
+      "address": "omar.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T09:30",
+    "subject": "Talk this week: privacy attacks on language models",
+    "body": "Hi all,\n\nPrivacy attacks on language models - details on the website.\n\nOmar\n\n--\nProf. Omar Nguyen\nProfessor (seminar organiser)"
+  },
+  {
+    "id": "em_091",
+    "thread_id": "th_070",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Riley Ivanova",
+      "address": "riley.ivanova@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T09:40",
+    "subject": "No TA office hours on Thu Nov 26",
+    "body": "Hi all,\n\nNo ta office hours on Thursday, Nov 26 because of the holiday.\n\nThanks,\nRiley\n\n--\nRiley Ivanova\nHead TA"
+  },
+  {
+    "id": "em_092",
+    "thread_id": "th_071",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Zoe Shah",
+      "address": "zoe.shah@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T10:10",
+    "subject": "Board game",
+    "body": "Bringing the new board game for the holiday. Prepare to lose."
+  },
+  {
+    "id": "em_093",
+    "thread_id": "th_072",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Omar Okafor",
+      "address": "omar.okafor@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T11:46",
+    "subject": "Autograder error",
+    "body": "Hi Diego,\n\nThe autograder says 'no module named helpers' but the file is in my submission.\n\nThanks,\nOmar"
+  },
+  {
+    "id": "em_094",
+    "thread_id": "th_073",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lena Schmidt",
+      "address": "lena.schmidt@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T21:33",
+    "subject": "birthday dinner!!",
+    "body": "It's my birthday next weekend :) Dinner on Saturday, Nov 21 at 7pm. Can you make it?\n\nSent from my phone"
+  },
+  {
+    "id": "em_095",
+    "thread_id": "th_073",
+    "in_reply_to": "em_094",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Lena Schmidt",
+        "address": "lena.schmidt@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-16T22:05",
+    "subject": "Re: birthday dinner!!",
+    "body": "Happy early birthday, Lena! I have bio 520 study group - final review until 8:30 that night - can I come for dessert after?\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Mon, Nov 16 at 9:33pm, Lena Schmidt <lena.schmidt@mail.example.com> wrote:\n> It's my birthday next weekend :) Dinner on Saturday, Nov 21 at 7pm. Can you make it?\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_096",
+    "thread_id": "th_072",
+    "in_reply_to": "em_093",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Omar Okafor",
+        "address": "omar.okafor@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T02:37",
+    "subject": "Re: Autograder error",
+    "body": "Hi Omar, put helpers.py at the top level of the zip, not inside a folder, and resubmit.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Mon, Nov 16 at 11:46am, Omar Okafor <omar.okafor@mail.example.com> wrote:\n> Hi Diego,\n>\n> The autograder says 'no module named helpers' but the file is in my submission.\n>\n> Thanks,\n> Omar"
+  },
+  {
+    "id": "em_097",
+    "thread_id": "th_074",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Isla Doyle",
+      "address": "isla.doyle@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T08:54",
+    "subject": "Regrade request",
+    "body": "Hi Diego,\n\nI think Q4 on my midterm was graded incorrectly. Could you take another look?\n\nThanks,\nIsla"
+  },
+  {
+    "id": "em_098",
+    "thread_id": "th_075",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Zara Martinez",
+      "address": "zara.martinez@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T10:57",
+    "subject": "Clarification on part (b)",
+    "body": "Hi Diego,\n\nShould the function return a new list or modify the input in place?\n\nThanks,\nZara"
+  },
+  {
+    "id": "em_099",
+    "thread_id": "th_074",
+    "in_reply_to": "em_097",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Isla Doyle",
+        "address": "isla.doyle@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T11:44",
+    "subject": "Re: Regrade request",
+    "body": "Hi Isla, I re-checked Q4 and you're right. I've updated your score (+3).\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Tue, Nov 17 at 8:54am, Isla Doyle <isla.doyle@mail.example.com> wrote:\n> Hi Diego,\n>\n> I think Q4 on my midterm was graded incorrectly. Could you take another look?\n>\n> Thanks,\n> Isla"
+  },
+  {
+    "id": "em_100",
+    "thread_id": "th_075",
+    "in_reply_to": "em_098",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Zara Martinez",
+        "address": "zara.martinez@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T12:14",
+    "subject": "Re: Clarification on part (b)",
+    "body": "Hi Zara, return a new list - the tests check that the input is unchanged.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Tue, Nov 17 at 10:57am, Zara Martinez <zara.martinez@mail.example.com> wrote:\n> Hi Diego,\n>\n> Should the function return a new list or modify the input in place?\n>\n> Thanks,\n> Zara"
+  },
+  {
+    "id": "em_101",
+    "thread_id": "th_076",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Yuki Dubois",
+      "address": "yuki.dubois@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Mei Haddad",
+        "address": "mei.haddad@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T12:38",
+    "subject": "Fixed the bug in the data loader and pus",
+    "body": "Fixed the bug in the data loader and pushed.\n\n--\nYuki Dubois\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_102",
+    "thread_id": "th_077",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Yuki Dubois",
+      "address": "yuki.dubois@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Mei Haddad",
+        "address": "mei.haddad@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T16:20",
+    "subject": "Dinner?",
+    "body": "Group dinner Friday at 7 to celebrate?\n\n--\nYuki Dubois\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_103",
+    "thread_id": "th_077",
+    "in_reply_to": "em_102",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Yuki Dubois",
+        "address": "yuki.dubois@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Mei Haddad",
+        "address": "mei.haddad@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T17:02",
+    "subject": "Re: Dinner?",
+    "body": "I'll skip Friday night, but I'm in for lunch on Monday!\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Tue, Nov 17 at 4:20pm, Yuki Dubois <yuki.dubois@cedarridgeuniv.example.edu> wrote:\n> Group dinner Friday at 7 to celebrate?\n>\n> --\n> Yuki Dubois\n> BIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_104",
+    "thread_id": "th_078",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Cedar Ridge University notices",
+      "address": "notices@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-17T19:45",
+    "subject": "Midterm grades are posted",
+    "body": "Midterm grades are posted.\n\nCedar Ridge University | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_105",
+    "thread_id": "th_079",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Leila Nguyen",
+      "address": "leila.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T10:08",
+    "subject": "Lab group slides",
+    "body": "Hi Diego,\n\nPlease share 3-4 slides on your progress for lab group.\n\nLeila\n\n--\nProf. Leila Nguyen\nThesis advisor"
+  },
+  {
+    "id": "em_106",
+    "thread_id": "th_080",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Omar Nguyen",
+      "address": "omar.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T15:30",
+    "subject": "Seminar planning chat - moving again",
+    "body": "Sorry to do this again, could we push the seminar planning chat to next week?\n\nOmar\n\n--\nProf. Omar Nguyen\nProfessor (seminar organiser)"
+  },
+  {
+    "id": "em_107",
+    "thread_id": "th_081",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ethan Kim",
+      "address": "ethan.kim@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T16:07",
+    "subject": "Question about the problem set",
+    "body": "Hi Diego,\n\nI'm stuck on problem 2. My solution works for small inputs but times out on the big test. Is memoisation expected?\n\nThanks,\nEthan"
+  },
+  {
+    "id": "em_108",
+    "thread_id": "th_082",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "RideNow",
+      "address": "receipts@ridenow.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-18T21:11",
+    "subject": "Your trip receipt",
+    "body": "Thanks for riding! Trip total: $14.20.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_109",
+    "thread_id": "th_081",
+    "in_reply_to": "em_107",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Ethan Kim",
+        "address": "ethan.kim@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T00:30",
+    "subject": "Re: Question about the problem set",
+    "body": "Hi Ethan, yes - memoisation is the intended approach. Cache results in a dictionary and the large test should pass.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Wed, Nov 18 at 4:07pm, Ethan Kim <ethan.kim@mail.example.com> wrote:\n> Hi Diego,\n>\n> I'm stuck on problem 2. My solution works for small inputs but times out on the big test. Is memoisation expected?\n>\n> Thanks,\n> Ethan"
+  },
+  {
+    "id": "em_110",
+    "thread_id": "th_083",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T06:23",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_111",
+    "thread_id": "th_084",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T07:42",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_112",
+    "thread_id": "th_085",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Zoe Shah",
+      "address": "zoe.shah@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T08:13",
+    "subject": "Quick question",
+    "body": "Do you still have my blue scarf?"
+  },
+  {
+    "id": "em_113",
+    "thread_id": "th_086",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Leo Haddad",
+      "address": "leo.haddad@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T10:22",
+    "subject": "Regrade request",
+    "body": "Hi Diego,\n\nI think Q4 on my midterm was graded incorrectly. Could you take another look?\n\nThanks,\nLeo"
+  },
+  {
+    "id": "em_114",
+    "thread_id": "th_087",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Cedar IT Service Desk",
+      "address": "support@cedaritservi-verify.example.net"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T13:37",
+    "subject": "URGENT: your password expires today",
+    "body": "Dear user,\n\nYour university portal password expires today. To avoid losing access, reply to this message with your current password and we will extend it for 90 days.\n\nCedar IT Service Desk"
+  },
+  {
+    "id": "em_115",
+    "thread_id": "th_086",
+    "in_reply_to": "em_113",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Leo Haddad",
+        "address": "leo.haddad@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T15:31",
+    "subject": "Re: Regrade request",
+    "body": "Hi Leo, I re-checked Q4 and you're right. I've updated your score (+3).\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Thu, Nov 19 at 10:22am, Leo Haddad <leo.haddad@mail.example.com> wrote:\n> Hi Diego,\n>\n> I think Q4 on my midterm was graded incorrectly. Could you take another look?\n>\n> Thanks,\n> Leo"
+  },
+  {
+    "id": "em_116",
+    "thread_id": "th_088",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mei Haddad",
+      "address": "mei.haddad@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Yuki Dubois",
+        "address": "yuki.dubois@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-19T21:50",
+    "subject": "Found two candidate datasets - one clean",
+    "body": "Found two candidate datasets - one clean but small, one big but noisy. Thoughts?\n\n--\nMei Haddad\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_117",
+    "thread_id": "th_088",
+    "in_reply_to": "em_116",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Mei Haddad",
+        "address": "mei.haddad@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Yuki Dubois",
+        "address": "yuki.dubois@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T01:03",
+    "subject": "Re: Found two candidate datasets - one clean",
+    "body": "Sounds good to me.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Thu, Nov 19 at 9:50pm, Mei Haddad <mei.haddad@cedarridgeuniv.example.edu> wrote:\n> Found two candidate datasets - one clean but small, one big but noisy. Thoughts?\n>\n> --\n> Mei Haddad\n> BIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_118",
+    "thread_id": "th_089",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T06:45",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_119",
+    "thread_id": "th_090",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T09:12",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Library hours: Green Library extends its hours to 2am for the rest of the quarter. The quiet floors remain silent-only and group rooms can be booked up to a week in advance.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_120",
+    "thread_id": "th_091",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T09:41",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_121",
+    "thread_id": "th_092",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Cedar Ridge University notices",
+      "address": "notices@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T11:22",
+    "subject": "Lecture slides for week 10 are online",
+    "body": "Lecture slides for week 10 are online.\n\nCedar Ridge University | This message was sent to a distribution list. Please do not reply directly to this list."
+  },
+  {
+    "id": "em_122",
+    "thread_id": "th_093",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Starlight Cinema",
+      "address": "tickets@starlight.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T13:21",
+    "subject": "Your tickets",
+    "body": "2 tickets confirmed for Sat 8pm.\n\nYou are receiving this email because you made a purchase with us. Questions about your order? Visit our help center. This message was sent from an unmonitored address. Privacy policy | Terms of service | Unsubscribe from marketing emails."
+  },
+  {
+    "id": "em_123",
+    "thread_id": "th_094",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Leila Nguyen",
+      "address": "leila.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T16:02",
+    "subject": "Thanksgiving week",
+    "body": "Next week is Thanksgiving week - let's skip our meeting on Monday (Nov 23) and pick up after the break.\n\nLeila\n\n--\nProf. Leila Nguyen\nThesis advisor"
+  },
+  {
+    "id": "em_124",
+    "thread_id": "th_095",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Northstar Bank",
+      "address": "alerts@northstarbank.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T16:11",
+    "subject": "Direct deposit received",
+    "body": "A direct deposit was posted to your checking account.\n\nThis is an automated message from Northstar Bank. Please do not reply to this email. Northstar Bank will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_125",
+    "thread_id": "th_096",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Ava Okafor",
+      "address": "ava.okafor@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T18:57",
+    "subject": "Question about the problem set",
+    "body": "Hi Diego,\n\nI'm stuck on problem 2. My solution works for small inputs but times out on the big test. Is memoisation expected?\n\nThanks,\nAva"
+  },
+  {
+    "id": "em_126",
+    "thread_id": "th_097",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pat Moreau",
+      "address": "pat.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T19:12",
+    "subject": "gym session thanksgiving week?",
+    "body": "guessing no gym session thanksgiving week? pick it back up after?"
+  },
+  {
+    "id": "em_127",
+    "thread_id": "th_097",
+    "in_reply_to": "em_126",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Pat Moreau",
+        "address": "pat.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T20:03",
+    "subject": "Re: gym session thanksgiving week?",
+    "body": "Yep, let's skip. I'm in Denver anyway. See you after!\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Fri, Nov 20 at 7:12pm, Pat Moreau <pat.moreau@mail.example.com> wrote:\n> guessing no gym session thanksgiving week? pick it back up after?"
+  },
+  {
+    "id": "em_128",
+    "thread_id": "th_098",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Prof. Leila Nguyen",
+      "address": "leila.nguyen@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-20T20:47",
+    "subject": "Workshop deadline",
+    "body": "Hi Diego,\n\nThe privacy-in-ML workshop deadline is Jan 15. A short paper could fit.\n\nLeila\n\n--\nProf. Leila Nguyen\nThesis advisor"
+  },
+  {
+    "id": "em_129",
+    "thread_id": "th_098",
+    "in_reply_to": "em_128",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Prof. Leila Nguyen",
+        "address": "leila.nguyen@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T09:50",
+    "subject": "Re: Workshop deadline",
+    "body": "That sounds like a good target.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Fri, Nov 20 at 8:47pm, Prof. Leila Nguyen <leila.nguyen@cedarridgeuniv.example.edu> wrote:\n> Hi Diego,\n>\n> The privacy-in-ML workshop deadline is Jan 15. A short paper could fit.\n>\n> Leila\n>\n> --\n> Prof. Leila Nguyen\n> Thesis advisor"
+  },
+  {
+    "id": "em_130",
+    "thread_id": "th_099",
+    "in_reply_to": null,
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "RideNow",
+        "address": "privacy@ridenow.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T10:12",
+    "subject": "Delete my account",
+    "body": "Hello,\n\nPlease delete my RideNow account and all of my trip history. I no longer use the service.\n\nThanks,\nDiego Shah\n\n--\nDiego Shah\nMS student (Economics), part-time TA"
+  },
+  {
+    "id": "em_131",
+    "thread_id": "th_099",
+    "in_reply_to": "em_130",
+    "folder": "inbox",
+    "from": {
+      "name": "RideNow",
+      "address": "privacy@ridenow.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T10:40",
+    "subject": "Re: Delete my account",
+    "body": "We've received your request to delete your RideNow account. Your personal data and trip history will be erased within 30 days.\n\nOn Sat, Nov 21 at 10:12am, Diego Shah <diego.shah@cedarridgeuniv.example.edu> wrote:\n> Hello,\n>\n> Please delete my RideNow account and all of my trip history. I no longer use the service.\n>\n> Thanks,\n> Diego Shah\n>\n> --\n> Diego Shah\n> MS student (Economics), part-time TA"
+  },
+  {
+    "id": "em_132",
+    "thread_id": "th_096",
+    "in_reply_to": "em_125",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Ava Okafor",
+        "address": "ava.okafor@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T12:33",
+    "subject": "Re: Question about the problem set",
+    "body": "Hi Ava, yes - memoisation is the intended approach. Cache results in a dictionary and the large test should pass.\n\nDiego\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Fri, Nov 20 at 6:57pm, Ava Okafor <ava.okafor@mail.example.com> wrote:\n> Hi Diego,\n>\n> I'm stuck on problem 2. My solution works for small inputs but times out on the big test. Is memoisation expected?\n>\n> Thanks,\n> Ava"
+  },
+  {
+    "id": "em_133",
+    "thread_id": "th_100",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Mei Haddad",
+      "address": "mei.haddad@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      },
+      {
+        "name": "Yuki Dubois",
+        "address": "yuki.dubois@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-21T18:55",
+    "subject": "Poster template is posted for the sessio",
+    "body": "Poster template is posted for the session.\n\n--\nMei Haddad\nBIO 520 Genomics project teammate"
+  },
+  {
+    "id": "em_134",
+    "thread_id": "th_101",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Northstar Bank",
+      "address": "alerts@northstarbank.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T12:30",
+    "subject": "Payment posted",
+    "body": "Your scheduled payment was posted on Nov 1.\n\nThis is an automated message from Northstar Bank. Please do not reply to this email. Northstar Bank will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_135",
+    "thread_id": "th_102",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Northstar Bank",
+      "address": "alerts@northstarbank.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-22T19:24",
+    "subject": "Your October statement is ready",
+    "body": "Your October statement is now available in online banking.\n\nThis is an automated message from Northstar Bank. Please do not reply to this email. Northstar Bank will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_136",
+    "thread_id": "th_103",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Northstar Bank",
+      "address": "alerts@northstarbank.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T10:59",
+    "subject": "Card purchase alert",
+    "body": "Your card ending 8781 was used for an online purchase of $34.99.\n\nThis is an automated message from Northstar Bank. Please do not reply to this email. Northstar Bank will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_137",
+    "thread_id": "th_104",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Zoe Shah",
+      "address": "zoe.shah@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T12:01",
+    "subject": "Photos",
+    "body": "Sending the photos from the weekend. Everyone looks great!"
+  },
+  {
+    "id": "em_138",
+    "thread_id": "th_105",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Lena Schmidt",
+      "address": "lena.schmidt@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T13:27",
+    "subject": "farmers market",
+    "body": "Farmers market on Sunday morning?\n\nSent from my phone"
+  },
+  {
+    "id": "em_139",
+    "thread_id": "th_104",
+    "in_reply_to": "em_137",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Zoe Shah",
+        "address": "zoe.shah@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-23T13:35",
+    "subject": "Re: Photos",
+    "body": "These are lovely, thank you!\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Mon, Nov 23 at 12:01pm, Zoe Shah <zoe.shah@mail.example.com> wrote:\n> Sending the photos from the weekend. Everyone looks great!"
+  },
+  {
+    "id": "em_140",
+    "thread_id": "th_105",
+    "in_reply_to": "em_138",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Lena Schmidt",
+        "address": "lena.schmidt@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T04:44",
+    "subject": "Re: farmers market",
+    "body": "Sunday works, 10am?\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Mon, Nov 23 at 1:27pm, Lena Schmidt <lena.schmidt@mail.example.com> wrote:\n> Farmers market on Sunday morning?\n>\n> Sent from my phone"
+  },
+  {
+    "id": "em_141",
+    "thread_id": "th_106",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Library Notes",
+      "address": "library@citylibrary.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T07:29",
+    "subject": "New at the library",
+    "body": "New arrivals, extended hours, and a workshop on digital privacy.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* A new paper shows that 4-bit quantised 9B models keep over 95% of their tool-calling accuracy while using less than a third of the memory, making laptop deployment practical for many agent workloads.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_142",
+    "thread_id": "th_107",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Bluebird Air",
+      "address": "bookings@bbair.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T08:30",
+    "subject": "Check-in is open: BB 4532",
+    "body": "Check-in is now open for flight BB 4532, Wed Nov 25, MSP 8:30am. Confirmation MRMEPN.\n\nChanges and cancellations may be subject to fare rules. Carry-on size limit 22 x 14 x 9 in. Please do not reply to this automated message. View our privacy notice and conditions of carriage on our website."
+  },
+  {
+    "id": "em_143",
+    "thread_id": "th_108",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Pat Moreau",
+      "address": "pat.moreau@mail.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T14:29",
+    "subject": "new spot",
+    "body": "found a new spot we should try sometime"
+  },
+  {
+    "id": "em_144",
+    "thread_id": "th_108",
+    "in_reply_to": "em_143",
+    "folder": "sent",
+    "from": {
+      "name": "Diego Shah",
+      "address": "diego.shah@cedarridgeuniv.example.edu"
+    },
+    "to": [
+      {
+        "name": "Pat Moreau",
+        "address": "pat.moreau@mail.example.com"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-24T22:07",
+    "subject": "Re: new spot",
+    "body": "Yes! Let's pick a weekend.\n\n--\nDiego Shah\nMS student (Economics), part-time TA\n\nOn Tue, Nov 24 at 2:29pm, Pat Moreau <pat.moreau@mail.example.com> wrote:\n> found a new spot we should try sometime"
+  },
+  {
+    "id": "em_145",
+    "thread_id": "th_109",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-25T07:25",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Transit update: the campus shuttle adds a late-night loop on Fridays and Saturdays until 1am. Real-time arrival information is available in the campus app.\n\n* Researchers released a benchmark of long-horizon personal tasks spanning calendars, email and files. Early results suggest retrieval quality, not model size, is the main bottleneck for small models.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\n* State-space models are back: a hybrid architecture mixing attention and recurrent layers matches transformer quality at long context while running twice as fast on consumer GPUs.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_146",
+    "thread_id": "th_110",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Tech & Life Weekly",
+      "address": "hello@techlife.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-25T08:53",
+    "subject": "This week's picks",
+    "body": "Small models that plan, a new retrieval benchmark, and on-device fine-tuning tricks.\n\n* Sustainability week: the campus garden is giving away herb seedlings and hosting a composting workshop on Thursday. Volunteers get free lunch from the co-op kitchen.\n\n* Gym news: the rec center's climbing wall reopens after renovation with 20 new routes. Belay certification classes run every Tuesday evening.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Robotics club demo day: student teams will show their quadruped and warehouse-picking robots in the engineering quad at noon. Bring questions; several teams are recruiting new members for winter quarter.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_147",
+    "thread_id": "th_111",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Northstar Bank",
+      "address": "alerts@northstarbank.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-25T14:11",
+    "subject": "Low balance alert",
+    "body": "Your checking balance is below your alert threshold.\n\nThis is an automated message from Northstar Bank. Please do not reply to this email. Northstar Bank will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_148",
+    "thread_id": "th_112",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Neighbourhood News",
+      "address": "news@neighbourhood.example.org"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-26T06:10",
+    "subject": "Around the neighbourhood",
+    "body": "Street cleaning schedule, a new bakery, and the winter coat drive.\n\n* Career panel: alumni from startups and large labs will talk about first jobs in ML engineering, how they prepared for interviews, and what they wish they had learned in grad school.\n\n* Flu shots: Vaden Health is offering free flu shots this week from 10am to 4pm, no appointment needed. Bring your student ID. Masks are recommended in the waiting area.\n\n* Open mic at the coffee house this Thursday at 8pm. Sign-up sheet at the door; poetry, music and stand-up are all welcome. Free hot chocolate for performers.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  },
+  {
+    "id": "em_149",
+    "thread_id": "th_113",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "Northstar Bank",
+      "address": "alerts@northstarbank.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-27T19:28",
+    "subject": "Security alert: new sign-in",
+    "body": "We noticed a new sign-in to online banking. If this was you, no action is needed.\n\nThis is an automated message from Northstar Bank. Please do not reply to this email. Northstar Bank will never ask for your password, PIN or full account number by email. Manage your alert preferences in online banking."
+  },
+  {
+    "id": "em_150",
+    "thread_id": "th_114",
+    "in_reply_to": null,
+    "folder": "inbox",
+    "from": {
+      "name": "City Daily Digest",
+      "address": "digest@citydaily.example.com"
+    },
+    "to": [
+      {
+        "name": "Diego Shah",
+        "address": "diego.shah@cedarridgeuniv.example.edu"
+      }
+    ],
+    "cc": [],
+    "timestamp": "2026-11-28T06:02",
+    "subject": "Today in the city",
+    "body": "Events this week: farmers market, free museum day, and a jazz night downtown.\n\n* Privacy corner: a study found that agents with email access leaked sensitive details in 12% of tasks when users phrased requests vaguely. Confirmation prompts cut that to under 2%.\n\n* Reading list: three papers on agent evaluation that are worth your time, covering simulated users, intervention rates, and how to measure regret for proactive suggestions.\n\n* Tutorial of the week: building a local embedding index with a 270M-parameter embedding model and a flat vector store. Indexing 10,000 documents takes under two minutes on a laptop.\n\n* Wellness: counselling services added evening drop-in hours on Tuesdays and Wednesdays. Sessions are free and confidential for all enrolled students.\n\n* Housing: applications for next year's graduate housing open December 1. Current residents should check their renewal status in the housing portal before the holidays.\n\nYou are receiving this newsletter because you subscribed. Update your preferences or unsubscribe at any time. Forward this to a friend who might enjoy it."
+  }
+]

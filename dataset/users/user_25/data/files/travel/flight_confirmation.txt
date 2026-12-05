@@ -1,0 +1,14 @@
+SUMMIT AIRLINES - E-TICKET RECEIPT
+
+Thank you for booking with Summit Airlines.
+
+Confirmation code: KQJ7S2
+Passenger: IRIS REYES
+
+OUTBOUND  SM 3236  Wed Nov 25  SEA 7:45am -> RDU 11:10am
+RETURN    SM 7484  Sun Nov 29  RDU 5:10pm -> SEA 8:35pm
+
+Total paid: $486.92
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

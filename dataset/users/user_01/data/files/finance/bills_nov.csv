@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Quinn Sato,HOA,309,paid
+2026-11-09,City Power,electricity,65.14,paid
+2026-11-12,FiberNet,internet,47.39,paid
+2026-11-20,City Water,water,23.93,due 2026-12-05

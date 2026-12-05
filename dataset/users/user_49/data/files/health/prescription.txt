@@ -1,0 +1,4 @@
+Northgate Medical Pharmacy - Prescription Label
+Patient: Zoe Tanaka   DOB: 1962-06-26
+Rx: Lamotrigine 100 mg, 1 tablet by mouth daily
+Qty: 30   Refills: 2   Filled: 2026-11-06

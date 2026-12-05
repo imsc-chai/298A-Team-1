@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "STARTUP PITCH NIGHT\nWednesday, November 18\n11:00 AM - 3:00 PM\nEntrepreneurship Hub\nInvestors' Q&A\n8 student startups pitch\nArcadia Group: booth 4",
+    "facts": {
+      "event": "Startup Pitch Night",
+      "start": "2026-11-18T11:00",
+      "end": "2026-11-18T15:00",
+      "location": "Entrepreneurship Hub"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "MILE HIGH MARKET\n1659 Oak Ave, Detroit\nTel 555-0181\nNov 28, 2026  17:56\nReceipt #1170-62   Cashier Ben\n1 x Pie crust 2pk  5.68\nBrussels sprouts  3.96\n1 x Whipped cream  3.00\n1 x Mushrooms  4.12\nButter 1lb  5.35\nPumpkin puree  3.33\nOrange juice  4.86\nCelery  2.53\n1 x Cranberries  2.64\nSUBTOTAL  35.47\nTOTAL  35.47\nVISA ****2605  35.47\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Mile High Market",
+      "category": "groceries",
+      "total": 35.47
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "COMMUNITY HEALTH FAIR\nWednesday, November 18\n11:00 AM - 3:00 PM\nSenior Center main hall\nFlu shots | Healthy cooking demo\nFree blood pressure checks",
+    "facts": {
+      "event": "Community Health Fair",
+      "start": "2026-11-18T11:00",
+      "end": "2026-11-18T15:00",
+      "location": "Senior Center main hall"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "CORNER FRESH\n2865 Main St, Pittsburgh\n11/28/2026   1:17 PM\nReceipt #4843-83   Cashier Lu\nCoffee beans  10.25\n1 x Spinach  3.05\n1 x Pie crust 2pk  4.64\nSparkling water  5.74\nBread loaf  4.74\nBananas  1.33\nPasta  2.14\nWhipped cream  4.03\nStuffing mix  3.93\nSUBTOTAL  39.85\nTOTAL  39.85\nVISA ****2624  39.85\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Corner Fresh",
+      "category": "groceries",
+      "total": 39.85
+    }
+  }
+}

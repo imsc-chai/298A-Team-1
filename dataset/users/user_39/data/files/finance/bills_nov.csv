@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Jamie Fischer,coworking,296,paid
+2026-11-09,City Power,electricity,96.3,paid
+2026-11-12,FiberNet,internet,68.02,paid
+2026-11-20,City Water,water,52.63,due 2026-12-05

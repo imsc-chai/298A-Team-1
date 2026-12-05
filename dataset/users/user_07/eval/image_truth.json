@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "GRADUATE RESEARCH SYMPOSIUM\nTuesday, November 17\n10:00 AM - 2:00 PM\nHall B, 2nd floor\nOpen to all departments\nPoster session + short talks",
+    "facts": {
+      "event": "Graduate Research Symposium",
+      "start": "2026-11-17T10:00",
+      "end": "2026-11-17T14:00",
+      "location": "Hall B, 2nd floor"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "MARKET SQUARE FOODS\n1811 Cedar Blvd, Denver\nTel 555-0183\nNov 28, 2026  14:55\nReceipt #9029-81   Cashier Ana\n1 x Bread loaf  3.34\nWhipped cream  3.79\nMushrooms  4.25\nSpinach  2.84\n1 x Orange juice  5.11\nTOTAL  19.33\nVISA ****3647  19.33\nYou saved today  1.88\nHave a great holiday!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Market Square Foods",
+      "category": "groceries",
+      "total": 19.33
+    }
+  }
+}

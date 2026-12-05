@@ -1,0 +1,7 @@
+Northgate Medical - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Malik Larsen    DOB: 1986-01-15
+Insurance member ID: RFC-84793-6756
+
+Assessment: Obstructive sleep apnea (G47.33)
+Plan: start Modafinil 100 mg daily; follow-up visit in 4 weeks (2026-12-03).

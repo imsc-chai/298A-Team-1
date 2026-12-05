@@ -1,0 +1,5 @@
+date,payee,item,amount,status
+2026-11-01,Jamie Banerjee,coworking,302,paid
+2026-11-09,City Power,electricity,82.61,paid
+2026-11-12,FiberNet,internet,76.28,paid
+2026-11-20,City Water,water,42.16,due 2026-12-05

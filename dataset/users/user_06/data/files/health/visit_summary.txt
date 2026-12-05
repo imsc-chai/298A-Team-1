@@ -1,0 +1,7 @@
+Northgate Medical - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Ben Lee    DOB: 1997-08-17
+Insurance member ID: PVH-37487-7847
+
+Assessment: Obstructive sleep apnea (G47.33)
+Plan: start Modafinil 100 mg daily; follow-up visit in 4 weeks (2026-12-03).

@@ -1,0 +1,14 @@
+BLUEBIRD AIR - E-TICKET RECEIPT
+
+Thank you for booking with Bluebird Air.
+
+Confirmation code: KX9X8E
+Passenger: DAVID KOWALSKI
+
+OUTBOUND  BB 4807  Wed Nov 25  BOS 7:45am -> RDU 11:45am
+RETURN    BB 5399  Sun Nov 29  RDU 6:10pm -> BOS 10:10pm
+
+Total paid: $310.55
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

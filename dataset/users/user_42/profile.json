@@ -1,0 +1,9 @@
+{
+  "user_id": "user_42",
+  "contact_id": "me",
+  "name": "Chloe Reyes",
+  "email": "chloe.reyes@mail.example.com",
+  "role": "Retired librarian",
+  "timezone": "America/Chicago",
+  "city": "Lakeshore, IL"
+}

@@ -1,0 +1,7 @@
+Northgate Medical - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Esther Ivanova    DOB: 1984-01-15
+Insurance member ID: NGM-23217-1004
+
+Assessment: Rheumatoid arthritis (M06.9)
+Plan: start Methotrexate 7.5 mg daily; follow-up visit in 4 weeks (2026-12-03).

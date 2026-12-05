@@ -1,0 +1,14 @@
+SUMMIT AIRLINES - E-TICKET RECEIPT
+
+Thank you for booking with Summit Airlines.
+
+Confirmation code: B9BS2U
+Passenger: ESTHER IVANOVA
+
+OUTBOUND  SM 1578  Wed Nov 25  SEA 9:15am -> ATL 12:40pm
+RETURN    SM 6365  Sun Nov 29  ATL 7:05pm -> SEA 10:30pm
+
+Total paid: $352.53
+
+Baggage: 1 carry-on included.
+Check-in opens 24 hours before departure.

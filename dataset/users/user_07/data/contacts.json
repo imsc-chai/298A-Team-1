@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Prof. Fatima Dubois",
+    "relation": "thesis advisor",
+    "email": "fatima.dubois@rivertonstateu.example.edu"
+  },
+  {
+    "id": "c02",
+    "name": "Prof. Anika Dubois",
+    "relation": "professor (seminar organiser)",
+    "email": "anika.dubois@rivertonstateu.example.edu"
+  },
+  {
+    "id": "c03",
+    "name": "Chris Chen",
+    "relation": "gym buddy",
+    "email": "chris.chen@mail.example.com",
+    "phone": "+1-555-0186"
+  },
+  {
+    "id": "c04",
+    "name": "Christina Nguyen",
+    "relation": "ECON 610 Econometrics project teammate",
+    "email": "christina.nguyen@rivertonstateu.example.edu"
+  },
+  {
+    "id": "c05",
+    "name": "Pablo Ferreira",
+    "relation": "ECON 610 Econometrics project teammate",
+    "email": "pablo.ferreira@rivertonstateu.example.edu"
+  },
+  {
+    "id": "c06",
+    "name": "Arjun Tanaka",
+    "relation": "ECON 610 Econometrics project teammate",
+    "email": "arjun.tanaka@rivertonstateu.example.edu"
+  },
+  {
+    "id": "c07",
+    "name": "Jamie Yilmaz",
+    "relation": "landlord",
+    "email": "jamie.yilmaz@rentals.example.com",
+    "phone": "+1-555-0129"
+  },
+  {
+    "id": "c08",
+    "name": "Jamie Brooks",
+    "relation": "head TA",
+    "email": "jamie.brooks@rivertonstateu.example.edu"
+  },
+  {
+    "id": "c09",
+    "name": "Chloe Petrov",
+    "relation": "grandmother",
+    "email": "chloe.petrov@mail.example.com",
+    "phone": "+1-555-0191"
+  },
+  {
+    "id": "c10",
+    "name": "Grace Petrov",
+    "relation": "brother",
+    "email": "grace.petrov@mail.example.com",
+    "phone": "+1-555-0187"
+  },
+  {
+    "id": "c11",
+    "name": "Malik Mensah",
+    "relation": "friend",
+    "email": "malik.mensah@mail.example.com",
+    "phone": "+1-555-0118"
+  },
+  {
+    "id": "c12",
+    "name": "Smile Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@smiledental.example.com",
+    "phone": "+1-555-0173"
+  },
+  {
+    "id": "c13",
+    "name": "Oakwood Health",
+    "relation": "doctor's office",
+    "email": "noreply@oakwoodhealth.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Keystone Credit Union",
+    "relation": "bank",
+    "email": "alerts@keystonecredit.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Aisha Shah",
+    "relation": "recruiter at Brightline Labs",
+    "email": "aisha.shah@brightlinelabs.example.com"
+  }
+]

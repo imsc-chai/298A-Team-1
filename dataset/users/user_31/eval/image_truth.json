@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "SMALL BUSINESS TAX WORKSHOP\nThursday, November 19\n4:00 PM - 7:00 PM\nChamber of Commerce\nFree for members\nQuarterly taxes explained",
+    "facts": {
+      "event": "Small Business Tax Workshop",
+      "start": "2026-11-19T16:00",
+      "end": "2026-11-19T19:00",
+      "location": "Chamber of Commerce"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "Orchard Lane Market\n1395 Broadway, Raleigh\nSAT 11-28-26  3:16PM\nReceipt #7943-74   Cashier Teo\nYogurt 4pk  5.08\nOnions 3lb  3.75\nBrussels sprouts  3.65\nPasta  2.01\nBread loaf  3.72\nBananas  2.12\nPie crust 2pk  6.18\n1 x Apples 2lb  3.55\n1 x Green beans 1lb  2.84\nSUBTOTAL  32.90\nTOTAL  32.90\nVISA ****9656  32.90\nYou saved today  1.55\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Orchard Lane Market",
+      "category": "groceries",
+      "total": 32.9
+    }
+  }
+}

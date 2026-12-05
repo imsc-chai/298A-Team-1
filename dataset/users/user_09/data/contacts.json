@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Prof. Leila Nguyen",
+    "relation": "thesis advisor",
+    "email": "leila.nguyen@cedarridgeuniv.example.edu"
+  },
+  {
+    "id": "c02",
+    "name": "Prof. Omar Nguyen",
+    "relation": "professor (seminar organiser)",
+    "email": "omar.nguyen@cedarridgeuniv.example.edu"
+  },
+  {
+    "id": "c03",
+    "name": "Pat Moreau",
+    "relation": "gym buddy",
+    "email": "pat.moreau@mail.example.com",
+    "phone": "+1-555-0189"
+  },
+  {
+    "id": "c04",
+    "name": "Patricia Murphy",
+    "relation": "BIO 520 Genomics project teammate",
+    "email": "patricia.murphy@cedarridgeuniv.example.edu"
+  },
+  {
+    "id": "c05",
+    "name": "Yuki Dubois",
+    "relation": "BIO 520 Genomics project teammate",
+    "email": "yuki.dubois@cedarridgeuniv.example.edu"
+  },
+  {
+    "id": "c06",
+    "name": "Mei Haddad",
+    "relation": "BIO 520 Genomics project teammate",
+    "email": "mei.haddad@cedarridgeuniv.example.edu"
+  },
+  {
+    "id": "c07",
+    "name": "Riley Larsen",
+    "relation": "landlord",
+    "email": "riley.larsen@rentals.example.com",
+    "phone": "+1-555-0158"
+  },
+  {
+    "id": "c08",
+    "name": "Riley Ivanova",
+    "relation": "head TA",
+    "email": "riley.ivanova@cedarridgeuniv.example.edu"
+  },
+  {
+    "id": "c09",
+    "name": "Mateo Shah",
+    "relation": "parent",
+    "email": "mateo.shah@mail.example.com",
+    "phone": "+1-555-0192"
+  },
+  {
+    "id": "c10",
+    "name": "Zoe Shah",
+    "relation": "sibling",
+    "email": "zoe.shah@mail.example.com",
+    "phone": "+1-555-0176"
+  },
+  {
+    "id": "c11",
+    "name": "Lena Schmidt",
+    "relation": "friend",
+    "email": "lena.schmidt@mail.example.com",
+    "phone": "+1-555-0186"
+  },
+  {
+    "id": "c12",
+    "name": "ClearView Optometry (front desk)",
+    "relation": "optometrist's office",
+    "email": "appointments@clearviewoptom.example.com",
+    "phone": "+1-555-0111"
+  },
+  {
+    "id": "c13",
+    "name": "Northgate Medical",
+    "relation": "doctor's office",
+    "email": "noreply@northgatemedic.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Northstar Bank",
+    "relation": "bank",
+    "email": "alerts@northstarbank.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Laila Hughes",
+    "relation": "recruiter at Keel & Co",
+    "email": "laila.hughes@keelco.example.com"
+  }
+]

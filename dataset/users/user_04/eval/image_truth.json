@@ -1,0 +1,20 @@
+{
+  "photos/event_flyer.png": {
+    "text": "Startup Pitch Night\nWednesday, November 18\n4:00 PM - 7:00 PM\nLecture Hall 1\nInvestors' Q&A\n8 student startups pitch",
+    "facts": {
+      "event": "Startup Pitch Night",
+      "start": "2026-11-18T16:00",
+      "end": "2026-11-18T19:00",
+      "location": "Lecture Hall 1"
+    }
+  },
+  "photos/grocery_receipt.png": {
+    "text": "PANTRY PLUS\n872 Cedar Blvd, Nashville\nSAT 11-28-26  3:56PM\nReceipt #3816-59   Cashier Kai\nWhipped cream  3.89\nCoffee beans  11.86\nGreen beans 1lb  2.31\n1 x Onions 3lb  3.08\nCheddar block  5.96\nPasta  2.05\nOrange juice  5.50\nStuffing mix  3.72\n1 x Bananas  2.03\nApples 2lb  3.87\nTOTAL  44.27\nVISA ****6470  44.27\nThank you for shopping!",
+    "facts": {
+      "date": "2026-11-28",
+      "merchant": "Pantry Plus",
+      "category": "groceries",
+      "total": 44.27
+    }
+  }
+}

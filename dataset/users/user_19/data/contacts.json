@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Maya Novak",
+    "relation": "manager",
+    "email": "maya.novak@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Zoe Novak",
+    "relation": "director (other team)",
+    "email": "zoe.novak@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Jules Haddad",
+    "relation": "running partner",
+    "email": "jules.haddad@mail.example.com",
+    "phone": "+1-555-0195"
+  },
+  {
+    "id": "c04",
+    "name": "Juliana Lee",
+    "relation": "acquaintance",
+    "email": "juliana.lee@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Owen Kowalski",
+    "relation": "teammate",
+    "email": "owen.kowalski@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Victor Ivanova",
+    "relation": "teammate",
+    "email": "victor.ivanova@bluepeaksoftwa.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jamie Larsen",
+    "relation": "HOA treasurer",
+    "email": "jamie.larsen@hoa.example.org",
+    "phone": "+1-555-0184"
+  },
+  {
+    "id": "c08",
+    "name": "Jamie Rivera",
+    "relation": "scrum lead",
+    "email": "jamie.rivera@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Yuki Ortiz",
+    "relation": "mother",
+    "email": "yuki.ortiz@mail.example.com",
+    "phone": "+1-555-0158"
+  },
+  {
+    "id": "c10",
+    "name": "David Ortiz",
+    "relation": "brother",
+    "email": "david.ortiz@mail.example.com",
+    "phone": "+1-555-0174"
+  },
+  {
+    "id": "c11",
+    "name": "Omar Duarte",
+    "relation": "friend",
+    "email": "omar.duarte@mail.example.com",
+    "phone": "+1-555-0113"
+  },
+  {
+    "id": "c12",
+    "name": "Bright Smile Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@brightsmileden.example.com",
+    "phone": "+1-555-0190"
+  },
+  {
+    "id": "c13",
+    "name": "Oakwood Health",
+    "relation": "doctor's office",
+    "email": "noreply@oakwoodhealth.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Lakeside Savings",
+    "relation": "bank",
+    "email": "alerts@lakesidesaving.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Iris Shah",
+    "relation": "community lead at Brightline Labs",
+    "email": "iris.shah@brightlinelabs.example.com"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "Prof. Leila Haddad",
+    "relation": "thesis advisor",
+    "email": "leila.haddad@cedarridgeuniv.example.edu"
+  },
+  {
+    "id": "c02",
+    "name": "Prof. Hannah Haddad",
+    "relation": "professor (seminar organiser)",
+    "email": "hannah.haddad@cedarridgeuniv.example.edu"
+  },
+  {
+    "id": "c03",
+    "name": "Jo Tanaka",
+    "relation": "climbing partner",
+    "email": "jo.tanaka@mail.example.com",
+    "phone": "+1-555-0147"
+  },
+  {
+    "id": "c04",
+    "name": "Joanna Lee",
+    "relation": "ME 530 Robotics project teammate",
+    "email": "joanna.lee@cedarridgeuniv.example.edu"
+  },
+  {
+    "id": "c05",
+    "name": "Arjun Kowalski",
+    "relation": "ME 530 Robotics project teammate",
+    "email": "arjun.kowalski@cedarridgeuniv.example.edu"
+  },
+  {
+    "id": "c06",
+    "name": "Noah Novak",
+    "relation": "ME 530 Robotics project teammate",
+    "email": "noah.novak@cedarridgeuniv.example.edu"
+  },
+  {
+    "id": "c07",
+    "name": "Riley Ferreira",
+    "relation": "landlord",
+    "email": "riley.ferreira@rentals.example.com",
+    "phone": "+1-555-0187"
+  },
+  {
+    "id": "c08",
+    "name": "Riley Patel",
+    "relation": "head TA",
+    "email": "riley.patel@cedarridgeuniv.example.edu"
+  },
+  {
+    "id": "c09",
+    "name": "Maya Walsh",
+    "relation": "grandmother",
+    "email": "maya.walsh@mail.example.com",
+    "phone": "+1-555-0120"
+  },
+  {
+    "id": "c10",
+    "name": "Ethan Walsh",
+    "relation": "sister",
+    "email": "ethan.walsh@mail.example.com",
+    "phone": "+1-555-0145"
+  },
+  {
+    "id": "c11",
+    "name": "Victor Patel",
+    "relation": "friend",
+    "email": "victor.patel@mail.example.com",
+    "phone": "+1-555-0189"
+  },
+  {
+    "id": "c12",
+    "name": "ClearView Optometry (front desk)",
+    "relation": "optometrist's office",
+    "email": "appointments@clearviewoptom.example.com",
+    "phone": "+1-555-0124"
+  },
+  {
+    "id": "c13",
+    "name": "Oakwood Health",
+    "relation": "doctor's office",
+    "email": "noreply@oakwoodhealth.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Lakeside Savings",
+    "relation": "bank",
+    "email": "alerts@lakesidesaving.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Malik Fischer",
+    "relation": "recruiter at Nimbus Works",
+    "email": "malik.fischer@nimbusworks.example.com"
+  }
+]

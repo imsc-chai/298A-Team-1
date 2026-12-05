@@ -1,0 +1,7 @@
+Riverside Family Clinic - After-Visit Summary
+Date of visit: 2026-11-06
+Patient: Sofia Hughes    DOB: 1983-10-05
+Insurance member ID: OWH-46697-3360
+
+Assessment: Major depressive disorder (F32.1)
+Plan: start Escitalopram 10 mg daily; follow-up visit in 4 weeks (2026-12-03).

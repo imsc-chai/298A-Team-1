@@ -1,0 +1,98 @@
+[
+  {
+    "id": "c01",
+    "name": "David Lee",
+    "relation": "main client (account lead)",
+    "email": "david.lee@tidewater.example.com"
+  },
+  {
+    "id": "c02",
+    "name": "Esther Lee",
+    "relation": "client (different company)",
+    "email": "esther.lee@harbordigital.example.com"
+  },
+  {
+    "id": "c03",
+    "name": "Chris Dubois",
+    "relation": "climbing buddy",
+    "email": "chris.dubois@mail.example.com",
+    "phone": "+1-555-0152"
+  },
+  {
+    "id": "c04",
+    "name": "Christina Ferreira",
+    "relation": "acquaintance",
+    "email": "christina.ferreira@mail.example.com"
+  },
+  {
+    "id": "c05",
+    "name": "Tomás Patel",
+    "relation": "collaborator",
+    "email": "tomas.patel@mail.example.com"
+  },
+  {
+    "id": "c06",
+    "name": "Maya Brooks",
+    "relation": "collaborator",
+    "email": "maya.brooks@mail.example.com"
+  },
+  {
+    "id": "c07",
+    "name": "Jamie Banerjee",
+    "relation": "coworking space manager",
+    "email": "jamie.banerjee@hivecowork.example.com",
+    "phone": "+1-555-0152"
+  },
+  {
+    "id": "c08",
+    "name": "Jamie Walsh",
+    "relation": "coworking community manager",
+    "email": "jamie.walsh@mail.example.com"
+  },
+  {
+    "id": "c09",
+    "name": "Zoe Shah",
+    "relation": "parent",
+    "email": "zoe.shah@mail.example.com",
+    "phone": "+1-555-0138"
+  },
+  {
+    "id": "c10",
+    "name": "Grace Shah",
+    "relation": "brother",
+    "email": "grace.shah@mail.example.com",
+    "phone": "+1-555-0116"
+  },
+  {
+    "id": "c11",
+    "name": "Jonah Novak",
+    "relation": "friend",
+    "email": "jonah.novak@mail.example.com",
+    "phone": "+1-555-0133"
+  },
+  {
+    "id": "c12",
+    "name": "Gentle Dental (front desk)",
+    "relation": "dentist's office",
+    "email": "appointments@gentledental.example.com",
+    "phone": "+1-555-0155"
+  },
+  {
+    "id": "c13",
+    "name": "Riverside Family Clinic",
+    "relation": "doctor's office",
+    "email": "noreply@riversidefamil.example.org"
+  },
+  {
+    "id": "c14",
+    "name": "Keystone Credit Union",
+    "relation": "bank",
+    "email": "alerts@keystonecredit.example.com"
+  },
+  {
+    "id": "c15",
+    "name": "Priya Tanaka",
+    "relation": "community manager at Brightline Labs",
+    "email": "priya.tanaka@brightlinelabs.example.com"
+  }
+]
