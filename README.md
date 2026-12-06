@@ -19,6 +19,7 @@ Code: <https://github.com/open-jarvis/OpenJarvis>.
 |---|---|---|---|---|
 | 1 | PinchBench (23 tasks, the paper's) | OpenJarvis + Qwen3.5-9B | **71.5% ± 3.4** (mean of 5 runs) | paper, Table 1 (c): 87.9% |
 | 2 | Our dataset, 30 test users, 300 tasks | OpenJarvis + Qwen3.5-9B | **46.0%** (1 run) | – |
+| 2 | Our dataset, 30 test users, 300 tasks | OpenJarvis + Qwen3.5-9B, run 2 (Apple M3 16 GB) | **49.3%** (run 2; mean of runs 1–2: 47.7% ± 2.3) | – |
 | 3 | Our dataset, 30 test users, 300 tasks | **Model A** + Qwen3.5-9B | **94.7%** (1 run) | – |
 
 Parts 2 and 3 on the same 300 test tasks, with the same model, tools, simulated user and scorer:
