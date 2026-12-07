@@ -9,6 +9,7 @@ import os
 import shutil
 import sys
 import tempfile
+import threading
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -97,6 +98,36 @@ def test_full_run_then_corrupted_runs_are_blocked():
         assert "blocked at gate_contract" in paths.alerts.read_text()
         last = json.loads((paths.out / "runs.jsonl").read_text().splitlines()[-1])
         assert last["status"] == "failed" and last["failed_step"] == "gate_files"
+    finally:
+        os.environ.pop("P17_PIPELINE_OUT", None)
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def test_overlapping_runs_wait_for_each_other():
+    """A good run and a corrupted run started at the same moment: the second waits, and both end correctly."""
+    tmp = Path(tempfile.mkdtemp(prefix="p17_test_"))
+    os.environ["P17_PIPELINE_OUT"] = str(tmp)
+    try:
+        paths = Paths(tmp)
+        from pipeline.corrupt import corrupt
+        bad_source, _ = corrupt("user_26", "bad-time")
+        results = {}
+
+        def go(name, src):
+            try:
+                results[name] = run_pipeline(src, label=name, paths=paths).status
+            except PipelineFailed as e:
+                results[name] = e.run.status
+
+        threads = [threading.Thread(target=go, args=a) for a in (("good", ROOT / "dataset"), ("bad", bad_source))]
+        for t in threads:
+            t.start()
+        for t in threads:
+            t.join()
+        assert results == {"good": "success", "bad": "failed"}, results
+        first, second = sorted((json.loads(x) for x in (paths.out / "runs.jsonl").read_text().splitlines()),
+                               key=lambda r: r["started_at"])
+        assert first["finished_at"] <= second["started_at"], "the two runs overlapped"
     finally:
         os.environ.pop("P17_PIPELINE_OUT", None)
         shutil.rmtree(tmp, ignore_errors=True)

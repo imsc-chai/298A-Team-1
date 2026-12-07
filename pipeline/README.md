@@ -34,7 +34,7 @@ All commands run from the repository root.
 pipeline/.venv/bin/python -m pipeline.run                      # one run, no Prefect; exit code 0 = published
 pipeline/.venv/bin/python -m pipeline.monitor                  # run history, slowest steps, failed checks
 pipeline/.venv/bin/python -m pipeline.query --tables           # what is in the warehouse
-pipeline/.venv/bin/python pipeline/tests/test_pipeline.py      # 6 tests, about 15 s
+pipeline/.venv/bin/python pipeline/tests/test_pipeline.py      # 7 tests, about 20 s
 ```
 
 With the schedule and the monitoring UI, use three terminal tabs:
@@ -100,7 +100,7 @@ It writes 1,185 files (21.2 MB) per run. The manifest records each file's size, 
 - benchmark scores recomputed from the logs equal to the scorer's own numbers (success, leaks, 95th-percentile latency) for all 12 runs
 - a drift warning if row counts move more than 10% from the last good run
 
-**Load.** Everything is written to DuckDB in one transaction, so a failed load rolls back and the warehouse keeps the last good data. Retried twice if another process holds the warehouse.
+**Load.** Everything is written to DuckDB in one transaction, so a failed load rolls back and the warehouse keeps the last good data. Retried twice if another process holds the warehouse. Runs never overlap: a run started while another is going waits for it to finish.
 
 **Publish.** The checked Parquet replaces the lake tables, and `serving/current` moves to this run's snapshot.
 
