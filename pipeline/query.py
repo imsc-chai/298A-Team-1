@@ -90,6 +90,9 @@ def main() -> int:
             con.sql(a.sql).show(max_width=220, max_rows=100)
         else:
             ap.print_help()
+    except duckdb.Error as e:                         # a typo in a live query: one readable line, not a traceback
+        print(f"SQL error: {str(e).splitlines()[0]}\nTip: --describe silver.events lists a table's columns.")
+        return 1
     finally:
         con.close()
     return 0

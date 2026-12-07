@@ -32,7 +32,9 @@ Each step is ticked only after it ran and the evidence was checked. Numbers are 
   - Gate 2 stops `secret`, `duplicate-id` and `bad-time`.
   - Gate 1 stops `missing-file`, `broken-json` and `drop-user`.
   - An injected transient failure in ingest is retried once, and the run completes.
-- [x] **11. Tests.** `pipeline/tests/test_pipeline.py`: 6 of 6 pass in about 15 s.
+  - Two runs started together no longer overlap: the second waits for the first, and both end correctly.
+  - A mistyped query prints one line ("SQL error: …"), not a Python traceback.
+- [x] **11. Tests.** `pipeline/tests/test_pipeline.py`: 7 of 7 pass in about 20 s.
 - [x] **12. Docs.** `pipeline/README.md` covers setup, the three-tab Prefect run, the 5-minute demo script and the limits.
 
 ## Before the demo (Tue 8 Dec, 9 am)

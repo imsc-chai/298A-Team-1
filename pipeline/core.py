@@ -13,6 +13,7 @@ Whatever happens, the run, its steps, checks and alerts are recorded (monitor.re
 
 from __future__ import annotations
 
+import fcntl                                              # macOS and Linux; the team's machines are Macs
 import logging
 import os
 import time
@@ -88,7 +89,16 @@ def plain_call(name: str, fn: Callable, args: tuple, retries: int):
 
 def run_pipeline(source: str | Path = DEFAULT_SOURCE, label: str = "manual", paths: Paths | None = None,
                  call: Callable = plain_call) -> RunRecord:
+    """One run at a time: a second run (a scheduled one, a click in the UI, the command line) waits for the first.
+    Without this, one run's cleanup could delete the other run's staged tables."""
     paths = paths or default_paths()
+    paths.out.mkdir(parents=True, exist_ok=True)
+    with open(paths.out / ".run.lock", "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)                  # released when the file closes, also on failure
+        return _run_locked(source, label, paths, call)
+
+
+def _run_locked(source: str | Path, label: str, paths: Paths, call: Callable) -> RunRecord:
     source = resolve_source(source)
     run = RunRecord(run_id=new_run_id(), label=label, source=source, started_at=monitor.now())
     t_start = time.time()
