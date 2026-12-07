@@ -1,0 +1,7 @@
+# Data pipeline environment (Python 3.13). Separate from the project environment so Prefect's dependencies never
+# touch Model A or the harness. The first three pins are the same as the project's requirements.txt.
+jsonschema==4.26.0
+pillow==13.0.0
+numpy==2.5.5
+duckdb==2.0.1
+prefect==3.9.6

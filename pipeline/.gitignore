@@ -1,0 +1,2 @@
+# Everything the pipeline writes (lake, warehouse, alerts, scratch copies) is rebuilt by running it
+out/
