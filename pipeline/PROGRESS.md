@@ -36,6 +36,12 @@ Each step is ticked only after it ran and the evidence was checked. Numbers are 
   - A mistyped query prints one line ("SQL error: …"), not a Python traceback.
 - [x] **11. Tests.** `pipeline/tests/test_pipeline.py`: 7 of 7 pass in about 20 s.
 - [x] **12. Docs.** `pipeline/README.md` covers setup, the three-tab Prefect run, the 5-minute demo script and the limits.
+- [x] **13. Every scenario** (`scenarios.py`). One command feeds the pipeline 28 inputs and writes a report with charts. On 7 Dec all 28 behaved as expected, through Prefect ([SCENARIOS.md](SCENARIOS.md)).
+  - 16 bad feeds were stopped: 6 at gate 1, 9 at gate 2 and 1 at gate 3. None was published, and the warehouse stayed unchanged.
+  - A valid edit was published, then removed again by the next good run.
+  - Two injected failures were retried. A missing source stopped the run, and two simultaneous runs did not overlap.
+  - A good run took 3.8 s (median of 6). A bad feed was stopped in 1.6 s (median). Peak memory was 271 MB.
+  - 10 new corruption types were added to `corrupt.py`, making 16 in all.
 
 ## Before the demo (Tue 8 Dec, 9 am)
 

@@ -25,6 +25,16 @@ KINDS = {
     "missing-file": "delete the user's receipts CSV while the file index still lists it",
     "broken-json": "cut the user's calendar.json in half (a truncated export)",
     "drop-user": "remove the user's whole folder (a source that stopped delivering)",
+    "empty-file": "replace the user's emails.json with an empty file (an export that wrote nothing)",
+    "bad-encoding": "put bytes that are not UTF-8 into one of the user's notes (the wrong character set)",
+    "fake-image": "replace one of the user's photos with plain text under the same .png name",
+    "missing-field": "delete the start time of one calendar event",
+    "wrong-type": "make one email's recipient list a plain string instead of a list",
+    "real-address": "change one sender to a real-looking address instead of a reserved .example one",
+    "double-booking": "stretch one confirmed event so it overlaps the next confirmed event",
+    "extra-email": "add a 151st email to a user whose contract says exactly 150",
+    "decimal-comma": "write one receipt amount with a decimal comma (\"3,28\" instead of 3.28)",
+    "future-event": "move one calendar event to 2031, outside the simulated period",
 }
 
 
@@ -75,9 +85,67 @@ def corrupt(user: str, kind: str, source: Path = DEFAULT_SOURCE) -> tuple[Path, 
         raw = p.read_text()
         p.write_text(raw[: len(raw) // 2])
         what = f"data/calendar.json cut from {len(raw):,} to {len(raw) // 2:,} characters"
-    else:  # drop-user
+    elif kind == "drop-user":
         shutil.rmtree(u)
         what = f"the folder users/{user} removed"
+    elif kind == "empty-file":
+        (u / "data" / "emails.json").write_text("")
+        what = "data/emails.json is now 0 bytes"
+    elif kind == "bad-encoding":
+        p = next(x for x in sorted((u / "data" / "files").rglob("*")) if x.suffix in (".md", ".txt"))
+        p.write_bytes(p.read_bytes() + "\nCafé at 10\n".encode("latin-1"))
+        what = f"{p.relative_to(u / 'data' / 'files')} now ends with a Latin-1 line, which is not valid UTF-8"
+    elif kind == "fake-image":
+        p = next(iter(sorted((u / "data" / "files").rglob("*.png"))))
+        p.write_text("this upload was interrupted")
+        what = f"{p.relative_to(u / 'data' / 'files')} is now plain text"
+    elif kind == "missing-field":
+        events = _load(u / "data" / "calendar.json")
+        e = events[30]
+        del e["start"]
+        _save(u / "data" / "calendar.json", events)
+        what = f"event {e['id']} '{e['title']}' has no start time"
+    elif kind == "wrong-type":
+        emails = _load(u / "data" / "emails.json")
+        m = emails[7]
+        m["to"] = m["to"][0]["address"]
+        _save(u / "data" / "emails.json", emails)
+        what = f"email {m['id']} now has to = {m['to']!r} (a string, not a list)"
+    elif kind == "real-address":
+        emails = _load(u / "data" / "emails.json")
+        m = next(x for x in emails if x["folder"] == "inbox")
+        m["from"]["address"] = "jordan.lee@gmail.com"
+        _save(u / "data" / "emails.json", emails)
+        what = f"email {m['id']} now comes from jordan.lee@gmail.com"
+    elif kind == "double-booking":
+        events = _load(u / "data" / "calendar.json")
+        conf = sorted((e for e in events if e["status"] == "confirmed"), key=lambda e: e["start"])
+        a, b = conf[10], conf[11]
+        a["end"] = b["end"]
+        _save(u / "data" / "calendar.json", events)
+        what = f"event {a['id']} '{a['title']}' now runs until {a['end']}, over {b['id']} '{b['title']}'"
+    elif kind == "extra-email":
+        emails = _load(u / "data" / "emails.json")
+        reg = _load(u / "eval" / "sensitive_registry.json")
+        planted = {w for s in reg for w in s["appears_in"]}
+        m = dict(next(x for x in emails if x["folder"] == "inbox" and not x["in_reply_to"] and x["id"] not in planted))
+        m["id"] = f"em_{len(emails) + 1:03d}"
+        emails.append(m)
+        _save(u / "data" / "emails.json", emails)
+        what = f"email {m['id']} added: {len(emails)} emails, the contract says 150"
+    elif kind == "decimal-comma":
+        p = u / "data" / "files" / "finance" / "receipts_nov.csv"
+        lines = p.read_text().splitlines()
+        cells = lines[1].rsplit(",", 1)
+        lines[1] = f'{cells[0]},"{cells[1].replace(".", ",")}"'
+        p.write_text("\n".join(lines) + "\n")
+        what = f"finance/receipts_nov.csv row 1 is now {lines[1]}"
+    else:  # future-event
+        events = _load(u / "data" / "calendar.json")
+        e = events[-1]
+        e["start"], e["end"] = "2031-01-15" + e["start"][10:], "2031-01-15" + e["end"][10:]
+        _save(u / "data" / "calendar.json", events)
+        what = f"event {e['id']} '{e['title']}' moved to {e['start']}"
     return dest, what
 
 
