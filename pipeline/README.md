@@ -405,6 +405,8 @@ pipeline/.venv/bin/python -c "from harness.data import load_user; d = load_user(
 
 It should print `90 events 150 emails 12 files`.
 
+For a full Model A test on a 16 GB Mac, follow [MODEL_A_TEST.md](MODEL_A_TEST.md). It covers model downloads, three questions with their correct answers, a scored run of the same tasks, and a check that blocked data never reaches Model A.
+
 ### Step 7: run every scenario
 
 ```bash
@@ -615,4 +617,5 @@ What the checks above do not cover:
 | `requirements.txt` | pinned dependencies for `pipeline/.venv` |
 | `SCENARIOS.md` | the latest scenario-suite results |
 | `p17_data_pipeline_architecture.png` | the architecture diagram in section 1 |
+| `MODEL_A_TEST.md` | step-by-step guide to testing Model A on the pipeline's output, on a 16 GB Mac |
 | `PROGRESS.md` | build checklist |
